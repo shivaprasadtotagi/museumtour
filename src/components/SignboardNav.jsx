@@ -50,7 +50,7 @@ export default function SignboardNav({
             <span className="display text-sm md:text-base tracking-[0.16em] engraved-text block leading-tight">
               THE ZOOLOGICAL MUSEUM
             </span>
-            <span className="font-serif italic text-[11px] text-[#e8cf99]/65 block leading-tight">
+            <span className="font-serif italic text-[12px] text-[#efe0bc]/94 block leading-tight">
               A Journey Through the Wonders of Life
             </span>
           </span>
@@ -63,7 +63,7 @@ export default function SignboardNav({
               key={item.id}
               type="button"
               onClick={() => go(item.id)}
-              className={`px-2.5 py-1.5 font-fell text-[11px] tracking-[0.1em] whitespace-nowrap transition-all ${
+              className={`px-2.5 py-1.5 font-fell text-[12px] tracking-[0.1em] whitespace-nowrap transition-all ${
                 activeSection === item.id
                   ? "nameplate !bg-gradient-to-b !from-[#e2c17d] !to-[#a77e3c] !text-[#26150b]"
                   : "engraved-text hover:!text-[#fff0c8]"
@@ -79,7 +79,7 @@ export default function SignboardNav({
             type="button"
             onClick={() => setProfessorMode(!professorMode)}
             title="Professor Mode — larger illustrations for classroom demonstration"
-            className={`brass-btn !px-2.5 !py-1.5 !text-[10px] ${professorMode ? "!bg-[#8a5a31]" : ""}`}
+            className={`brass-btn !px-2.5 !py-1.5 !text-[11px] ${professorMode ? "!bg-[#8a5a31]" : ""}`}
           >
             <Presentation size={15} />
             <span className="hidden md:inline">Professor Mode</span>
@@ -88,7 +88,7 @@ export default function SignboardNav({
             type="button"
             onClick={() => setReducedMotion(!reducedMotion)}
             title={reducedMotion ? "Enable atmospheric animation" : "Reduce motion"}
-            className="brass-btn !px-2.5 !py-1.5 !text-[10px]"
+            className="brass-btn !px-2.5 !py-1.5 !text-[11px]"
             aria-label={reducedMotion ? "Enable animations" : "Reduce motion"}
           >
             <Wind size={15} />
@@ -102,7 +102,7 @@ export default function SignboardNav({
               museumAudio.setMuted(!next);
             }}
             title={soundOn ? "Mute museum soundscape" : "Enable museum soundscape"}
-            className="brass-btn !px-2.5 !py-1.5 !text-[10px]"
+            className="brass-btn !px-2.5 !py-1.5 !text-[11px]"
             aria-label={soundOn ? "Mute sound" : "Unmute sound"}
           >
             {soundOn ? <Volume2 size={15} /> : <VolumeX size={15} />}
@@ -130,7 +130,7 @@ export default function SignboardNav({
               key={item.id}
               type="button"
               onClick={() => go(item.id)}
-              className={`py-2 px-2 font-fell text-[11px] tracking-[0.1em] text-center ${
+              className={`py-2 px-2 font-fell text-[12px] tracking-[0.1em] text-center ${
                 activeSection === item.id ? "nameplate !text-[#26150b]" : "engraved-text"
               }`}
               style={{ border: "1px solid rgba(201,163,91,.3)" }}

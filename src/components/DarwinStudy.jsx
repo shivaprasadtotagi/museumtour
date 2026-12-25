@@ -33,7 +33,7 @@ export default function DarwinStudy({ reducedMotion }) {
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
             <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
           </div>
-          <p className="font-serif italic text-[#e8cf99]/75 max-w-2xl mx-auto mt-4 text-lg">
+          <p className="font-serif italic text-[#f5ebce] max-w-2xl mx-auto mt-4 text-lg">
             An antique research desk, leather-bound field journals and the voyage chart that reshaped natural history. Turn a page to read Darwin's observations.
           </p>
           <HallArtwork art={HALL_ART["darwins-study"]} height="h-48 sm:h-64" className="mt-7" />
@@ -47,7 +47,7 @@ export default function DarwinStudy({ reducedMotion }) {
                 key={j.id}
                 type="button"
                 onClick={() => { setBookOpen(true); if (i !== index) jumpTo(i); else museumAudio.playPageTurn(); }}
-                className={`px-3 py-2 text-left transition font-fell text-[10px] tracking-[0.1em] ${
+                className={`px-3 py-2 text-left transition font-fell text-[11px] tracking-[0.1em] ${
                   index === i ? "text-[#f1dfb9] translate-y-[-4px]" : "text-[#c9a35b]/65 hover:text-[#f1dfb9]"
                 }`}
                 style={{
@@ -61,7 +61,7 @@ export default function DarwinStudy({ reducedMotion }) {
                 <span className="font-serif italic normal-case tracking-normal text-[12px] block truncate">{j.title}</span>
               </button>
             ))}
-            <button type="button" onClick={() => { setBookOpen(!bookOpen); museumAudio.playPageTurn(); }} className="brass-btn ml-auto !text-[10px]">
+            <button type="button" onClick={() => { setBookOpen(!bookOpen); museumAudio.playPageTurn(); }} className="brass-btn ml-auto !text-[11px]">
               <BookOpen size={14} /> {bookOpen ? "Close Volume" : "Open Volume"}
             </button>
           </div>
@@ -90,30 +90,30 @@ export default function DarwinStudy({ reducedMotion }) {
                     >
                       <span className="absolute left-0 top-0 bottom-0 w-3 bg-gradient-to-r from-[#8a6734]/40 to-transparent" />
                       <div className="flex items-center justify-between gap-2 mb-3">
-                        <span className="font-fell text-[10px] tracking-[0.2em] text-[#8a672f]">JOURNAL · {entry.date}</span>
-                        <span className="font-fell text-[10px] tracking-[0.14em] text-[#8a672f]">FOLIO {index + 1} OF {DARWIN_JOURNALS.length}</span>
+                        <span className="font-fell text-[11px] tracking-[0.2em] text-[#6d4a1a]">JOURNAL · {entry.date}</span>
+                        <span className="font-fell text-[11px] tracking-[0.14em] text-[#6d4a1a]">FOLIO {index + 1} OF {DARWIN_JOURNALS.length}</span>
                       </div>
                       <h3 className="display text-2xl sm:text-3xl text-[#2c1e13]">{entry.title}</h3>
                       <p className="font-serif italic text-[16px] text-[#8c2f22] mt-1">{entry.subtitle}</p>
                       <blockquote className="font-serif italic text-[18px] text-[#4a2c14] leading-relaxed border-l-3 border-[#8a672f] pl-4 my-5" style={{ borderLeftWidth: 3 }}>
-                        <Feather size={14} className="inline mr-1 -mt-1 text-[#8a672f]" />
+                        <Feather size={14} className="inline mr-1 -mt-1 text-[#6d4a1a]" />
                         {entry.handwriting}
                       </blockquote>
                       <p className="font-serif text-[16px] text-[#2c1e13] leading-relaxed">{entry.body}</p>
                       <p className="font-serif text-[15px] text-[#3a2819] leading-relaxed mt-3"><strong>Scientific significance:</strong> {entry.significance}</p>
                       <div className="flex items-center justify-between mt-6 pt-3 border-t border-[#b79b74]">
-                        <button type="button" onClick={() => go(-1)} className="parchment-btn !py-1.5 !px-3 !text-[10px]"><ChevronLeft size={14} /> Previous Folio</button>
+                        <button type="button" onClick={() => go(-1)} className="parchment-btn !py-1.5 !px-3 !text-[11px]"><ChevronLeft size={14} /> Previous Folio</button>
                         <div className="flex gap-1.5">
                           {entry.plates.map((p) => <Illustration key={p} plate={p} className="w-12 h-12 border border-[#b79b74] p-0.5" />)}
                         </div>
-                        <button type="button" onClick={() => go(1)} className="parchment-btn !py-1.5 !px-3 !text-[10px]">Next Folio <ChevronRight size={14} /></button>
+                        <button type="button" onClick={() => go(1)} className="parchment-btn !py-1.5 !px-3 !text-[11px]">Next Folio <ChevronRight size={14} /></button>
                       </div>
                     </motion.div>
                   ) : (
                     <motion.div key="closed" initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="parchment p-12 text-center">
-                      <p className="kicker !text-[#8a672f]">Leather-Bound Volume · Closed</p>
+                      <p className="kicker !text-[#6d4a1a]">Leather-Bound Volume · Closed</p>
                       <h3 className="display text-2xl text-[#2c1e13] mt-2">{entry.title}</h3>
-                      <p className="font-serif italic text-[#5c442d] mt-2">Open the volume to turn its pages and read Darwin's notes.</p>
+                      <p className="font-serif italic text-[#4a3520] mt-2">Open the volume to turn its pages and read Darwin's notes.</p>
                       <button type="button" onClick={() => setBookOpen(true)} className="parchment-btn mt-5"><BookOpen size={14} /> Open Volume</button>
                     </motion.div>
                   )}
@@ -128,7 +128,7 @@ export default function DarwinStudy({ reducedMotion }) {
                 <BeagleMap className="w-full h-auto" />
               </div>
               <div className="glass-case p-3 parchment !border-[#8a672f]">
-                <p className="kicker !text-[#8a672f] text-center">Adaptive Radiation · Geospizinae</p>
+                <p className="kicker !text-[#6d4a1a] text-center">Adaptive Radiation · Geospizinae</p>
                 <DarwinFinches className="w-full h-auto" />
               </div>
             </div>

@@ -36,7 +36,7 @@ function TreeBranch({ node, depth = 0, onSelect, selected }) {
           }`}
         >
           <span className={`font-serif text-[15px] ${active ? "font-semibold" : "italic text-[#f1e5ca]"}`}>{node.name}</span>
-          {node.trait && <span className={`block text-[11px] ${active ? "text-[#4a2c14]" : "text-[#c9a35b]/80"}`}>{node.trait}</span>}
+          {node.trait && <span className={`block text-[12px] ${active ? "text-[#4a2c14]" : "text-[#c9a35b]/80"}`}>{node.trait}</span>}
         </button>
       </div>
       <AnimatePresence initial={false}>
@@ -112,7 +112,7 @@ export default function EvolutionGallery({ reducedMotion }) {
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
             <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
           </div>
-          <p className="font-serif italic text-[#e8cf99]/75 max-w-3xl mx-auto mt-4 text-lg">
+          <p className="font-serif italic text-[#f5ebce] max-w-3xl mx-auto mt-4 text-lg">
             “There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one…” — Charles Darwin, 1859
           </p>
         </div>
@@ -132,7 +132,7 @@ export default function EvolutionGallery({ reducedMotion }) {
                   activeTimeline === i ? "nameplate !text-[#26150b]" : "border border-[#8a672f]/60 bg-[#2a140d]/60 hover:bg-[#5b3821]"
                 }`}
               >
-                <span className={`font-fell text-[11px] tracking-[0.16em] block ${activeTimeline === i ? "text-[#4a2c14]" : "text-[#c9a35b]"}`}>{item.year}</span>
+                <span className={`font-fell text-[12px] tracking-[0.16em] block ${activeTimeline === i ? "text-[#4a2c14]" : "text-[#c9a35b]"}`}>{item.year}</span>
                 <span className="display text-sm block mt-1 leading-tight">{item.figure}</span>
                 <span className="font-serif italic text-[13px] block opacity-80">{item.theory}</span>
               </button>
@@ -145,7 +145,7 @@ export default function EvolutionGallery({ reducedMotion }) {
             transition={{ duration: 0.3 }}
             className="parchment brass-frame p-5 sm:p-7"
           >
-            <p className="kicker !text-[#8a672f]">{EVOLUTION_TIMELINE[activeTimeline].year} · {EVOLUTION_TIMELINE[activeTimeline].theory}</p>
+            <p className="kicker !text-[#6d4a1a]">{EVOLUTION_TIMELINE[activeTimeline].year} · {EVOLUTION_TIMELINE[activeTimeline].theory}</p>
             <h3 className="display text-2xl text-[#2c1e13] mt-1">{EVOLUTION_TIMELINE[activeTimeline].figure}</h3>
             <p className="font-serif text-[17px] text-[#3a2819] mt-3 leading-relaxed">{EVOLUTION_TIMELINE[activeTimeline].summary}</p>
             <p className="font-serif text-[16px] text-[#2c1e13] mt-3 leading-relaxed">{EVOLUTION_TIMELINE[activeTimeline].detail}</p>
@@ -159,13 +159,13 @@ export default function EvolutionGallery({ reducedMotion }) {
           <div className="brass-frame wood-oak p-4 sm:p-6">
             <p className="kicker flex items-center gap-2"><Dna size={15} /> Natural Selection Simulation · Demonstration</p>
             <h3 className="display text-xl engraved-text mt-1">Beak Depth &amp; Seed Hardness</h3>
-            <p className="font-serif text-[14px] text-[#e8cf99]/75 mt-1">
+            <p className="font-serif text-[14px] text-[#f5ebce] mt-1">
               A simplified quantitative-genetics model inspired by Peter &amp; Rosemary Grant's long-term study of <em>Geospiza fortis</em> in the Galápagos. Heritability h² = 0.75.
             </p>
 
             <div className="parchment p-4 mt-4">
               <div className="flex items-center justify-between gap-3 mb-2">
-                <label htmlFor="env-slider" className="font-fell text-[10px] tracking-[0.16em] text-[#5c442d]">ENVIRONMENTAL SELECTION PRESSURE</label>
+                <label htmlFor="env-slider" className="font-fell text-[11px] tracking-[0.16em] text-[#4a3520]">ENVIRONMENTAL SELECTION PRESSURE</label>
                 <span className="font-serif italic text-[13px] text-[#8c2f22]">Optimum beak ≈ {optimum.toFixed(1)} mm</span>
               </div>
               <input
@@ -177,7 +177,7 @@ export default function EvolutionGallery({ reducedMotion }) {
                 onChange={(e) => setEnv(Number(e.target.value))}
                 className="w-full accent-[#8c2f22]"
               />
-              <div className="flex justify-between font-serif italic text-[12px] text-[#5c442d]">
+              <div className="flex justify-between font-serif italic text-[12px] text-[#4a3520]">
                 <span>Soft small seeds (drought-free)</span><span>Hard large seeds (drought)</span>
               </div>
 
@@ -192,13 +192,13 @@ export default function EvolutionGallery({ reducedMotion }) {
               </svg>
 
               <div className="flex flex-wrap items-center justify-between gap-2 mt-2 border-t border-[#b79b74] pt-3">
-                <span className="font-fell text-[11px] tracking-[0.12em] text-[#2c1e13]">
+                <span className="font-fell text-[12px] tracking-[0.12em] text-[#2c1e13]">
                   GENERATION {history.length} · MEAN {mean.toFixed(2)} mm
                 </span>
                 <div className="flex gap-1.5">
-                  <button type="button" onClick={() => step(1)} className="parchment-btn !py-1.5 !px-3 !text-[10px]"><Play size={13} /> 1 Gen</button>
-                  <button type="button" onClick={() => step(10)} className="parchment-btn !py-1.5 !px-3 !text-[10px]"><FastForward size={13} /> +10 Gens</button>
-                  <button type="button" onClick={reset} className="parchment-btn !py-1.5 !px-2 !text-[10px]" aria-label="Reset simulation"><RotateCcw size={13} /></button>
+                  <button type="button" onClick={() => step(1)} className="parchment-btn !py-1.5 !px-3 !text-[11px]"><Play size={13} /> 1 Gen</button>
+                  <button type="button" onClick={() => step(10)} className="parchment-btn !py-1.5 !px-3 !text-[11px]"><FastForward size={13} /> +10 Gens</button>
+                  <button type="button" onClick={reset} className="parchment-btn !py-1.5 !px-2 !text-[11px]" aria-label="Reset simulation"><RotateCcw size={13} /></button>
                 </div>
               </div>
               <svg viewBox="0 0 420 65" className="w-full mt-3" role="img" aria-label="Mean beak depth across generations">
@@ -209,22 +209,22 @@ export default function EvolutionGallery({ reducedMotion }) {
                 <text x="10" y="12" fontFamily="Georgia,serif" fontSize="9" fill="#8a672f">Mean beak depth over generations →</text>
               </svg>
             </div>
-            <p className="font-serif italic text-[12px] text-[#e8cf99]/60 mt-2 flex items-start gap-1.5"><Info size={13} className="shrink-0 mt-0.5" /> Educational demonstration: selection acts on existing heritable variation; individuals do not change within a lifetime.</p>
+            <p className="font-serif italic text-[12px] text-[#efe0bc]/92 mt-2 flex items-start gap-1.5"><Info size={13} className="shrink-0 mt-0.5" /> Educational demonstration: selection acts on existing heritable variation; individuals do not change within a lifetime.</p>
           </div>
 
           {/* Branching tree */}
           <div className="brass-frame wood-oak p-4 sm:p-6">
             <p className="kicker flex items-center gap-2"><GitBranch size={15} /> Interactive Cladogram</p>
             <h3 className="display text-xl engraved-text mt-1">Branching Evolutionary Tree</h3>
-            <p className="font-serif text-[14px] text-[#e8cf99]/75 mt-1">Select a lineage to read its derived characters and representative specimens. A simplified teaching cladogram, not a complete phylogeny.</p>
+            <p className="font-serif text-[14px] text-[#f5ebce] mt-1">Select a lineage to read its derived characters and representative specimens. A simplified teaching cladogram, not a complete phylogeny.</p>
             <div className="glass-case p-3 sm:p-4 mt-4 max-h-[430px] overflow-y-auto">
               <TreeBranch node={BRANCHING_TREE} onSelect={setSelectedNode} />
             </div>
             <div className="parchment p-4 mt-3">
-              <p className="kicker !text-[#8a672f]">Selected Lineage</p>
+              <p className="kicker !text-[#6d4a1a]">Selected Lineage</p>
               <h4 className="display text-lg text-[#2c1e13]">{selectedNode?.name}</h4>
               <p className="font-serif text-[15px] text-[#3a2819] mt-1">{selectedNode?.trait || "Root of the vertebrate cladogram — craniates with a dorsal nerve cord, notochord and pharyngeal slits."}</p>
-              {selectedNode?.example && <p className="font-serif italic text-[14px] text-[#8a672f] mt-1">Museum examples: {selectedNode.example}</p>}
+              {selectedNode?.example && <p className="font-serif italic text-[14px] text-[#6d4a1a] mt-1">Museum examples: {selectedNode.example}</p>}
             </div>
           </div>
         </div>
@@ -247,7 +247,7 @@ export default function EvolutionGallery({ reducedMotion }) {
                 <thead>
                   <tr className="border-b-2 border-[#8a672f]">
                     {["Structure", "Human", "Bat", "Whale", "Bird"].map((h) => (
-                      <th key={h} className="font-fell text-[10px] tracking-[0.14em] text-[#5c442d] uppercase px-2 py-2">{h}</th>
+                      <th key={h} className="font-fell text-[11px] tracking-[0.14em] text-[#4a3520] uppercase px-2 py-2">{h}</th>
                     ))}
                   </tr>
                 </thead>
@@ -261,7 +261,7 @@ export default function EvolutionGallery({ reducedMotion }) {
                         <td className="font-serif text-[13px] text-[#2c1e13] px-2 py-2">{r.whale}</td>
                         <td className="font-serif text-[13px] text-[#2c1e13] px-2 py-2">{r.bird}</td>
                       </tr>
-                      <tr><td colSpan="5" className="font-serif italic text-[13px] text-[#5c442d] px-2 pb-3 pt-1 border-b-2 border-[#8a672f]/40">{r.conclusion}</td></tr>
+                      <tr><td colSpan="5" className="font-serif italic text-[13px] text-[#4a3520] px-2 pb-3 pt-1 border-b-2 border-[#8a672f]/40">{r.conclusion}</td></tr>
                     </React.Fragment>
                   ))}
                 </tbody>

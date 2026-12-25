@@ -28,7 +28,7 @@ function photoCaption(photo, labelName) {
 function Field({ icon: Icon, label, children }) {
   return (
     <div className="border-t border-[#b79b74]/60 pt-3">
-      <h4 className="flex items-center gap-2 font-fell text-[11px] tracking-[0.18em] text-[#8a672f] uppercase">
+      <h4 className="flex items-center gap-2 font-fell text-[12px] tracking-[0.18em] text-[#6d4a1a] uppercase">
         <Icon size={14} /> {label}
       </h4>
       <div className="font-serif text-[16px] text-[#2c1e13] leading-relaxed mt-1">{children}</div>
@@ -71,16 +71,16 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
           >
             <div className="sticky top-0 z-10 parchment px-5 sm:px-8 py-3 flex items-center justify-between gap-3" style={{ borderBottom: "2px solid var(--brass-deep)" }}>
               <div className="flex items-center gap-3 min-w-0">
-                <span className="nameplate px-2.5 py-1 text-[11px] shrink-0">{info.accession}</span>
-                <span className="font-fell text-[11px] tracking-[0.16em] text-[#8a672f] truncate">
+                <span className="nameplate px-2.5 py-1 text-[12px] shrink-0">{info.accession}</span>
+                <span className="font-fell text-[12px] tracking-[0.16em] text-[#6d4a1a] truncate">
                   {info.curated ? "CURATED SCIENTIFIC PROFILE" : "DEPARTMENTAL LABEL RECORD"}
                 </span>
               </div>
               <div className="flex items-center gap-1.5 shrink-0">
-                <button type="button" onClick={() => setMagnify(!magnify)} className={`parchment-btn !py-1.5 !px-2.5 !text-[10px] ${magnify ? "!bg-[#e6cda1]" : ""}`} title="Toggle magnifying glass on the plate">
+                <button type="button" onClick={() => setMagnify(!magnify)} className={`parchment-btn !py-1.5 !px-2.5 !text-[11px] ${magnify ? "!bg-[#e6cda1]" : ""}`} title="Toggle magnifying glass on the plate">
                   <Search size={14} /> {magnify ? "Lens On" : "Magnify"}
                 </button>
-                <button type="button" onClick={() => window.print()} className="parchment-btn !py-1.5 !px-2.5 !text-[10px] no-print" title="Print this record">
+                <button type="button" onClick={() => window.print()} className="parchment-btn !py-1.5 !px-2.5 !text-[11px] no-print" title="Print this record">
                   <Printer size={14} />
                 </button>
                 <button type="button" onClick={onPrev} className="parchment-btn !py-1.5 !px-2" aria-label="Previous specimen"><ChevronLeft size={15} /></button>
@@ -93,7 +93,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
               {/* Left: plate & taxonomic card */}
               <div>
                 <div className="glass-case parchment !border-[#8a672f] p-3">
-                  <div className="flex flex-wrap items-center justify-between gap-2 font-fell text-[9px] tracking-[0.18em] text-[#8a672f] mb-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2 font-fell text-[9px] tracking-[0.18em] text-[#6d4a1a] mb-2">
                     <span>
                       {view === "photo" ? "SPECIMEN PHOTOGRAPH" : view === "study" ? "CURATORIAL STUDY PLATE" : `PLATE · ${info.plate.toUpperCase()}`}
                     </span>
@@ -116,7 +116,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                   ) : (
                     <Illustration plate={info.plate} magnify={magnify} className="min-h-[200px] max-h-[300px]" />
                   )}
-                  <p className="font-serif italic text-center text-[13px] text-[#5c442d] mt-2">
+                  <p className="font-serif italic text-center text-[13px] text-[#4a3520] mt-2">
                     {info.commonName} — <span className="italic">{info.scientificName}</span>
                   </p>
                   <div className="border-t border-[#b79b74] mt-2 pt-2 space-y-1.5">
@@ -137,10 +137,10 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                     </div>
                     {view === "photo" && photo ? (
                       <>
-                        <p className="font-serif italic text-[12px] text-[#5c442d] leading-snug">
+                        <p className="font-serif italic text-[12px] text-[#4a3520] leading-snug">
                           {photoCaption(photo, specimen.name)}
                         </p>
-                        <p className="font-serif text-[11px] text-[#8a672f] leading-snug">
+                        <p className="font-serif text-[12px] text-[#6d4a1a] leading-snug">
                           Photo: {photo.artist} · <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#8c2f22]">{photo.license}, via Wikimedia Commons</a>
                         </p>
                       </>
@@ -157,12 +157,12 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                 </div>
 
                 <div className="mt-4 border border-[#b79b74] p-4" style={{ background: "rgba(255,250,236,.45)" }}>
-                  <p className="kicker !text-[#8a672f]">Departmental Record</p>
+                  <p className="kicker !text-[#6d4a1a]">Departmental Record</p>
                   <dl className="mt-2 space-y-1.5 font-serif text-[15px]">
-                    <div className="flex justify-between gap-2 ledger-entry pb-1"><dt className="text-[#5c442d]">Label as recorded</dt><dd className="italic text-right">{specimen.name}</dd></div>
-                    <div className="flex justify-between gap-2 ledger-entry pb-1"><dt className="text-[#5c442d]">Accession</dt><dd>{info.accession}</dd></div>
-                    <div className="flex justify-between gap-2 ledger-entry pb-1"><dt className="text-[#5c442d]">Division</dt><dd className="text-right">{info.groupTitle}</dd></div>
-                    <div className="flex justify-between gap-2 pb-1"><dt className="text-[#5c442d]">Shelf register</dt><dd className="text-right">{info.shelfRefs.length ? info.shelfRefs.join("; ") : "Not numbered on shelf register"}</dd></div>
+                    <div className="flex justify-between gap-2 ledger-entry pb-1"><dt className="text-[#4a3520]">Label as recorded</dt><dd className="italic text-right">{specimen.name}</dd></div>
+                    <div className="flex justify-between gap-2 ledger-entry pb-1"><dt className="text-[#4a3520]">Accession</dt><dd>{info.accession}</dd></div>
+                    <div className="flex justify-between gap-2 ledger-entry pb-1"><dt className="text-[#4a3520]">Division</dt><dd className="text-right">{info.groupTitle}</dd></div>
+                    <div className="flex justify-between gap-2 pb-1"><dt className="text-[#4a3520]">Shelf register</dt><dd className="text-right">{info.shelfRefs.length ? info.shelfRefs.join("; ") : "Not numbered on shelf register"}</dd></div>
                   </dl>
                   {info.curatorNote && <p className="font-serif italic text-[13px] text-[#8c2f22] mt-3">✎ {info.curatorNote}</p>}
                 </div>
@@ -171,13 +171,13 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
               {/* Right: full scientific profile */}
               <div className="space-y-4">
                 <div>
-                  <p className="kicker !text-[#8a672f]">Specimen Information · {info.accession}</p>
+                  <p className="kicker !text-[#6d4a1a]">Specimen Information · {info.accession}</p>
                   <h2 className="display text-2xl sm:text-3xl text-[#2c1e13] leading-tight mt-1">{info.commonName}</h2>
                   <p className="font-serif italic text-xl text-[#8c2f22] mt-0.5">{info.scientificName}</p>
                 </div>
 
                 {info.labelNote && (
-                  <p className="font-serif italic text-[14px] text-[#5c442d] border-l-3 border-[#8a672f] pl-3" style={{ borderLeftWidth: 3 }}>
+                  <p className="font-serif italic text-[14px] text-[#4a3520] border-l-3 border-[#8a672f] pl-3" style={{ borderLeftWidth: 3 }}>
                     ✎ {info.labelNote}
                   </p>
                 )}
@@ -191,7 +191,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
 
                 {info.facts?.length > 0 && (
                   <div className="border-t border-[#b79b74]/60 pt-3">
-                    <h4 className="flex items-center gap-2 font-fell text-[11px] tracking-[0.18em] text-[#8a672f] uppercase"><Sparkles size={14} /> Scientific Notes</h4>
+                    <h4 className="flex items-center gap-2 font-fell text-[12px] tracking-[0.18em] text-[#6d4a1a] uppercase"><Sparkles size={14} /> Scientific Notes</h4>
                     <ul className="list-disc pl-5 font-serif text-[15px] text-[#2c1e13] space-y-1 mt-1">
                       {info.facts.map((f, i) => <li key={i}>{f}</li>)}
                     </ul>
@@ -200,8 +200,8 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
 
                 {info.references?.length > 0 && (
                   <div className="border-t border-[#b79b74]/60 pt-3">
-                    <h4 className="flex items-center gap-2 font-fell text-[11px] tracking-[0.18em] text-[#8a672f] uppercase"><BookOpen size={14} /> Selected References</h4>
-                    <ul className="font-serif text-[13px] text-[#5c442d] space-y-1 mt-1">
+                    <h4 className="flex items-center gap-2 font-fell text-[12px] tracking-[0.18em] text-[#6d4a1a] uppercase"><BookOpen size={14} /> Selected References</h4>
+                    <ul className="font-serif text-[13px] text-[#4a3520] space-y-1 mt-1">
                       {info.references.map((r, i) => <li key={i}>• {r}</li>)}
                     </ul>
                   </div>

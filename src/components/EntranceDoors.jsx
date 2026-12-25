@@ -91,7 +91,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
           href={HALL_ART["whale-hall"].sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="absolute bottom-3 right-4 font-serif text-[10px] text-[#e8cf99]/55 hover:text-[#f3b85c] underline"
+          className="absolute bottom-3 right-4 font-serif text-[11px] text-[#f5ebce] hover:text-[#f3b85c] underline"
         >
           Hall photograph: {HALL_ART["whale-hall"].artist} · {HALL_ART["whale-hall"].license}, via Wikimedia Commons
         </a>
@@ -136,7 +136,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
             <button type="button" onClick={handleEnter} className="brass-btn enter-glow text-base px-9 py-4">
               <span>✦</span> Enter the Museum <span>✦</span>
             </button>
-            <p className="font-serif italic text-[#e8cf99]/70 text-sm">
+            <p className="font-serif italic text-[#f3e8c8]/95 text-sm">
               Step inside to explore six exhibition halls, 392 specimens &amp; Darwin's study
             </p>
           </div>
@@ -148,13 +148,13 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
                 setSoundOn(next);
                 museumAudio.setMuted(!next);
               }}
-              className="flex items-center gap-2 text-[#e8cf99]/80 hover:text-[#f1dfb9] transition"
+              className="flex items-center gap-2 text-[#f5ebce] hover:text-[#f1dfb9] transition"
             >
               {soundOn ? <Volume2 size={15} /> : <VolumeX size={15} />}
               {soundOn ? "Atmospheric Sound: On" : "Atmospheric Sound: Off"}
             </button>
             <span className="text-[#c9a35b]/40">|</span>
-            <button type="button" onClick={finish} className="text-[#e8cf99]/70 hover:text-[#f1dfb9] transition">
+            <button type="button" onClick={finish} className="text-[#f3e8c8]/95 hover:text-[#f1dfb9] transition">
               Skip Entrance →
             </button>
           </div>

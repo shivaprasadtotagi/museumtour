@@ -27,7 +27,7 @@ export default function ComparativeLab({ reducedMotion }) {
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
             <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
           </div>
-          <p className="font-serif italic text-[#e8cf99]/75 max-w-2xl mx-auto mt-4 text-lg">
+          <p className="font-serif italic text-[#f5ebce] max-w-2xl mx-auto mt-4 text-lg">
             Compare organ systems across fish, amphibian and mammal; rotate the schematic 3D body plan and work through departmental practicals.
           </p>
         </div>
@@ -36,19 +36,19 @@ export default function ComparativeLab({ reducedMotion }) {
           <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <div className="flex gap-1.5 flex-wrap" role="tablist" aria-label="Select comparative species">
               {COMPARATIVE_ANATOMY.species.map((s) => (
-                <button key={s.id} type="button" role="tab" aria-selected={speciesId === s.id} onClick={() => { setSpeciesId(s.id); museumAudio.playPageTurn(); }} className={`brass-btn !text-[10px] !px-3 ${speciesId === s.id ? "!bg-[#8a5a31]" : ""}`}>
+                <button key={s.id} type="button" role="tab" aria-selected={speciesId === s.id} onClick={() => { setSpeciesId(s.id); museumAudio.playPageTurn(); }} className={`brass-btn !text-[11px] !px-3 ${speciesId === s.id ? "!bg-[#8a5a31]" : ""}`}>
                   {s.label}
                 </button>
               ))}
             </div>
-            <span className="font-fell text-[10px] tracking-[0.16em] text-[#e8cf99]/75">LAYER TOGGLES · 4 SYSTEMS</span>
+            <span className="font-fell text-[11px] tracking-[0.16em] text-[#f5ebce]">LAYER TOGGLES · 4 SYSTEMS</span>
           </div>
 
           <div className="grid lg:grid-cols-[0.95fr_1.05fr] gap-6">
             {/* Engraved illustration + 3D */}
             <div className="space-y-4">
               <div className="glass-case p-3 sm:p-5">
-                <div className="flex items-center justify-between font-fell text-[10px] tracking-[0.18em] text-[#e8cf99]/80 mb-3">
+                <div className="flex items-center justify-between font-fell text-[11px] tracking-[0.18em] text-[#f5ebce] mb-3">
                   <span>PLATE · {species.label.toUpperCase()}</span>
                   <span>{layer.toUpperCase()} LAYER</span>
                 </div>
@@ -58,10 +58,10 @@ export default function ComparativeLab({ reducedMotion }) {
               </div>
               <div className="glass-case p-2">
                 <p className="kicker flex items-center gap-2 px-2 pt-1"><Rotate3d size={14} /> Rotatable Schematic 3D Model · Demonstration</p>
-                <Suspense fallback={<div className="h-[300px] flex items-center justify-center font-serif italic text-[#e8cf99]/70">Preparing anatomical model…</div>}>
+                <Suspense fallback={<div className="h-[300px] flex items-center justify-center font-serif italic text-[#f3e8c8]/95">Preparing anatomical model…</div>}>
                   <Specimen3D species={speciesId} layer={layer} reducedMotion={reducedMotion} />
                 </Suspense>
-                <p className="font-serif italic text-[11px] text-[#e8cf99]/60 px-2 pb-1 text-center">Colour-coded teaching schematic — not a specimen scan or medical diagnostic model.</p>
+                <p className="font-serif italic text-[12px] text-[#efe0bc]/92 px-2 pb-1 text-center">Colour-coded teaching schematic — not a specimen scan or medical diagnostic model.</p>
               </div>
             </div>
 
@@ -78,7 +78,7 @@ export default function ComparativeLab({ reducedMotion }) {
                     }`}
                   >
                     <span className="display text-sm block">{sys.label}</span>
-                    <span className={`font-serif italic text-[13px] ${layer === sys.id ? "text-[#4a2c14]" : "text-[#e8cf99]/65"}`}>{sys.note}</span>
+                    <span className={`font-serif italic text-[13px] ${layer === sys.id ? "text-[#4a2c14]" : "text-[#efe0bc]/94"}`}>{sys.note}</span>
                   </button>
                 ))}
               </div>
@@ -89,10 +89,10 @@ export default function ComparativeLab({ reducedMotion }) {
                 transition={{ duration: 0.28 }}
                 className="parchment brass-frame p-5 sm:p-6"
               >
-                <p className="kicker !text-[#8a672f]">{species.label} · {COMPARATIVE_ANATOMY.systems.find((s) => s.id === layer)?.label}</p>
+                <p className="kicker !text-[#6d4a1a]">{species.label} · {COMPARATIVE_ANATOMY.systems.find((s) => s.id === layer)?.label}</p>
                 <h3 className="display text-2xl text-[#2c1e13] mt-1">{species.label}</h3>
                 <p className="font-serif text-[17px] text-[#2c1e13] leading-relaxed mt-3">{species.systems[layer]}</p>
-                <p className="font-serif italic text-[13px] text-[#8a672f] mt-4 border-t border-[#b79b74] pt-3">
+                <p className="font-serif italic text-[13px] text-[#6d4a1a] mt-4 border-t border-[#b79b74] pt-3">
                   Compare this system across the three species using the tabs above; note which features reflect shared ancestry (homology) and which reflect adaptation to habitat.
                 </p>
               </motion.div>
@@ -105,30 +105,30 @@ export default function ComparativeLab({ reducedMotion }) {
           <div className="text-center mb-6">
             <p className="kicker flex items-center justify-center gap-2"><Microscope size={16} /> Virtual Practical Sessions</p>
             <h3 className="display text-2xl engraved-text mt-1">Departmental Workbench</h3>
-            <p className="font-serif italic text-[#e8cf99]/70 mt-2">Structured observation exercises designed for undergraduate zoology practicals.</p>
+            <p className="font-serif italic text-[#f3e8c8]/95 mt-2">Structured observation exercises designed for undergraduate zoology practicals.</p>
           </div>
           <div className="flex flex-wrap justify-center gap-2 mb-5">
             {VIRTUAL_PRACTICALS.map((p) => (
-              <button key={p.id} type="button" onClick={() => setPracticalId(p.id)} className={`brass-btn !text-[10px] ${practicalId === p.id ? "!bg-[#8a5a31]" : ""}`}>{p.title.split("·")[0].trim()}</button>
+              <button key={p.id} type="button" onClick={() => setPracticalId(p.id)} className={`brass-btn !text-[11px] ${practicalId === p.id ? "!bg-[#8a5a31]" : ""}`}>{p.title.split("·")[0].trim()}</button>
             ))}
           </div>
           <div className="parchment brass-frame p-5 sm:p-7 grid lg:grid-cols-[1.25fr_0.75fr] gap-7">
             <div>
-              <p className="kicker !text-[#8a672f]">{practical.duration}</p>
+              <p className="kicker !text-[#6d4a1a]">{practical.duration}</p>
               <h4 className="display text-2xl text-[#2c1e13] mt-1">{practical.title}</h4>
-              <p className="font-serif text-[15px] text-[#5c442d] italic mt-2">Objective: {practical.objective}</p>
+              <p className="font-serif text-[15px] text-[#4a3520] italic mt-2">Objective: {practical.objective}</p>
               <ol className="mt-4 space-y-3">
                 {practical.steps.map((step, i) => (
                   <li key={i} className="flex gap-3 font-serif text-[16px] text-[#2c1e13] leading-relaxed">
-                    <span className="nameplate w-7 h-7 shrink-0 flex items-center justify-center text-[11px]">{i + 1}</span>
+                    <span className="nameplate w-7 h-7 shrink-0 flex items-center justify-center text-[12px]">{i + 1}</span>
                     <span>{step}</span>
                   </li>
                 ))}
               </ol>
             </div>
             <div className="border-l-2 border-[#8a672f]/40 pl-5">
-              <p className="kicker !text-[#8a672f] flex items-center gap-2"><BookOpen size={14} /> Observation Checklist</p>
-              <p className="font-serif italic text-[13px] text-[#5c442d] mt-1">Tick each item as you complete it in the gallery cabinets.</p>
+              <p className="kicker !text-[#6d4a1a] flex items-center gap-2"><BookOpen size={14} /> Observation Checklist</p>
+              <p className="font-serif italic text-[13px] text-[#4a3520] mt-1">Tick each item as you complete it in the gallery cabinets.</p>
               <ul className="mt-3 space-y-2">
                 {practical.checklist.map((item, i) => {
                   const k = `${key}-${i}`;
@@ -136,14 +136,14 @@ export default function ComparativeLab({ reducedMotion }) {
                   return (
                     <li key={i}>
                       <button type="button" onClick={() => setChecks((c) => ({ ...c, [k]: !c[k] }))} className="flex items-start gap-2 text-left font-serif text-[15px] text-[#2c1e13] hover:text-[#8c2f22]">
-                        {done ? <CheckSquare size={17} className="text-[#8c2f22] shrink-0 mt-0.5" /> : <Square size={17} className="text-[#8a672f] shrink-0 mt-0.5" />}
-                        <span className={done ? "line-through opacity-60" : ""}>{item}</span>
+                        {done ? <CheckSquare size={17} className="text-[#8c2f22] shrink-0 mt-0.5" /> : <Square size={17} className="text-[#6d4a1a] shrink-0 mt-0.5" />}
+                        <span className={done ? "line-through opacity-80" : ""}>{item}</span>
                       </button>
                     </li>
                   );
                 })}
               </ul>
-              <p className="font-fell text-[10px] tracking-[0.14em] text-[#8a672f] mt-5">
+              <p className="font-fell text-[11px] tracking-[0.14em] text-[#6d4a1a] mt-5">
                 {practical.checklist.filter((_, i) => checks[`${key}-${i}`]).length} OF {practical.checklist.length} OBSERVATIONS COMPLETED
               </p>
             </div>

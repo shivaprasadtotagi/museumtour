@@ -49,7 +49,7 @@ export default function Illustration({
         </div>
       )}
       {caption && (
-        <p className="text-center font-fell text-[10px] tracking-[0.18em] text-[#8a672f] uppercase mt-1">
+        <p className="text-center font-fell text-[11px] tracking-[0.18em] text-[#6d4a1a] uppercase mt-1">
           {caption}
         </p>
       )}

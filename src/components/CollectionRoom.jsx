@@ -64,7 +64,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
             <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
           </div>
-          <p className="font-serif italic text-[#e8cf99]/75 max-w-2xl mx-auto mt-4 text-lg">
+          <p className="font-serif italic text-[#f5ebce] max-w-2xl mx-auto mt-4 text-lg">
             Every name transcribed from the departmental inventories, with accession numbers, shelf cross-references and illustrated scientific profiles. Select any label to open its parchment record.
           </p>
           <HallArtwork art={HALL_ART["specimen-jars"]} height="h-40 sm:h-52" className="mt-7" />
@@ -74,7 +74,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
         <div className="brass-frame wood-oak p-4 sm:p-6 mb-6">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <div className="relative flex-1 min-w-[240px]">
-              <Search size={17} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#8a672f]" />
+              <Search size={17} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#6d4a1a]" />
               <input
                 id="museum-search"
                 type="search"
@@ -85,17 +85,17 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                 style={{ border: "2px solid var(--brass-deep)" }}
                 aria-label="Search specimens"
               />
-              {query && <button type="button" onClick={() => setQuery("")} className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8a672f]" aria-label="Clear search"><X size={16} /></button>}
+              {query && <button type="button" onClick={() => setQuery("")} className="absolute right-3 top-1/2 -translate-y-1/2 text-[#6d4a1a]" aria-label="Clear search"><X size={16} /></button>}
             </div>
             <div className="flex gap-1.5 flex-wrap">
               {[["all", "All 22 Divisions"], ["invertebrates", "Invertebrates"], ["vertebrates", "Vertebrates"]].map(([id, label]) => (
-                <button key={id} type="button" onClick={() => setHall(id)} className={`brass-btn !text-[10px] !px-3 ${hallFilter === id ? "!bg-[#8a5a31]" : ""}`}>{label}</button>
+                <button key={id} type="button" onClick={() => setHall(id)} className={`brass-btn !text-[11px] !px-3 ${hallFilter === id ? "!bg-[#8a5a31]" : ""}`}>{label}</button>
               ))}
             </div>
             <button
               type="button"
               onClick={() => setOnlyProfiles(!onlyProfiles)}
-              className={`brass-btn !text-[10px] !px-3 ${onlyProfiles ? "!bg-[#8a5a31]" : ""}`}
+              className={`brass-btn !text-[11px] !px-3 ${onlyProfiles ? "!bg-[#8a5a31]" : ""}`}
               title="Show only specimens with a full written scientific profile"
             >
               <ScrollText size={14} /> Full Profiles ({Object.keys(PROFILES).length})
@@ -113,7 +113,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                 key={g.id}
                 type="button"
                 onClick={() => toggleGroup(g.id)}
-                className={`px-2.5 py-1 font-fell text-[10px] tracking-[0.08em] transition ${
+                className={`px-2.5 py-1 font-fell text-[11px] tracking-[0.08em] transition ${
                   activeGroups.includes(g.id) ? "nameplate" : "engraved-text hover:bg-[#5b3821]"
                 }`}
                 style={{ border: "1px solid rgba(201,163,91,.4)" }}
@@ -126,11 +126,11 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
 
           {/* A–Z index */}
           <div className="flex flex-wrap items-center gap-0.5 border-t border-[#8a672f]/60 pt-3">
-            <button type="button" onClick={() => setLetter("")} className={`px-2 py-0.5 font-fell text-[11px] ${!letter ? "nameplate" : "text-[#e8cf99]/70 hover:text-[#f1dfb9]"}`}>ALL</button>
+            <button type="button" onClick={() => setLetter("")} className={`px-2 py-0.5 font-fell text-[12px] ${!letter ? "nameplate" : "text-[#f3e8c8]/95 hover:text-[#f1dfb9]"}`}>ALL</button>
             {ALPHABET.map((c) => (
-              <button key={c} type="button" onClick={() => setLetter(letter === c ? "" : c)} className={`px-1.5 py-0.5 font-fell text-[11px] ${letter === c ? "nameplate" : "text-[#e8cf99]/70 hover:text-[#f1dfb9]"}`}>{c}</button>
+              <button key={c} type="button" onClick={() => setLetter(letter === c ? "" : c)} className={`px-1.5 py-0.5 font-fell text-[12px] ${letter === c ? "nameplate" : "text-[#f3e8c8]/95 hover:text-[#f1dfb9]"}`}>{c}</button>
             ))}
-            <button type="button" onClick={reset} className="ml-auto font-fell text-[10px] tracking-widest text-[#e8cf99]/70 hover:text-[#f1dfb9]">RESET FILTERS ✕</button>
+            <button type="button" onClick={reset} className="ml-auto font-fell text-[11px] tracking-widest text-[#f3e8c8]/95 hover:text-[#f1dfb9]">RESET FILTERS ✕</button>
           </div>
         </div>
 
@@ -140,13 +140,13 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
             {activeGroups.length === 1 ? ` · ${MUSEUM_DATA.groups.find((g) => g.id === activeGroups[0])?.title}` : ""}
             {letter ? ` · INITIAL ${letter}` : ""}
           </p>
-          <p className="font-serif italic text-sm text-[#e8cf99]/60">Click any name to open its parchment record with the magnifying glass</p>
+          <p className="font-serif italic text-sm text-[#efe0bc]/92">Click any name to open its parchment record with the magnifying glass</p>
         </div>
 
         {results.length === 0 ? (
           <div className="parchment brass-frame p-10 text-center">
             <p className="display text-2xl text-[#2c1e13]">No labels match this inquiry</p>
-            <p className="font-serif italic text-[#5c442d] mt-2">Try a genus name, clear the division filter, or reset all filters.</p>
+            <p className="font-serif italic text-[#4a3520] mt-2">Try a genus name, clear the division filter, or reset all filters.</p>
             <button type="button" onClick={reset} className="parchment-btn mt-4">Reset Filters</button>
           </div>
         ) : view === "plaques" ? (
@@ -176,13 +176,13 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                     <Illustration plate={getProfile(s.name)?.plate || MUSEUM_DATA.groups.find((g) => g.id === s.groupId)?.plate || "shell"} className="w-16 h-16 shrink-0 border border-[#9a7540] p-0.5" />
                   )}
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-center justify-between font-fell text-[9px] tracking-[0.16em] text-[#8a672f] mb-1">
+                    <div className="flex items-center justify-between font-fell text-[9px] tracking-[0.16em] text-[#6d4a1a] mb-1">
                       <span>{s.accession}</span>
                       <span>{SPECIMEN_PHOTOS[s.accession] ? "✦ PHOTO" : STUDY_PLATES[s.accession] ? "✦ STUDY PLATE" : getProfile(s.name) ? "✦ PROFILE" : s.shelfRefs.length ? "JAR REGISTER" : "LABEL"}</span>
                     </div>
                     <p className="font-serif italic font-semibold text-[18px] text-[#2c1e13] group-hover:text-[#8c2f22] leading-snug">{s.name}</p>
-                    <p className="font-fell text-[9px] tracking-[0.12em] text-[#5c442d] mt-1 truncate uppercase">{s.groupTitle}</p>
-                    {s.shelfRefs.length > 0 && <p className="font-serif text-[12px] text-[#8a672f] mt-1 truncate">{s.shelfRefs.join(" · ")}</p>}
+                    <p className="font-fell text-[9px] tracking-[0.12em] text-[#4a3520] mt-1 truncate uppercase">{s.groupTitle}</p>
+                    {s.shelfRefs.length > 0 && <p className="font-serif text-[12px] text-[#6d4a1a] mt-1 truncate">{s.shelfRefs.join(" · ")}</p>}
                   </div>
                 </div>
               </motion.button>
@@ -194,22 +194,22 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
               <thead>
                 <tr className="border-b-2 border-[#8a672f]" style={{ background: "rgba(201,163,91,.18)" }}>
                   {["Accession", "Name as recorded", "Division", "Shelf Register", "Notes"].map((h) => (
-                    <th key={h} className="font-fell text-[10px] tracking-[0.16em] text-[#5c442d] uppercase px-4 py-3 whitespace-nowrap">{h}</th>
+                    <th key={h} className="font-fell text-[11px] tracking-[0.16em] text-[#4a3520] uppercase px-4 py-3 whitespace-nowrap">{h}</th>
                   ))}
                 </tr>
               </thead>
               <tbody>
                 {results.slice(0, visibleCount).map((s) => (
                   <tr key={s.accession} onClick={() => onOpenSpecimen(s)} className="ledger-entry cursor-pointer hover:bg-[#e8d5b0]/40 transition">
-                    <td className="font-fell text-[11px] text-[#8a672f] px-4 py-2 whitespace-nowrap">
+                    <td className="font-fell text-[12px] text-[#6d4a1a] px-4 py-2 whitespace-nowrap">
                       <span className="flex items-center gap-2">
                         {(SPECIMEN_PHOTOS[s.accession] || STUDY_PLATES[s.accession]) && <img src={(SPECIMEN_PHOTOS[s.accession] || STUDY_PLATES[s.accession]).src} alt="" loading="lazy" decoding="async" className="w-9 h-9 object-cover border border-[#9a7540] bg-[#e8dcc4]" />}
                         {s.accession}
                       </span>
                     </td>
                     <td className="font-serif italic font-semibold text-[17px] text-[#2c1e13] px-4 py-2">{s.name}</td>
-                    <td className="font-serif text-[14px] text-[#5c442d] px-4 py-2">{s.groupTitle}</td>
-                    <td className="font-serif text-[13px] text-[#8a672f] px-4 py-2 whitespace-nowrap">{s.shelfRefs.join("; ") || "—"}</td>
+                    <td className="font-serif text-[14px] text-[#4a3520] px-4 py-2">{s.groupTitle}</td>
+                    <td className="font-serif text-[13px] text-[#6d4a1a] px-4 py-2 whitespace-nowrap">{s.shelfRefs.join("; ") || "—"}</td>
                     <td className="font-serif italic text-[13px] text-[#8c2f22] px-4 py-2 max-w-xs truncate">{s.note || "—"}</td>
                   </tr>
                 ))}
@@ -233,21 +233,21 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
             <h3 className="display text-xl engraved-text mt-1 mb-3">Verbatim Jar Order · 157 Jars</h3>
             <div className="flex flex-wrap gap-1.5 mb-4">
               {MUSEUM_DATA.shelves.map((s) => (
-                <button key={s.id} type="button" onClick={() => setShelfTab(s.id)} className={`brass-btn !text-[10px] !px-3 ${shelfTab === s.id ? "!bg-[#8a5a31]" : ""}`}>
+                <button key={s.id} type="button" onClick={() => setShelfTab(s.id)} className={`brass-btn !text-[11px] !px-3 ${shelfTab === s.id ? "!bg-[#8a5a31]" : ""}`}>
                   Shelf {s.numeral} · {s.items.length} jars
                 </button>
               ))}
             </div>
             <div className="glass-case p-3 sm:p-4 parchment !border-[#8a672f]">
               <h4 className="display text-lg text-[#2c1e13]">{shelf.title}</h4>
-              <p className="font-serif italic text-[14px] text-[#5c442d] mb-3">{shelf.subtitle}</p>
+              <p className="font-serif italic text-[14px] text-[#4a3520] mb-3">{shelf.subtitle}</p>
               <ol className="grid sm:grid-cols-2 gap-x-5 gap-y-1">
                 {shelf.items.map((label, i) => {
                   const match = MUSEUM_DATA.specimens.find((s) => s.name.toLowerCase() === label.toLowerCase() ||
                     s.name.toLowerCase().startsWith(label.split(" (")[0].toLowerCase()) && label.split(" (")[0].length > 4);
                   return (
                     <li key={i} className="ledger-entry py-1 flex items-baseline gap-2">
-                      <span className="font-fell text-[10px] text-[#8a672f] w-7 shrink-0">{String(i + 1).padStart(2, "0")}.</span>
+                      <span className="font-fell text-[11px] text-[#6d4a1a] w-7 shrink-0">{String(i + 1).padStart(2, "0")}.</span>
                       {match ? (
                         <button type="button" onClick={() => onOpenSpecimen(match)} className="font-serif italic text-[15px] text-[#2c1e13] hover:text-[#8c2f22] text-left underline decoration-[#b79b74]/50 underline-offset-2">
                           {label}
@@ -277,9 +277,9 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                         ) : (
                           <span className="font-serif italic text-[16px] text-[#2c1e13]">{p.name}</span>
                         )}
-                        <p className="font-serif text-[12px] text-[#5c442d]">{p.note}</p>
+                        <p className="font-serif text-[12px] text-[#4a3520]">{p.note}</p>
                       </div>
-                      <span className="font-fell text-[9px] tracking-widest text-[#8a672f] shrink-0 mt-1">{p.group.toUpperCase()}</span>
+                      <span className="font-fell text-[9px] tracking-widest text-[#6d4a1a] shrink-0 mt-1">{p.group.toUpperCase()}</span>
                     </li>
                   );
                 })}
