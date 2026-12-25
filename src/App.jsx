@@ -168,9 +168,13 @@ export default function App() {
                     [Object.keys(PROFILES).length, "Scientific Profiles"],
                     [MUSEUM_DATA.preparations.length, "Anatomical Preps"]
                   ].map(([n, label]) => (
-                    <div key={label} className="glass-case parchment !border-[#8a672f] py-4 px-2 exhibit-card glow-frame">
-                      <span className="display text-2xl sm:text-3xl text-[#7a2418] block">{n}</span>
-                      <span className="font-fell text-[10px] tracking-[0.16em] text-[#5a3a12] uppercase">{label}</span>
+                    <div key={label} className="gold-plaque exhibit-card">
+                      <span className="gold-rivet" style={{ top: 8, left: 8 }} aria-hidden="true" />
+                      <span className="gold-rivet" style={{ top: 8, right: 8 }} aria-hidden="true" />
+                      <span className="gold-rivet" style={{ bottom: 8, left: 8 }} aria-hidden="true" />
+                      <span className="gold-rivet" style={{ bottom: 8, right: 8 }} aria-hidden="true" />
+                      <span className="gold-numeral">{n}</span>
+                      <span className="font-fell text-[10px] sm:text-[11px] tracking-[0.15em] uppercase stat-label">{label}</span>
                     </div>
                   ))}
                 </div>
