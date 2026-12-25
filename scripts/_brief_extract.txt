@@ -1,0 +1,778 @@
+===PAGE 1===
+NATURAL HISTORY  /  DIGITAL COLLECTION
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 01
+NATURAL HISTORY COLLECTION / DIGITAL MUSEUM
+Zoology Museum
+OpenCode Master Brief
+& Specimen Catalogue
+An animated Victorian English natural-history museum for
+degree-level zoology students
+22 376 1 integrated PDF
+Taxonomic galleries Catalogue entries Build prompt + structured data
+Prepared for a professor-led teaching museum. The catalogue preserves original collection labels
+while distinguishing scientific names, common names, legacy nomenclature and unresolved
+identifications.
+How to use this PDF
+Give this entire PDF to OpenCode with your original website prompt. Ask it to implement the build
+brief and use the embedded JSON attachment as the specimen data source. The same content
+also appears as selectable text in Part II, so the file remains useful if attachment extraction is
+unavailable.
+Do not treat these entries as 376 confirmed species. Some are genera, families, orders, life stages, historical
+names and possible duplicate or related labels. The document is an editorial teaching draft, not a formal
+taxonomic determination.
+Edition 1.0 | 25 December 2026
+===PAGE 2===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 02
+Part I. OpenCode build brief
+Paste the following instruction into OpenCode alongside this PDF. It supplements the original Victorian-style
+museum prompt.
+Master implementation prompt
+Build a complete, responsive, interactive digital zoology museum for undergraduate
+degree students and faculty, using the entire attached PDF as the source of truth. The
+museum must feel like a nineteenth-century English natural-history institution: dark
+oak, polished walnut, antique brass, parchment, arched cabinets and warm exhibition
+light. It must be academically clear, elegant and accessible, not a game interface or a
+generic dashboard.
+Data requirement: Import all 376 catalogue entries in 22 galleries. Preserve every original label,
+gallery order and digital ID. Use the suggested working name separately; show uncertainty and
+original labels on exhibit detail pages. Never fabricate a species identification, collection locality,
+accession number, image or conservation assessment.
+Architecture: Use React, TypeScript and Vite (or the existing repository stack if already
+established). Use a reusable component system and local JSON data; no paid API or backend is
+necessary for the first release. If a backend already exists, preserve it. Provide a working app, not
+a mockup.
+Deliverable: Implement working navigation, a searchable specimen catalogue, gallery pages,
+specimen details, comparison and study tools. Include responsive layouts, accessible interactions,
+real links, loading/empty/error states, test coverage and a README with commands for local
+development and production build.
+Instruction to import the data
+This PDF contains an embedded attachment named zoology-museum-catalogue.json (UTF-8
+JSON). Extract it directly and place it at src/data/specimens.json or an equivalent data folder. If
+OpenCode can read only PDF text, parse the repeated catalogue cards/tables and validate the
+counts against the index; do not retype or generate missing rows.
+Optional extraction command (requires Python and PyMuPDF):
+python -c "import fitz,pathlib; p=fitz.open('Zoology_Museum_OpenCode_Master_Brief_and_Catalogue.pdf');
+pathlib.Path('zoology-museum-catalogue.json').write_bytes(p.embfile_get('zoology-museum-catalogue.json'))"
+Audience and learning goals
+Degree zoology students, faculty, visitors and practical-examination revision. Prioritize
+classification, identifying features, habitat, adaptations, ecological role, evolutionary comparisons
+and correct interpretation of historical specimen labels.
+===PAGE 3===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 03
+Visual identity & motion direction
+Reference mood: an original Victorian English natural-history gallery, informed by period materials
+and scientific typography, without copying any existing museum website.
+Design element Implementation
+Palette Dark oak #2B1C13; walnut #4C3325; antique brass #B48B4A; parchment #F1E4CA; warm
+ivory #FFF9EE; muted forest green #435546. Use high-contrast text.
+Typography Elegant readable serif for display headings (e.g., locally available Cormorant Garamond or
+Georgia); clean humanist sans for labels and long content. Italicize scientific genus/species
+names only.
+Materials Subtle grain, thin brass borders, textured parchment, glass-fronted display cases and
+stone-like gallery arches. Keep text areas simple, bright and readable.
+Lighting Warm amber museum spotlight and gently shaded cabinets; no muddy dark-on-dark
+typography. Keep specimen images neutral for scientific comparison.
+Photography Prefer authenticated museum specimen photographs supplied by the institution. Otherwise
+use appropriately licensed scientific images from authoritative repositories, with attribution
+and a reference-image badge.
+Motion Slow, restrained and purpose-driven; cabinet door or card reveal, soft entrance transitions,
+subtle depth on hover, gallery transitions and optional interactive diagrams.
+Accessibility Respect prefers-reduced-motion: remove parallax, autoplay and large movement. Provide
+keyboard focus, alt text, contrast, readable labels and touch targets. No forced animation.
+Homepage composition
+An immersive hero with a museum corridor or oak display cabinets; museum title, concise
+academic purpose and two primary actions: Explore galleries and Search specimens. Follow with
+gallery navigation grouped into invertebrates and chordates, a featured teaching specimen, and a
+concise museum/about footer.
+Animation cues
+Cabinet reveal: 250-400 ms fade/translate; exhibit hover: slight perspective and highlight; page
+transitions: 200-300 ms; anatomy diagrams: animate only on user activation; timeline and scroll
+effects must never hide content. Use CSS transitions or a lightweight existing motion library. No
+background music or distracting autoplay.
+===PAGE 4===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 04
+Website structure & interactions
+Route or view Required behaviour
+/ Museum entrance, featured gallery, search shortcut, clear overview and institutional
+placeholders only where needed.
+/galleries 22 display cabinets with gallery title, record count and modern classification note. Group
+visually into invertebrates and chordate collections.
+/galleries/:id Gallery introduction, specimens in original sequence, search/filter/sort and visible result
+count. Show modern context alongside historical title.
+/specimens All 376 entries; fast text search of original labels, working names, classification and
+features; filter by gallery, status and habitat; pagination or virtualization.
+/specimens/:id Detailed exhibit with name, original label, identification status, classification, habitat,
+diagnostic features, significance, source guidance and related records. Display photo
+provenance and unknown fields honestly.
+/compare Select up to 3 records; align classification, habitat, features, significance and status in
+readable comparison columns.
+/study Flashcard/revision mode, gallery quizzes based on documented facts and identification
+comparisons; avoid uncertain labels in graded species questions.
+/about Museum purpose, catalogue provenance, acknowledgement, reference authorities and
+contact (only user supplied).
+Specimen exhibit layout
+Left: photo or neutral placeholder, caption, image license and zoom where useful. Right: museum
+label with working display name, original label and digital ID. Below: four clearly labelled sections
+(Classification, Habitat & range, Identifying characteristics, Biological significance), related labels
+and curator-review note. Use previous/next links within the same gallery.
+Professor and student modes
+Offer a simple presentation mode with large cards and next/previous controls for lectures. On a
+student study page, let users filter by practical topic, hide/reveal the identification answer, mark
+reviewed specimens and save non-sensitive progress locally. Never grade guessed taxonomy as
+fact.
+===PAGE 5===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 05
+Data contract & editorial safeguards
+Import the embedded JSON as the canonical editable dataset. The museum label is archival
+evidence; the working name is an editorial normalization, not an accession determination.
+Field Meaning / rule
+id, galleryId Stable generated key, e.g. ZM-01-001 and gallery 01; not an accession
+number. Keep all IDs unique.
+originalLabel, workingName Original is immutable. Working name can be normalized, broader, legacy or
+uncertain. Search both.
+statusCode, status, nameRank S = scientific label supplied; C = common/group/stage label; L =
+normalized/legacy label; U = unresolved. Rank is conservative and can be
+non-species.
+scientificName Only populated for supplied scientific genus/species labels or selected checked
+mappings; null means not assigned. This is a nomenclature field, not verified
+specimen identification.
+commonNameOrGroup Conventional English name or broader descriptive group when available, not a
+mutually exclusive species identity.
+classificationContext Known or proposed narrower taxonomy. Combine with gallery modern context;
+do not mechanically prepend original phylum to flagged misfiled records.
+typicalHabitatAndRange Typical habitat / broad geographic range only. Never convert to collection
+locality.
+identifyingCharacteristics Short comparative diagnostic or descriptive features. Not a definitive key for
+every species.
+biologicalAndTeachingSignificance Educational and ecological relevance; may include curator-review instruction or
+source check ID.
+relatedRecordIds Possible equivalence, overlap or comparison only. Do not silently merge.
+sourceGuidanceIds,
+checkedReferenceIds
+Guidance identifies taxonomic authority for future verification. Checked
+reference IDs indicate selected direct name checks.
+image, museumAccessionNumber,
+collectionLocality,
+preservationMethod
+Unknown until supplied. Null by design; omit from public details or clearly mark
+not recorded.
+specimenIdentificationVerified False for all records: no physical specimen or label photograph was examined.
+Images and content policy
+Use uploaded images of your museum first. Image licensing must be recorded per asset. For
+unresolved records use a neutral cabinet thumbnail reading “Specimen photograph pending”;
+never display a fabricated organism. For confirmed genus-only records, label any representative
+illustration at genus level, not as the exact specimen. No conservation status unless checked for a
+securely identified species and dated.
+===PAGE 6===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 06
+Catalogue QA & release checks
+Classification rules
+Retain historical gallery names for familiarity, with modern explanatory context. Porifera and
+Cnidaria are separate phyla; “Coelenterata” is historical. Nematoda is the modern roundworm
+phylum and “Aschelminthes” is obsolete as a formal grouping. Amphineura and Protochordata are
+historical terms. Amphioxus is a cephalochordate, not a tunicate. “Pisces” is an informal umbrella:
+distinguish jawless, cartilaginous, ray-finned and lobe-finned fishes.
+Selected name checks and corrections
+Original label Working treatment
+Fistularia serrata Fistularia petimba is the accepted mapping in WoRMS [R09].
+Spongodes Historical soft-coral usage, potentially Cnidaria, not Porifera [R10]. Retain
+original placement with review flag.
+Teuthis Historical genus mapped to Acanthurus by WoRMS [R11]. No exact species
+inferred.
+Cacopus Historical substitute name for Uperodon in AMNH database [R12].
+Bombay duck Harpadon nehereus, a fish, not a bird [R13].
+Rhinobatus, Limnea, Tetradon,
+Herpadon
+Probable spelling corrections to Rhinobatos, Lymnaea, Tetraodon, Harpadon;
+verify specimen identity.
+Synapterus, Rhynocbdella,
+Chorinamous, Heterogobius,
+Eterogobius, Lactrius, Sciaenaglauca
+Uncertain fish labels: inspect original labels and compare against
+Eschmeyer/FishBase before publication.
+Sisy / Lais, Isoel, Teal / cotton,
+Basking fish
+Unresolved or non-unique common labels. Keep searchable, avoid assigning
+species or photos.
+Acceptance checklist
+1. Build succeeds; no missing assets or dead routes. 2. Exactly 22 galleries and 376 unique IDs;
+original ordering retained. 3. Search finds both original and working names. 4. Unresolved records
+show caution, not fake species. 5. Keyboard, mobile and reduced-motion tests pass. 6.
+Comparative and study modes use the real data. 7. Image-credit and provenance fields render
+accurately. 8. README documents how a professor can edit specimen data.
+===PAGE 7===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 07
+Part II. Specimen catalogue
+22 galleries / 376 records / 100% of supplied list rows retained
+The following tables contain the complete catalogue in original gallery and item order. A row is a
+supplied inventory label, not necessarily a unique organism or exact species. Use the original and
+working names together, especially when historical terminology is present.
+Exhibit status Count Interpretation
+S 169 Scientific label provided. Preserve rank; not a confirmed physical identification.
+C 124 Common name, broader group, stage or caste; do not invent a species.
+L 70 Normalized wording, synonym, proposed name or historical label. Verify before
+claiming identity.
+U 13 Unresolved / requires original label and specimen inspection.
+Gallery inventory
+Gallery Records Gallery Record
+s
+01 PORIFERA 8 12 MOLLUSCA - BIVALVIA 9
+02 CNIDARIA (COELENTERATA) 17 13 MOLLUSCA - CEPHALOPODA 3
+03 PLATYHELMINTHES 4 14 MOLLUSCA - AMPHINEURA 2
+04 NEMATODA / ASCHELMINTHES 2 15 ECHINODERMATA 9
+05 ANNELIDA 11 16 HEMICHORDATA 1
+06 ONYCHOPHORA 1 17 PROTOCHORDATA / TUNICATA 3
+07 ARTHROPODA - CRUSTACEA 21 18 PISCES 97
+08 ARTHROPODA - INSECTA 28 19 AMPHIBIA 18
+09 ARTHROPODA - MYRIAPODA 6 20 REPTILIA 40
+10 ARTHROPODA - ARACHNIDA 5 21 AVES 57
+11 MOLLUSCA - GASTROPODA 15 22 MAMMALIA 19
+Taxonomy sources appear at the end. References in brackets are selected checked mappings; the general group
+reference guidance is embedded in the JSON. All habitat descriptions are typical rather than collection-specific.
+===PAGE 8===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 08
+01. PORIFERA
+Modern context: Porifera | 8 records
+Sponges: aquatic filter feeders with pores, choanocytes and no true organs. Skeletons vary from spongin
+to siliceous or calcareous spicules.
+Digital ID / original &
+working label
+Classification / typical
+habitat & range
+Identifying
+characteristics
+Biological & teaching
+significance
+ZM-01-001
+Spongia officinalis
+Common: bath sponge
+S | species
+Taxon: Demospongiae
+Habitat: Mediterranean and
+nearby marine waters
+Soft, elastic spongin
+skeleton with many canals
+Natural bath sponge;
+illustrates filtration and
+spongin
+ZM-01-002
+Hyalonema
+Common: glass sponge
+S | genus
+Taxon: Hexactinellida
+Habitat: Deep marine seafloor
+Glass sponge with a long
+basal spicule tuft
+Silica architecture and
+deep-sea adaptation
+ZM-01-003
+Tethya
+Common: ball sponge
+S | genus
+Taxon: Demospongiae
+Habitat: Coastal marine reefs
+and rock
+Rounded body with
+radiating spicule bundles
+Demonstrates sponge
+skeleton and asexual
+budding
+ZM-01-004
+Chalina
+Working: Chalina
+(historical label)
+Common: marine sponge
+L | proposed or legacy
+Taxon: Demospongiae
+Habitat: Marine attached
+substrates
+Often branching, flexible
+sponge form
+Compare spongin and
+spicules; resolve genus from
+label
+ZM-01-005
+Spongodes
+Working: Spongodes
+(historical soft-coral label)
+U | unresolved
+Taxon: Cnidaria; Octocorallia;
+Nephtheidae (if confirmed)
+Habitat: Marine reefs if soft
+coral confirmed
+Examine specimen for
+coral polyps versus
+sponge pores
+Likely misfiled; retain
+original gallery and mark for
+curator review [R10]
+ZM-01-006
+Horny sponge
+C | common/group/stage
+Taxon: Demospongiae
+(spongin-rich groups)
+Habitat: Marine hard
+substrates
+Flexible fibrous spongin
+skeleton
+Shows a non-mineral
+skeletal support system
+ZM-01-007
+Leucosolenia
+Common: calcareous
+sponge
+S | genus
+Taxon: Calcarea
+Habitat: Shallow marine rocks
+Small branching tubes
+with calcareous spicules
+Classic simple asconoid
+sponge body plan
+ZM-01-008
+Halichondria
+Common: marine sponge
+S | genus
+Taxon: Demospongiae
+Habitat: Coastal marine
+surfaces
+Encrusting or massive
+body; siliceous spicules
+Filter feeding and benthic
+habitat formation
+===PAGE 9===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 09
+02. CNIDARIA (COELENTERATA)
+Modern context: Cnidaria | 17 records
+Cnidocytes, radial symmetry, gastrovascular cavity; solitary and colonial polyps or medusae.
+Coelenterata is a historical teaching term.
+Digital ID / original &
+working label
+Classification / typical
+habitat & range
+Identifying
+characteristics
+Biological & teaching
+significance
+ZM-02-001
+Aurelia
+Common: moon jelly
+S | genus
+Taxon: Scyphozoa
+Habitat: Coastal seas
+Translucent bell with four
+conspicuous gonads
+Polyp-medusa life cycle and
+plankton ecology
+ZM-02-002
+Metridium
+Common: sea anemone
+S | genus
+Taxon: Anthozoa; Actiniaria
+Habitat: Rocky marine habitats
+Columnar body with many
+feathery tentacles
+Sessile predation and
+cnidocyte function
+ZM-02-003
+Adamsia
+Common: sea anemone
+S | genus
+Taxon: Anthozoa; Actiniaria
+Habitat: Marine shells, often
+with hermit crabs
+Anemone attached to host
+shell
+Mutualism and protection
+ZM-02-004
+Edwardsia
+Common: sea anemone
+S | genus
+Taxon: Anthozoa; Actiniaria
+Habitat: Marine sand and mud
+Elongate burrowing
+anemone
+Burrowing adaptations and
+polyp anatomy
+ZM-02-005
+Physalia
+Common: Portuguese
+man-of-war
+S | genus
+Taxon: Hydrozoa;
+Siphonophorae
+Habitat: Warm ocean surface
+Gas-filled float and
+specialized colonial zooids
+Polymorphism and division
+of labour
+ZM-02-006
+Fungia
+Working: Fungia (verify
+species)
+Common: mushroom
+coral
+S | genus
+Taxon: Anthozoa; Scleractinia
+Habitat: Tropical coral reefs
+Disc-shaped stony coral
+with radiating septa
+Coral skeleton and reef
+ecology
+ZM-02-007
+Pennatula
+Common: sea pen
+S | genus
+Taxon: Anthozoa; Octocorallia
+Habitat: Marine soft bottoms
+Feather-like colony
+anchored in sediment
+Colonial feeding and
+octocoral organization
+ZM-02-008
+Zoanthus
+Common: zoanthid
+S | genus
+Taxon: Anthozoa; Zoantharia
+Habitat: Shallow tropical reefs
+Colonial button-shaped
+polyps
+Symbiosis and clonal colony
+growth
+ZM-02-009
+Velella
+Common: by-the-wind
+sailor
+S | genus
+Taxon: Hydrozoa
+Habitat: Open-ocean surface
+Blue floating colony with a
+small sail
+Wind-driven dispersal and
+colonial life
+===PAGE 10===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 10
+Digital ID / original &
+working label
+Classification / typical
+habitat & range
+Identifying
+characteristics
+Biological & teaching
+significance
+ZM-02-010
+Gorgonium
+Working: Gorgonia
+(possible reading)
+L | proposed or legacy
+Taxon: Anthozoa; Octocorallia
+(if confirmed)
+Habitat: Marine reefs
+Fan-like branched colony
+if sea fan
+Compare octocoral axial
+support; inspect label
+ZM-02-011
+Campanularia
+Common: hydroid
+S | genus
+Taxon: Hydrozoa; Leptothecata
+Habitat: Attached marine
+surfaces
+Cup-shaped hydrothecae
+on branching stalks
+Hydroid colony structure
+and reproduction
+ZM-02-012
+Porpita
+Common: blue button
+S | genus
+Taxon: Hydrozoa
+Habitat: Tropical ocean surface
+Blue disc-shaped floating
+colony
+Pelagic colonial
+specialization
+ZM-02-013
+Corallium
+Common: precious coral
+S | genus
+Taxon: Anthozoa; Octocorallia
+Habitat: Marine rocky bottoms
+Branching precious coral
+with rigid axis
+Octocoral skeleton;
+conservation context
+ZM-02-014
+Sea anemone
+C | common/group/stage
+Taxon: Anthozoa; Actiniaria
+Habitat: Marine rocky shores
+and reefs
+Solitary polyp with
+tentacles and oral disc
+Predation and symbiosis
+ZM-02-015
+Jellyfish
+C | common/group/stage
+Taxon: Cnidaria; medusa-form
+taxa
+Habitat: Marine water column
+Gelatinous bell and
+tentacles
+Swimming, life cycles and
+plankton food webs
+ZM-02-016
+Staghorn coral
+Working: Staghorn coral
+(often Acropora)
+C | common/group/stage
+Taxon: Anthozoa; Scleractinia
+Habitat: Tropical reefs
+Antler-like branching
+calcium carbonate
+skeleton
+Reef building and bleaching
+education
+ZM-02-017
+Mushroom coral
+Working: Mushroom coral
+(Fungiidae)
+C | common/group/stage
+Taxon: Anthozoa; Scleractinia
+Habitat: Tropical reefs
+Flattened disc or elongate
+solitary skeleton
+Reef diversity and coral
+morphology
+===PAGE 11===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 11
+03. PLATYHELMINTHES
+Modern context: Platyhelminthes | 4 records
+Flatworms: bilaterally symmetrical, dorsoventrally flattened animals; many are parasitic, but some are
+free-living.
+Digital ID / original &
+working label
+Classification / typical
+habitat & range
+Identifying
+characteristics
+Biological & teaching
+significance
+ZM-03-001
+Taenia solium
+Common: pork tapeworm
+S | species
+Taxon: Cestoda; Cyclophyllidea
+Habitat: Human intestine;
+larval stages in tissues
+Scolex with suckers and
+hooks; proglottids
+Host switching and medical
+parasitology
+ZM-03-002
+Ligula
+Common: fish tapeworm
+S | genus
+Taxon: Cestoda;
+Diphyllobothriidea
+Habitat: Freshwater fish and
+fish-eating birds
+Long ribbon-like larvae in
+fish body cavity
+Complex aquatic parasite
+life cycle
+ZM-03-003
+Liver fluke
+Working: Liver fluke (e.g.
+Fasciola)
+C | common/group/stage
+Taxon: Trematoda; Digenea
+Habitat: Bile ducts of
+vertebrate hosts; aquatic snail
+stages
+Leaf-shaped body and
+suckers
+Parasitic adaptations and
+zoonoses
+ZM-03-004
+Tapeworm
+C | common/group/stage
+Taxon: Cestoda
+Habitat: Vertebrate hosts
+Segmented ribbon body
+without a digestive tract
+Nutrient absorption and host
+dependence
+04. NEMATODA / ASCHELMINTHES
+Modern context: Nematoda | 2 records
+Roundworms: unsegmented cylindrical body, cuticle, pseudocoel and complete digestive tract.
+Aschelminthes is obsolete as a formal phylum.
+Digital ID / original &
+working label
+Classification / typical
+habitat & range
+Identifying
+characteristics
+Biological & teaching
+significance
+ZM-04-001
+Ascaris
+Common: roundworm
+S | genus
+Taxon: Chromadorea;
+Ascarididae
+Habitat: Intestines of
+vertebrate hosts
+Elongate round body;
+sexes distinct
+Parasitic morphology and
+sexual dimorphism
+ZM-04-002
+Guinea worm
+Working: Dracunculus
+medinensis (Guinea worm)
+L | proposed or legacy
+Taxon: Chromadorea;
+Dracunculidae
+Habitat: Human subcutaneous
+tissues; freshwater copepod
+stage
+Very long slender female
+worm
+Illustrates waterborne
+parasite transmission and
+eradication history
+===PAGE 12===
+ZOOLOGY MUSEUM  /  MASTER BUILD & CATALOGUE
+TEACHING DRAFT  |  ORIGINAL LABELS PRESERVED 12
+05. ANNELIDA
+Modern context: Annelida | 11 records
+Segmented worms with repeated body units; marine polychaetes, earthworms and leeches show varied
+body plans.
+Digital ID / original &
+working label
+Classification / typical
+habitat & range
+Identifying
+characteristics
+Biological & teaching
+significance
+ZM-05-001
+Nereis
+Common: ragworm
+S | genus
+Taxon: Polychaeta; Nereididae
+Habitat: Marine sediment and
+crevices
+Paired parapodia with
+chaetae; eversible jaws
+Locomotion and metameric
+segmentation
+ZM-05-002
+Hirudinaria
+Common: leech
+S | genus
+Taxon: Clitellata; Hirudinea
+Habitat: Freshwater habitats
+Flattened segmented
+body with suckers
+Blood-feeding adaptations
+and anticoagulants
+ZM-05-003
+Arenicola
+Common: lugworm
+S | genus
+Taxon: Polychaeta;
+Arenicolidae
+Habitat: Intertidal sand and
+mud
+Burrowing lugworm with
+gill tufts
+Sediment turnover and
+deposit feeding
+ZM-05-004
+Amphitrite
+Common: terebellid
+worm
+S | genus
+Taxon: Polychaeta;
+Terebellidae
+Habitat: Marine soft bottoms
+Tube-dwelling worm with
+long oral tentacles
+Deposit feeding and tube
+construction
+ZM-05-005
+Terebella
+Common: terebellid
+worm
+S | genus
+Taxon: Polychaeta;
+Terebellidae
+Habitat: Marine sediment
+Numerous feeding
+tentacles emerging from
+tube
+Benthic nutrient cycling
+ZM-05-006
+Eunice
+Common: bristle worm
+S | genus
+Taxon: Polychaeta; Eunicidae
+Habitat: Marine reefs and
+sediment
+Strong jaws and
+prominent anterior
+appendages
+Polychaete predation and
+diversity
+ZM-05-007
+Chaetopterus
+Common: parchment
+tube worm
+S | genus
+Taxon: Polychaeta;
+Chaetopteridae
+Habitat: Marine sediment;
+parchment-like tubes
+Specialized body regions
+and mucus feeding net
+Filter-feeding adaptations
+ZM-05-008
+Sabella
+Common: fan worm
+S | genus
+Taxon: Polychaeta; Sabellidae
+Habitat: Attached marine tubes
+Fan-shaped crown of
+radioles
+Suspension feeding and
+respiration
+ZM-05-009
+Leech
+C | common/group/stage
+Taxon: Clitellata; Hirudinea
+Habitat: Freshwater, terrestrial
+or marine habitats
+Two suckers and flattened
+body
+Compare locomotion and
+feeding modes
+ZM-05-010
+Ragworm
+C | common/group/stage
+Taxon: Polychaeta; often
+Nereididae
+Habitat: Marine sediment
+Parapodia and bristles Bioturbation and food-web
+role

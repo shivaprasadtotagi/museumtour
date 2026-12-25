@@ -23,6 +23,8 @@ export default function AmbientLayer({ reducedMotion, professorMode }) {
 
   return (
     <>
+      <div className="vignette" aria-hidden="true" />
+      <div className="grain" aria-hidden="true" />
       <div className="dust-layer" aria-hidden="true">
         {motes.map((m) => (
           <span

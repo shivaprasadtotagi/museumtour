@@ -13,15 +13,15 @@ export function CabinetDrawer({ group, index, onSelect }) {
   const [open, setOpen] = useState(index === 0);
   const sample = group.items.slice(0, 4);
   return (
-    <div className={`drawer-cabinet ${open ? "drawer-open" : ""}`}>
+    <div className={`drawer-cabinet exhibit-card ${open ? "drawer-open" : ""}`}>
       <button
         type="button"
         onClick={() => { setOpen(!open); museumAudio.playPageTurn(); }}
         className="w-full text-left px-4 py-3 flex items-center justify-between gap-3"
         style={{
           background: "linear-gradient(180deg,#7c4e2e,#4e2d19)",
-          border: "1px solid var(--brass-deep)",
-          boxShadow: "inset 0 1px 0 rgba(255,220,165,.25), 0 3px 10px rgba(0,0,0,.4)"
+          border: "1px solid #b58a4a",
+          boxShadow: "inset 0 1px 0 rgba(255,220,165,.28), 0 6px 18px rgba(0,0,0,.42)"
         }}
         aria-expanded={open}
       >

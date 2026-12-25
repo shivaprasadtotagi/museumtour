@@ -58,7 +58,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
       <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8">
         <div className="text-center mb-9">
           <p className="kicker">The Departmental Cabinet · {MUSEUM_DATA.specimens.length} Catalogued Names</p>
-          <h2 className="section-title engraved-text mt-2">Specimen Collection</h2>
+          <h2 className="section-title engraved-text mt-2"><span className="shimmer-brass">Specimen Collection</span></h2>
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
             <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
           </div>
@@ -69,7 +69,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
         </div>
 
         {/* Search & filter console */}
-        <div className="brass-frame wood-oak p-4 sm:p-6 mb-6">
+        <div className="brass-frame wood-oak p-4 sm:p-6 mb-6 glow-frame">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <div className="relative flex-1 min-w-[240px]">
               <Search size={17} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#5a3a12]" />
@@ -157,7 +157,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.32, delay: Math.min(idx, 12) * 0.018, ease: [0.22, 1, 0.36, 1] }}
                 onClick={() => onOpenSpecimen(s)}
-                className={`parchment text-left px-4 py-3 brass-frame hover:!shadow-[0_0_28px_rgba(243,184,92,.34)] hover:-translate-y-[2px] transition-all duration-300 ease-out group ${
+                className={`parchment text-left px-4 py-3 brass-frame exhibit-card glow-frame hover:!shadow-[0_0_30px_rgba(243,184,92,.38)] hover:-translate-y-[3px] transition-all duration-300 ease-out group ${
                   selectedSpecimen?.accession === s.accession ? "ring-2 ring-[#8c2f22]" : ""
                 }`}
               >

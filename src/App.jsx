@@ -168,9 +168,22 @@ export default function App() {
                     [Object.keys(PROFILES).length, "Scientific Profiles"],
                     [MUSEUM_DATA.preparations.length, "Anatomical Preps"]
                   ].map(([n, label]) => (
-                    <div key={label} className="glass-case parchment !border-[#8a672f] py-3 px-2">
-                      <span className="display text-2xl sm:text-3xl text-[#8c2f22] block">{n}</span>
-                      <span className="font-fell text-[9px] tracking-[0.16em] text-[#5c442d] uppercase">{label}</span>
+                    <div key={label} className="glass-case parchment !border-[#8a672f] py-4 px-2 exhibit-card glow-frame">
+                      <span className="display text-2xl sm:text-3xl text-[#7a2418] block">{n}</span>
+                      <span className="font-fell text-[10px] tracking-[0.16em] text-[#5a3a12] uppercase">{label}</span>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-10 grid sm:grid-cols-3 gap-3 max-w-4xl mx-auto text-left">
+                  {[
+                    ["Observe", "Study verified specimen photographs, hand-drawn plates, and cabinet labels."],
+                    ["Compare", "Move from invertebrates to vertebrates and trace form, function, and adaptation."],
+                    ["Discover", "Enter Darwin's study, evolution gallery, and interactive laboratory demonstrations."]
+                  ].map(([title, text], i) => (
+                    <div key={title} className="glass-label px-4 py-4 glow-frame">
+                      <p className="font-fell text-[11px] tracking-[0.2em] text-[#6d4a1a]">0{i+1} / {title.toUpperCase()}</p>
+                      <p className="font-serif text-[15px] text-[#2a1a10] mt-2 leading-relaxed">{text}</p>
                     </div>
                   ))}
                 </div>
@@ -181,6 +194,27 @@ export default function App() {
               </div>
               <div className="room-divider absolute bottom-0 inset-x-0" />
             </section>
+
+            <div className="bg-[#1a0d08] border-y border-[#8a672f]/70 py-3 overflow-hidden">
+              <div className="marquee-track">
+                {[0,1].map((k) => (
+                  <div key={k} className="flex items-center gap-8 px-6 font-fell text-[12px] sm:text-[13px] tracking-[0.22em] text-[#ecdba8]">
+                    <span>✦ PORIFERA TO MAMMALIA</span>
+                    <span className="text-[#c9a35b]">❧</span>
+                    <span>392 CATALOGUED NAMES</span>
+                    <span className="text-[#c9a35b]">❧</span>
+                    <span>DARWIN · WALLACE · LAMARCK</span>
+                    <span className="text-[#c9a35b]">❧</span>
+                    <span>OBSERVE · COMPARE · CLASSIFY</span>
+                    <span className="text-[#c9a35b]">❧</span>
+                    <span>ORIGINAL 19TH-CENTURY CABINET TRADITION</span>
+                    <span className="text-[#c9a35b]">❧</span>
+                    <span>HAND-DRAWN PLATES · VERIFIED PHOTOGRAPHS</span>
+                    <span className="text-[#c9a35b]">❧</span>
+                  </div>
+                ))}
+              </div>
+            </div>
 
             <GalleryRooms
               onOpenSpecimen={openSpecimenByName}
