@@ -2,7 +2,7 @@
    ZOOLOGICAL MUSEUM — CATALOGUE DATA
    Transcribed from:
      • "Zoology_Catalogue_Species_List (1).pdf" (consolidated 22-group name list)
-     • "Zoology Museum Specimen Catalogue.pdf" (shelf-by-shelf jar inventory
+     • "Zoology Museum Specimen Catalogue.pdf" (jar inventory
        and combined cabinet list, including anatomical & life-history jars)
    Names, spellings and label variants are preserved as recorded.
    ========================================================================== */
@@ -26,7 +26,7 @@ export const MUSEUM_DATA = (function () {
         "Horny sponge",
         "Leucosolenia",
         "Halichondria",
-        { name: "Halichindria", note: "Jar-label spelling recorded on Shelf I (jar 7)." }
+        { name: "Halichindria", note: "Jar-label spelling recorded in the original register (jar 7)." }
       ]
     },
     {
@@ -43,11 +43,11 @@ export const MUSEUM_DATA = (function () {
         "Adamsia",
         "Edwardsia",
         "Physalia",
-        { name: "physelia", note: "Jar-label spelling recorded on Shelf I (jar 13)." },
+        { name: "physelia", note: "Jar-label spelling recorded in the original register (jar 13)." },
         "Fungia",
         "Pennatula",
         "Zoanthus",
-        { name: "Zooanthus", note: "Jar-label spelling recorded on Shelf I (jars 10 & 16)." },
+        { name: "Zooanthus", note: "Jar-label spelling recorded in the original register (jars 10 & 16)." },
         "Velella",
         "Gorgonium",
         "Campanularia",
@@ -81,7 +81,7 @@ export const MUSEUM_DATA = (function () {
       heading: "ROUNDWORMS",
       plate: "worm",
       description:
-        "Roundworm preparations, including the separated male and female Ascaris jar upon Shelf I.",
+        "Roundworm preparations, including separated male and female Ascaris material.",
       items: [
         "Ascaris",
         "Ascaris male female",
@@ -95,7 +95,7 @@ export const MUSEUM_DATA = (function () {
       heading: "SEGMENTED WORMS",
       plate: "worm",
       description:
-        "Marine polychaetes, lugworms and leeches arranged upon the lower invertebrate shelf.",
+        "Marine polychaetes, lugworms and leeches arranged in the lower invertebrate collection.",
       items: [
         "Nereis",
         "Hirudinaria",
@@ -104,7 +104,7 @@ export const MUSEUM_DATA = (function () {
         "Terebella",
         "Eunice",
         "Chaetopterus",
-        { name: "Chetopterus", note: "Jar-label spelling recorded on Shelf I (jar 29)." },
+        { name: "Chetopterus", note: "Jar-label spelling recorded in the original register (jar 29)." },
         "Sabella",
         "Leech",
         "Ragworm",
@@ -169,7 +169,7 @@ export const MUSEUM_DATA = (function () {
         "Nepa",
         "Ranatra",
         "Dytiscus",
-        { name: "Dystiscus (Dytiscus)", note: "Jar-label variant on Shelf II (jar 10)." },
+        { name: "Dystiscus (Dytiscus)", note: "Jar-label variant recorded in the original register (jar 10)." },
         "Anthophora",
         "Cockroach",
         "Termite",
@@ -180,7 +180,7 @@ export const MUSEUM_DATA = (function () {
         "Damsel fly",
         "Ant lion",
         "Beetle",
-        { name: "Beetle (spelled “Bettle” on one jar)", note: "Noted upon Shelf III (jar 4)." },
+        { name: "Beetle (spelled “Bettle” on one jar)", note: "Noted in the original register (jar 4)." },
         "Ground beetle",
         "Rhinoceros beetle",
         "Scorpion fly",
@@ -202,7 +202,7 @@ export const MUSEUM_DATA = (function () {
       heading: "CENTIPEDES & MILLIPEDES",
       plate: "beetle",
       description:
-        "Many-legged terrestrial arthropods, including the large scolopendrid centipede of Shelf III.",
+        "Many-legged terrestrial arthropods, including the large scolopendrid centipede.",
       items: [
         "Scolopendra",
         "Julus",
@@ -227,7 +227,7 @@ export const MUSEUM_DATA = (function () {
       numeral: "XI",
       title: "Mollusca — Gastropoda",
       heading: "UNIVALVE SHELLS & SEA SLUGS",
-      plate: "shell",
+      plate: "mollusc",
       description:
         "Cowries, cones, olives, whelks and nudibranchs; a favourite cabinet of the curious.",
       items: [
@@ -253,9 +253,9 @@ export const MUSEUM_DATA = (function () {
       numeral: "XII",
       title: "Mollusca — Bivalvia",
       heading: "BIVALVES & OYSTERS",
-      plate: "shell",
+      plate: "mollusc",
       description:
-        "Freshwater mussels, pearl oysters, cockles and razor clams from the shell drawers.",
+        "Freshwater mussels, pearl oysters, cockles and razor clams from the mollusc drawers.",
       items: [
         "Mytilus",
         "Pinctada",
@@ -273,9 +273,9 @@ export const MUSEUM_DATA = (function () {
       numeral: "XIII",
       title: "Mollusca — Cephalopoda",
       heading: "OCTOPUS, SQUID & CUTTLEFISH",
-      plate: "shell",
+      plate: "mollusc",
       description:
-        "Cephalopod preparations including the octopus of the Pisces shelf and the ink-bearing Sepia.",
+        "Cephalopod preparations including the octopus and the ink-bearing Sepia.",
       items: ["Octopus", "Loligo", "Sepia"]
     },
     {
@@ -283,7 +283,7 @@ export const MUSEUM_DATA = (function () {
       numeral: "XIV",
       title: "Mollusca — Amphineura",
       heading: "CHITONS",
-      plate: "shell",
+      plate: "mollusc",
       description:
         "Eight-plated chitons, illustrating the most primitive of the living molluscan classes.",
       items: ["Chiton", "Amphineura"]
@@ -301,7 +301,7 @@ export const MUSEUM_DATA = (function () {
         "Echinus",
         "Holothuria",
         "Pentaceros",
-        { name: "Pentacerous", note: "Jar-label spelling recorded on Shelf IV (jar 18)." },
+        { name: "Pentacerous", note: "Jar-label spelling recorded in the original register (jar 18)." },
         "Starfish",
         "Star Fish",
         "Sea urchin",
@@ -439,8 +439,8 @@ export const MUSEUM_DATA = (function () {
         "Therapon",
         "Scorpaena",
         "Zygaena",
-        { name: "Tiger", note: "Jar label upon the Pisces shelf (jar 12)." },
-        { name: "Porcupine", note: "Jar label upon the Pisces shelf (jar 29)." }
+        { name: "Tiger", note: "Jar label recorded in the original register (jar 12)." },
+        { name: "Porcupine", note: "Jar label recorded in the original register (jar 29)." }
       ]
     },
     {
@@ -624,143 +624,7 @@ export const MUSEUM_DATA = (function () {
     }
   ];
 
-  /* Exact shelf-by-shelf jar transcription, Part I of the specimen catalogue. */
-  const shelves = [
-    {
-      id: "shelf-1",
-      numeral: "I",
-      title: "Aschelminthes and Annelida",
-      subtitle: "Recorded jar specimens from the Aschelminthes, Annelida, and associated invertebrate shelf",
-      items: [
-        "Chalina", "Spongodes", "Chalina", "Horny sponge", "Leucosolenia", "Chalina",
-        "Halichindria", "Staghorn", "Jellyfish", "Zooanthus", "Fungia", "Pennatula",
-        "physelia", "Sea anemone", "Pennatula", "Zooanthus", "Jelly fish", "Velella",
-        "Gorgonium", "Jellyfish", "Guinea worm", "Tapeworm", "Liver fluke",
-        "Ascaris male female", "Arenicola", "Amphitrite", "Terebella", "Eunice", "Chetopterus"
-      ]
-    },
-    {
-      id: "shelf-2",
-      numeral: "II",
-      title: "Arthropoda",
-      subtitle: "Second shelf — crustaceans, insects and allied forms",
-      items: [
-        "Albunea", "Ant lion", "Beetle", "Belostoma", "Calappa", "Cockroach", "Crab",
-        "Crab Egg mass", "Damsel Fly", "Dystiscus (Dytiscus)", "Ground Beetle",
-        "Hermit Crab", "Jelly fish", "Limulus", "Lobster", "Murex", "Pennatula",
-        "Phalangium", "Polydesmus", "Porpita", "Prawn", "Rhinoceros beetle",
-        "Sacculina", "Scorpion Fly", "Spider", "Squilla", "Squilla Alima Larva",
-        "Stick insect", "Unio"
-      ]
-    },
-    {
-      id: "shelf-3",
-      numeral: "III",
-      title: "Third Shelf",
-      subtitle: "Mixed invertebrate jars, larvae, cocoons and shells",
-      items: [
-        "Albunea", "Amphineura (Chiton)", "Aplysia", "Beetle (spelled “Bettle” on one jar)",
-        "Beetle Larva", "Caddis Fly", "Campanularia", "Cocoon of Silk worm",
-        "Cocoon of Tasar", "Crab", "Crayfish", "Cricket", "Cypraea (Cyprea)",
-        "Dragon fly", "Eggs of ...", "Feather Star", "Grasshopper", "Hermit Crab",
-        "King Crab", "Ligula", "Loligo", "Mysis", "Nepa", "Phalangium", "Prawn",
-        "Ranatra", "Scolopendra", "Sea Urchin", "Spider", "Squilla", "Stick insect",
-        "Stone fly", "Termite (Queen)", "Unio", "Xancus"
-      ]
-    },
-    {
-      id: "shelf-4",
-      numeral: "IV",
-      title: "Fourth Shelf",
-      subtitle: "Molluscan shells, echinoderms and amphioxus",
-      items: [
-        "Amphioxus", "Balanus", "Cardium", "Cassidaria", "Conus", "Cypraea (Cyprea)",
-        "Doris", "Draco", "Feather Star", "Hermit Crab", "Lepas", "Limnea", "Limulus",
-        "Mytilus", "Oliva (Olvia)", "Ostrea", "Patella", "Pentacerous", "Sea anemone",
-        "Sea urchin", "Sepia", "Shells of Mollusc", "Star Fish", "Trochus", "Turritella"
-      ]
-    },
-    {
-      id: "shelf-5",
-      numeral: "V",
-      title: "Pisces (Shelf List)",
-      subtitle: "Fish, rays, marine jars and anatomical preparations",
-      items: [
-        "Herpadon", "Ribbon Fish", "Scorpaena", "Flatfish", "Macrones", "Muraena",
-        "Chirocentrus dorab", "Rhynocbdella", "Hemiramphus", "Platycephalus", "Eel",
-        "Tiger", "Syngnathus", "Pipe Fish", "Anencephallic Monster", "Cobra",
-        "Saw Fish", "Octopus", "Tetradon", "Chorinamous", "Clupea", "Pomfret",
-        "Mugil", "Amia", "Synaptura", "Electric ray", "Cynoglossus", "Turtle",
-        "Porcupine", "Digestive System", "Zygaena", "Ostracion", "Sardine", "Pterois",
-        "Serranus", "Arius", "Sting Ray", "Ophiocephalus", "Pseudorhombus"
-      ]
-    }
-  ];
-
-  /* Anatomy and life-history jars recorded in Part II of the cabinet list. */
-  const preparations = [
-    { name: "Arterial System of Frog", group: "Amphibia", note: "Frog anatomical series" },
-    { name: "Brain of Frog", group: "Amphibia", note: "Frog anatomical series" },
-    { name: "Digestive System of Frog", group: "Amphibia", note: "Frog anatomical series" },
-    { name: "Frog Development", group: "Amphibia", note: "Life-history series" },
-    { name: "Life History of Frog", group: "Amphibia", note: "Life-history series" },
-    { name: "Reproductive System of Frog", group: "Amphibia", note: "Frog anatomical series" },
-    { name: "Venous System of Frog", group: "Amphibia", note: "Frog anatomical series" },
-    { name: "Digestive System of Rat", group: "Mammalia", note: "Mammalian anatomy" },
-    { name: "Viper Dissected showing Poison Gland", group: "Reptilia", note: "Ophidian anatomy" },
-    { name: "Development of Lizard", group: "Reptilia", note: "Life-history series" },
-    { name: "Wall Lizard", group: "Reptilia", note: "Representative of Lizard" },
-    { name: "Squilla Alima Larva", group: "Crustacea", note: "Larval stage" },
-    { name: "Beetle Larva", group: "Insecta", note: "Larval stage" },
-    { name: "Cocoon of Silk worm", group: "Insecta", note: "Sericultural specimen" },
-    { name: "Cocoon of Tasar", group: "Insecta", note: "Sericultural specimen" },
-    { name: "Crab Egg mass", group: "Crustacea", note: "Embryological specimen" },
-    { name: "Eggs of ...", group: "Insecta", note: "Label illegible on Shelf III, jar 15" },
-    { name: "Shells of Mollusc", group: "Mollusca", note: "Shelf IV, jar 22" },
-    { name: "Anencephallic Monster", group: "Pisces", note: "Teratological specimen, Pisces shelf, jar 15" },
-    { name: "Digestive System", group: "Pisces", note: "Pisces shelf, jar 30" }
-  ];
-
-  /* Flatten catalogue with stable accession numbers. */
-  let counter = 0;
-  const specimens = [];
-  groups.forEach((group) => {
-    group.items.forEach((raw) => {
-      const entry = typeof raw === "string" ? { name: raw } : raw;
-      counter += 1;
-      specimens.push({
-        accession: "ZM-" + String(counter).padStart(4, "0"),
-        name: entry.name,
-        note: entry.note || "",
-        groupId: group.id,
-        groupTitle: group.title,
-        plate: group.plate
-      });
-    });
-  });
-
-  /* Build a shelf-reference index: normalised name -> ["I · jar 1", ...] */
-  const normalize = (s) =>
-    s.toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
-
-  const shelfIndex = {};
-  shelves.forEach((shelf) => {
-    shelf.items.forEach((label, idx) => {
-      const key = normalize(label);
-      if (!shelfIndex[key]) shelfIndex[key] = [];
-      shelfIndex[key].push("Shelf " + shelf.numeral + " · Jar " + (idx + 1));
-    });
-  });
-
-  specimens.forEach((spec) => {
-    const key = normalize(spec.name);
-    spec.shelfRefs = shelfIndex[key] || [];
-    if (!spec.shelfRefs.length) {
-      /* Match a leading word or parenthetical variant where a jar label differs. */
-      const first = key.split(" (")[0];
-      if (first.length > 5 && shelfIndex[first]) spec.shelfRefs = shelfIndex[first];
-    }
-  });
+  specimens.forEach((spec) => { spec.recordRefs = []; });
 
   return { groups, shelves, preparations, specimens };
 })();

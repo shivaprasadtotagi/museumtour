@@ -112,7 +112,7 @@ export const BRANCHING_TREE = {
                 { name: "Amphibia", trait: "Cutaneous respiration; metamorphosis", example: "Bufo, Ambystoma, Frog", children: [] },
                 {
                   name: "Amniota",
-                  trait: "Shelled egg / internal gestation with amnion",
+                  trait: "Amniotic egg / internal gestation with amnion",
                   children: [
                     { name: "Reptilia", trait: "Keratinised scales; uricotelic excretion", example: "Naja naja, Crocodylus, Testudo", children: [] },
                     { name: "Aves", trait: "Feathers, endothermy, pneumatic bones", example: "Gallus, kingfishers, raptors", children: [] },
@@ -265,7 +265,7 @@ export const QUIZ_QUESTIONS = [
   },
   {
     q: "What is the chief adaptive significance of the axolotl's paedomorphosis?",
-    options: ["It allows permanent aquatic life and extraordinary tissue regeneration", "It produces a keratinised egg shell", "It enables powered flight", "It eliminates the need for gills"], answer: 0,
+    options: ["It allows permanent aquatic life and extraordinary tissue regeneration", "It produces a keratinised amniotic covering", "It enables powered flight", "It eliminates the need for gills"], answer: 0,
     explanation: "Retention of larval gills and aquatic morphology into sexual maturity is neoteny; axolotls also regenerate limbs, tail and organs without scarring."
   },
   {
@@ -328,18 +328,17 @@ export const VIRTUAL_PRACTICALS = [
     checklist: ["External characters recorded", "Arterial & venous arches compared", "Digestive organs identified", "Metamorphic stages sequenced"]
   },
   {
-    id: "mollusc-shell",
-    title: "Practical II · Molluscan Shell Morphology",
-    duration: "35 min · Shell Drawers & Shelf IV",
-    objective: "Distinguish gastropod, bivalve and cephalopod plans using the museum's reference shells and jars.",
-    steps: [
-      "Orient a dextral gastropod shell (Pila, Cypraea, Murex, Conus): identify apex, spire, suture, body whorl, aperture and operculum.",
-      "Compare the globose apple snail Pila globosa with the cowrie Cypraea, noting the reflected lip and mantle-enamelled surface.",
-      "Examine bivalves (Unio, Mytilus, Cardium, Ostrea): umbo, growth lines, ligament, hinge teeth and adductor muscle scars.",
-      "Contrast shell reduction in cephalopods (Octopus, Loligo, Sepia), where internalised or lost shells accompany active locomotion.",
-      "Record which specimens appear on Shelf III and Shelf IV jar registers."
+    id: "mollusc-form",
+    title: "Practical II · Molluscan Body-Plan Morphology",
+    duration: "35 min · Mollusca Cabinet",
+    objective: "Distinguish gastropod, bivalve and cephalopod plans using the museum's reference specimens.",
+    procedure: [
+      "Orient a gastropod specimen (Pila, Cypraea, Murex, Conus): identify apex, spire, body whorl, aperture and operculum.",
+      "Compare with a bivalve (Unio, Pinctada, Solen): locate umbo, hinge line, adductor scars, pallial line and the two valves.",
+      "Contrast body-form changes in cephalopods (Octopus, Loligo, Sepia), where active locomotion accompanies major external modification.",
+      "Record diagnostic differences between the three molluscan classes."
     ],
-    checklist: ["Gastropod landmarks labelled", "Bivalve hinge and umbo located", "Cephalopod shell condition noted", "Shelf references cross-checked"]
+    checklist: ["Gastropod landmarks labelled", "Bivalve hinge and umbo located", "Cephalopod form noted", "Class differences recorded"]
   },
   {
     id: "comparative-skeleton",

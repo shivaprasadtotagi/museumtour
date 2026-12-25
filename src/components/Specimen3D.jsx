@@ -85,7 +85,7 @@ export default function Specimen3D({ species, layer, reducedMotion }) {
     }
     root.add(spine);
 
-    /* Layer-specific translucent shell / organ overlays */
+    /* Layer-specific translucent outer / organ overlays */
     const overlay = new THREE.Group();
     root.add(overlay);
     if (layer === "circulatory") {

@@ -40,7 +40,7 @@ export default function DarwinStudy({ reducedMotion }) {
         </div>
 
         <div className="brass-frame wood-oak p-4 sm:p-8">
-          {/* Desk shelf: leather-bound volume spines */}
+          {/* Desk ledge: leather-bound volume spines */}
           <div className="flex flex-wrap items-end gap-2 mb-4 border-b-2 border-[#8a672f]/60 pb-4">
             {DARWIN_JOURNALS.map((j, i) => (
               <button

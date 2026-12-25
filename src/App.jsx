@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 import { ArrowDown, Landmark, Search, Compass, Printer, ExternalLink } from "lucide-react";
 import { MUSEUM_DATA } from "./data/catalogue.js";
+import { PROFILES } from "./data/profiles.js";
 import { NAV_ITEMS } from "./data/exhibits.js";
 import { useReducedMotion } from "./lib/useReducedMotion.js";
 import { museumAudio } from "./lib/audio.js";
@@ -145,7 +146,7 @@ export default function App() {
                 </div>
 
                 <p className="font-serif text-lg sm:text-xl text-[#f1e5ca]/85 max-w-3xl mx-auto text-center mt-2">
-                  Welcome to the departmental collection of animal form and affinity. Within these mahogany cabinets are {MUSEUM_DATA.specimens.length} catalogued names across {MUSEUM_DATA.groups.length} taxonomic divisions, {MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} numbered shelf jars and {MUSEUM_DATA.preparations.length} anatomical and life-history preparations — a nineteenth-century museum of discovery reimagined for the student of zoology.
+                  Welcome to the departmental collection of animal form and affinity. Within these mahogany cabinets are {MUSEUM_DATA.specimens.length} catalogued names across {MUSEUM_DATA.groups.length} taxonomic divisions, together with {MUSEUM_DATA.preparations.length} anatomical and life-history preparations — a nineteenth-century museum of discovery reimagined for the student of zoology.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center gap-3 mt-7">
@@ -164,7 +165,7 @@ export default function App() {
                   {[
                     [MUSEUM_DATA.specimens.length, "Catalogued Names"],
                     [MUSEUM_DATA.groups.length, "Taxonomic Divisions"],
-                    [MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0), "Numbered Shelf Jars"],
+                    [Object.keys(PROFILES).length, "Scientific Profiles"],
                     [MUSEUM_DATA.preparations.length, "Anatomical Preps"]
                   ].map(([n, label]) => (
                     <div key={label} className="glass-case parchment !border-[#8a672f] py-3 px-2">
@@ -207,7 +208,7 @@ export default function App() {
                   <div className="space-y-4 font-serif text-[16px] text-[#2c1e13] leading-relaxed">
                     <h3 className="display text-2xl text-[#8c2f22]">The Departmental Cabinet</h3>
                     <p>
-                      This digital museum preserves and interprets the zoological teaching collection of a college Department of Zoology. The backbone of the collection is two departmental inventories: a consolidated 22-division species list of {MUSEUM_DATA.specimens.length} names, and a shelf-by-shelf jar register of {MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} jars together with combined cabinet and anatomical preparation lists.
+                      This digital museum preserves and interprets the zoological teaching collection of a college Department of Zoology. The backbone of the collection is two departmental inventories: a consolidated 22-division species list of {MUSEUM_DATA.specimens.length} names, together with combined cabinet and anatomical preparation lists.
                     </p>
                     <p>
                       Original spellings, genus-only labels, duplicate jars and uncertain readings are retained faithfully in the jar register and catalogue. Scientific profiles have been written for representative specimens to support undergraduate and postgraduate study; where a jar bears only a departmental label without a species determination, the information panel explicitly offers division-level context rather than asserting an identification.
@@ -219,7 +220,7 @@ export default function App() {
                       <p className="kicker !text-[#8a672f]">Primary Inventories Transcribed</p>
                       <ul className="list-disc pl-5 mt-2 text-[15px]">
                         <li><em>Zoology_Catalogue_Species_List (1).pdf</em> — 22 taxonomic groups, {MUSEUM_DATA.specimens.length} names including cross-referenced cabinet labels.</li>
-                        <li><em>Zoology Museum Specimen Catalogue.pdf</em> — five numbered shelves, combined cabinet list and 20 anatomical / life-history preparations.</li>
+                        <li><em>Zoology Museum Specimen Catalogue.pdf</em> — combined cabinet list and 20 anatomical / life-history preparations.</li>
                       </ul>
                     </div>
                     <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -240,7 +241,7 @@ export default function App() {
             <p className="display text-lg engraved-text tracking-[0.16em]">THE ZOOLOGICAL MUSEUM</p>
             <p className="font-serif italic text-sm text-[#e8cf99]/65 mt-1">A Journey Through the Wonders of Life</p>
             <p className="font-fell text-[10px] tracking-[0.16em] text-[#c9a35b]/60 mt-3">
-              ❖ {MUSEUM_DATA.specimens.length} SPECIMEN NAMES · {MUSEUM_DATA.groups.length} DIVISIONS · {MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} SHELF JARS ❖
+              ❖ {MUSEUM_DATA.specimens.length} SPECIMEN NAMES · {MUSEUM_DATA.groups.length} DIVISIONS · {MUSEUM_DATA.preparations.length} ANATOMICAL PREPARATIONS ❖
             </p>
           </footer>
 

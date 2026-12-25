@@ -207,14 +207,14 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
               </div>
               <div className="grid grid-cols-3 gap-3">
                 {(activeRoom === "invertebrates"
-                  ? [["medusa", "Cnidaria"], ["beetle", "Insecta"], ["shell", "Mollusca"]]
+                  ? [["medusa", "Cnidaria"], ["beetle", "Insecta"], ["mollusc", "Mollusca"]]
                   : [["fish", "Pisces"], ["frog", "Amphibia"], ["mammal", "Mammalia"]]
                 ).map(([plate, label]) => (
                   <button
                     key={plate}
                     type="button"
                     onClick={() => onOpenSpecimen(activeRoom === "invertebrates"
-                      ? { medusa: "Aurelia", beetle: "Mantis religiosa", shell: "Pila globosa" }[plate]
+                      ? { medusa: "Aurelia", beetle: "Mantis religiosa", mollusc: "Pila globosa" }[plate]
                       : { fish: "Scoliodon", frog: "Bufo", mammal: "Rat" }[plate])}
                     className="parchment p-2 hover:shadow-[0_0_18px_rgba(243,184,92,.4)] transition-all duration-300 ease-out group"
                     title={`Inspect ${label}`}
@@ -239,7 +239,7 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
           <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
             <p className="font-serif italic text-sm text-[#f7efd8]">
               {activeRoom === "invertebrates"
-                ? "From the cellular sponge Spongia to the armoured arthropod and chambered shell — the longest chapter of animal history."
+                ? "From the cellular sponge Spongia to the armoured arthropod and the many-formed mollusc — the longest chapter of animal history."
                 : "Backboned forms displayed with skeletal preparations, including the frog arterial and digestive series and the rat digestive system."}
             </p>
             <button type="button" onClick={onJumpToCollection} className="parchment-btn">

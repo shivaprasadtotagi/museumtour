@@ -40,7 +40,7 @@ export default function StudentResources({ onStartTour, professorMode, setProfes
       "GLOSSARY",
       ...GLOSSARY.map(([t, d]) => `${t}: ${d}`),
       "",
-      `Catalogue: ${MUSEUM_DATA.specimens.length} names in ${MUSEUM_DATA.groups.length} divisions; ${MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} shelf jars.`,
+            `Catalogue: ${MUSEUM_DATA.specimens.length} names in ${MUSEUM_DATA.groups.length} divisions; ${MUSEUM_DATA.preparations.length} anatomical and life-history preparations.`,
       "Source PDFs: Zoology_Catalogue_Species_List (1).pdf; Zoology Museum Specimen Catalogue.pdf."
     ].join("\n");
     const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
@@ -221,7 +221,7 @@ export default function StudentResources({ onStartTour, professorMode, setProfes
                 <Presentation size={15} /> {professorMode ? "Exit Professor Mode" : "Activate Professor Mode"}
               </button>
               <p className="font-serif italic text-[13px] text-[#5a3a12] mt-4 border-t border-[#b79b74] pt-3">
-                Curatorial note: this site combines faithful transcriptions of the departmental PDF inventories (392 names, 157 shelf jars, 20 preparations) with curated scientific profiles and explicitly labelled educational demonstrations.
+                Curatorial note: this site combines faithful transcriptions of the departmental PDF inventories (392 names, 20 preparations) with curated scientific profiles and explicitly labelled educational demonstrations.
               </p>
             </div>
           </div>

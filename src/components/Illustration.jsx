@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import { MUSEUM_PLATES } from "../data/plates.js";
 
 export default function Illustration({
-  plate = "shell",
+  plate = "mollusc",
   className = "",
   magnify = false,
   ink = false,

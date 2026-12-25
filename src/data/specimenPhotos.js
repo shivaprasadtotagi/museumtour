@@ -2830,7 +2830,7 @@ export const SPECIMEN_PHOTOS = {
     "status": "ok",
     "src": "specimen-photos/zm-0312.jpg",
     "wikiTitle": "Turtle",
-    "description": "Order of reptiles with a shell",
+    "description": "Order of reptiles with a protective carapace",
     "kind": "common",
     "label": "Turtle",
     "artist": "See his respective owners",

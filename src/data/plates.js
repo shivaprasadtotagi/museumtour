@@ -129,7 +129,7 @@ export const MUSEUM_PLATES = (function () {
         </g>`,
         "Insecta"
       ),
-    shell: () =>
+    mollusc: () =>
       frame(
         `<g ${s} stroke-width="1.2">
           <path d="M130 128 C130 92 164 74 184 96 C204 118 190 158 154 170 C112 184 72 162 68 124 C64 84 98 56 136 58 C172 60 198 84 202 118 C206 156 178 188 136 196 C96 204 56 180 52 144" ${wash}/>
@@ -285,7 +285,7 @@ export const MUSEUM_PLATES = (function () {
 
   return {
     get: function (key) {
-      return (plates[key] || plates.shell)();
+      return (plates[key] || plates.mollusc)();
     },
     keys: Object.keys(plates)
   };

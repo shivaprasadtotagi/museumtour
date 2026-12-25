@@ -54,7 +54,7 @@ export const PROFILES = {
     commonName: "Portuguese Man o' War",
     scientificName: "Physalia physalis (Linnaeus, 1758)",
     taxonomy: "Kingdom Animalia · Phylum Cnidaria · Class Hydrozoa · Order Siphonophorae · Family Physaliidae",
-    labelNote: "Jar label 'physelia' on Shelf I, jar 13; corrected here to Physalia.",
+    labelNote: "Original jar label 'physelia' (register jar 13); corrected here to Physalia.",
     habitat: "Floating at the ocean surface, carried by wind and surface currents.",
     distribution: "Warm and temperate Atlantic, Indian and Pacific Oceans; strandings on British and Indian coasts.",
     morphology: "A colony of specialised zooids: a gas-filled pneumatophore (sail), dactylozooids bearing extremely long stinging tentacles, gastrozooids for digestion and gonozooids for reproduction.",
@@ -97,11 +97,11 @@ export const PROFILES = {
     commonName: "Large Roundworm",
     scientificName: "Ascaris lumbricoides Linnaeus, 1758",
     taxonomy: "Kingdom Animalia · Phylum Nematoda · Class Chromadorea · Order Rhabditida · Family Ascaridae",
-    labelNote: "Shelf I, jar 24 records 'Ascaris male female'; the male is shorter with a curled posterior and spicules.",
+    labelNote: "Original register (jar 24) records 'Ascaris male female'; the male is shorter with a curled posterior and spicules.",
     habitat: "Small intestine of humans; embryonated eggs survive for years in soil.",
     distribution: "Cosmopolitan, most prevalent in warm regions with inadequate sanitation.",
     morphology: "Long, cylindrical, tapered body up to 35 cm in females, 25 cm in males; tough cuticle, pseudocoelom, complete digestive tract and separate sexes.",
-    adaptations: "Resistant egg shell withstands desiccation and disinfectants; cuticle moults four times; anaerobic respiration allows survival in the gut; high fecundity offsets hostile hosts.",
+    adaptations: "Resistant egg covering withstands desiccation and disinfectants; cuticle moults four times; anaerobic respiration allows survival in the gut; high fecundity offsets hostile hosts.",
     evolutionarySignificance: "Nematodes exemplify the pseudocoelomate body plan and ecdysis (cuticle moulting), and are the dominant animals in many soil metazoan communities.",
     conservation: "Not applicable (parasite).",
     facts: [
@@ -162,7 +162,7 @@ export const PROFILES = {
     commonName: "Mantis Shrimp",
     scientificName: "Squilla mantis (Linnaeus, 1758)",
     taxonomy: "Kingdom Animalia · Phylum Arthropoda · Subphylum Crustacea · Class Malacostraca · Order Stomatopoda · Family Squillidae",
-    labelNote: "Genus-level jar label; Shelf II jar 27 records the larval stage 'Squilla Alima Larva'.",
+    labelNote: "Genus-level jar label; original register (jar 27) records the larval stage 'Squilla Alima Larva'.",
     habitat: "Burrows in muddy or sandy marine substrata from the intertidal to ~100 m.",
     distribution: "Mediterranean and eastern Atlantic; related stomatopods abundant in Indo-Pacific reefs.",
     morphology: "Elongated, dorsoventrally flattened body, mobile stalked compound eyes, raptorial second maxillipeds folded like a praying mantis, and a broad fan-like tail.",
@@ -207,7 +207,7 @@ export const PROFILES = {
     taxonomy: "Kingdom Animalia · Phylum Mollusca · Class Gastropoda · Order Architaenioglossa · Family Ampullariidae",
     habitat: "Freshwater tanks, ponds, rice fields and low-flow streams.",
     distribution: "Indian subcontinent and adjoining regions of South Asia.",
-    morphology: "Globose, dextral spiralled shell with a wide aperture and operculum; large muscular foot, two pairs of tentacles, mantle cavity with both a ctenidium and a pulmonary sac.",
+    morphology: "Globose, dextral spiralled form with a wide aperture and operculum; large muscular foot, two pairs of tentacles, mantle cavity with both a ctenidium and a pulmonary sac.",
     adaptations: "Dual respiration (aquatic gill plus air-breathing lung) allows survival in oxygen-poor water and seasonal drying; operculum seals the aperture against desiccation and predators.",
     evolutionarySignificance: "Ampullariids demonstrate the amphibious transition in gastropods and the co-option of the mantle cavity for aerial respiration.",
     conservation: "IUCN: Not Evaluated; locally abundant but sensitive to pesticide runoff.",
@@ -220,29 +220,29 @@ export const PROFILES = {
       "Vaughan, J. (ed.) (2010). Pila globosa: a model for molluscan zoology. Journal of Molluscan Studies.",
       "Brusca, R.C. et al. (2023). Invertebrates, 4th ed."
     ],
-    plate: "shell"
+    plate: "mollusc"
   },
   Cypraea: {
-    commonName: "Cowrie Shell",
+    commonName: "Cowrie",
     scientificName: "Cypraea moneta Linnaeus, 1758",
     taxonomy: "Kingdom Animalia · Phylum Mollusca · Class Gastropoda · Order Littorinimorpha · Family Cypraeidae",
     labelNote: "Genus-level jar label; the money cowrie C. moneta is the historic type.",
     habitat: "Shallow tropical coral reefs and sandy lagoons, sheltering beneath corals by day.",
     distribution: "Indo-Pacific, including the Maldives, Indian coasts and Pacific islands.",
-    morphology: "Smooth, glossy, egg-shaped shell with a narrow toothed aperture; in life the mantle envelops the shell, depositing the characteristic enamel layer.",
-    adaptations: "Glossy enamel resists abrasion and biofouling; mantle extensions smooth and polish the shell continuously; nocturnal grazing on algae avoids reef fish predators.",
-    evolutionarySignificance: "Cypraeidae show extreme elaboration of the gastropod mantle and shell-enamel biomineralisation, as well as historical co-evolution with human trade networks.",
+    morphology: "Smooth, glossy, egg-shaped form with a narrow toothed aperture; in life the mantle envelops the surface, depositing the characteristic enamel layer.",
+    adaptations: "Glossy enamel resists abrasion and biofouling; mantle extensions smooth and polish the surface continuously; nocturnal grazing on algae avoids reef fish predators.",
+    evolutionarySignificance: "Cypraeidae show extreme elaboration of the gastropod mantle and enamel biomineralisation, as well as historical co-evolution with human trade networks.",
     conservation: "IUCN: Not Evaluated for C. moneta; some endemic cowries are collecting-sensitive.",
     facts: [
-      "The mantle of a living cowrie can completely withdraw the shell from view.",
+      "The mantle of a living cowrie can completely cover its glossy surface from view.",
       "Cowries served as currency across South Asia, Africa and the Pacific.",
-      "The word 'porcelain' derives through Italian 'porcellana' from the cowrie's shell."
+      "The word 'porcelain' derives through Italian 'porcellana' from the cowrie."
     ],
     references: [
       "Lorenz, F. & Hubert, A. (2000). A Conchological Iconography: The Family Cypraeidae. ConchBooks.",
       "Ruppert, E.E. et al. (2004). Invertebrate Zoology."
     ],
-    plate: "shell"
+    plate: "mollusc"
   },
   Octopus: {
     commonName: "Common Octopus",
@@ -264,13 +264,13 @@ export const PROFILES = {
       "Huffard, C.L. & Sims, P.A. (2022). Octopus vulgaris. IUCN Red List of Threatened Species.",
       "Crook, R.J. (2021). Behavioral and Neural Biology of Cephalopods. Current Biology."
     ],
-    plate: "shell"
+    plate: "mollusc"
   },
   Asterias: {
     commonName: "Common Starfish",
     scientificName: "Asterias rubens Linnaeus, 1758",
     taxonomy: "Kingdom Animalia · Phylum Echinodermata · Class Asteroidea · Order Forcipulatida · Family Asteriidae",
-    labelNote: "Genus-level label; shelf registers also record 'Star Fish' and 'Pentacerous'.",
+    labelNote: "Genus-level label; original register also records 'Star Fish' and 'Pentacerous'.",
     habitat: "Rocky shores, mussel beds and sandy substrata down to ~50 m.",
     distribution: "Northeast Atlantic, North Sea and Baltic; related Asterias species circumpolar.",
     morphology: "Five arms radiating from a central disc, calcareous ossicles and spines, tube feet with suckers driven by the water vascular system, and a protruding cardiac stomach.",
@@ -334,7 +334,7 @@ export const PROFILES = {
     commonName: "Spadenose Shark / Dogfish Shark",
     scientificName: "Scoliodon laticaudus Müller & Henle, 1838",
     taxonomy: "Kingdom Animalia · Phylum Chordata · Class Chondrichthyes · Order Carcharhiniformes · Family Carcharhinidae",
-    labelNote: "Genus-level jar label; shelf notes include 'Dogfish shark' and 'Tiger shark'.",
+    labelNote: "Genus-level jar label; original notes include 'Dogfish shark' and 'Tiger shark'.",
     habitat: "Coastal waters, estuaries and shallow continental shelves.",
     distribution: "Indo-West Pacific from East Africa through India and Southeast Asia to Australia.",
     morphology: "Slender, laterally compressed body, heterocercal caudal fin, five pairs of gill slits, cartilaginous skeleton and placoid scales.",
@@ -571,7 +571,7 @@ export const PROFILES = {
     commonName: "Norway Rat / Laboratory Rat",
     scientificName: "Rattus norvegicus (Berkenhout, 1769)",
     taxonomy: "Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Rodentia · Family Muridae",
-    labelNote: "Shelf and cabinet lists record 'Rat' and 'Digestive System of Rat'; R. norvegicus is the standard laboratory and dissection species.",
+    labelNote: "Cabinet lists record 'Rat' and 'Digestive System of Rat'; R. norvegicus is the standard laboratory and dissection species.",
     habitat: "Burrows, sewers, buildings, fields and urban environments.",
     distribution: "Native to northeast Asia; now cosmopolitan alongside human settlements.",
     morphology: "Incisors grow continuously with iron-rich orange enamel, diastema separating incisors from cheek teeth, long scaled tail, large ears and a highly developed olfactory bulb.",

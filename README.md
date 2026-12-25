@@ -38,7 +38,7 @@ directly in a browser).
   skeleton strip; the Fossil Chamber with a geological time scale and an interactive
   excavation tray (labelled demonstration).
 - **Specimen Collection** — 392 names across 22 taxonomic divisions, with live
-  search, hall and division filters, A–Z index, plaque/ledger views, five shelf
+  search, hall and division filters, A–Z index, plaque/ledger views, and
   registers (157 numbered jars) and 20 anatomical/life-history preparations.
 - **Specimen Information Panel** — common name, italic scientific name, taxonomy,
   habitat and distribution, morphology, adaptations, evolutionary significance,
@@ -89,13 +89,13 @@ directly in a browser).
 
 1. `Zoology_Catalogue_Species_List (1).pdf` — consolidated 22-division name list
    (392 names including cross-referenced cabinet labels).
-2. `Zoology Museum Specimen Catalogue.pdf` — shelf-by-shelf jar inventory (157 jars
-   across five shelves), combined cabinet list and 20 anatomical / life-history
+2. `Zoology Museum Specimen Catalogue.pdf` — jar inventory (157 jars
+  , combined cabinet list and 20 anatomical / life-history
    preparations.
 
 Original spellings, genus-only labels, duplicate jars and uncertain readings are
 preserved faithfully in `src/data/catalogue.js`; accession numbers (`ZM-0001`
-onward) and shelf cross-references are generated automatically.
+onward) are generated automatically.
 
 Evolutionary simulations, the excavation tray, the 3D schematic and scientific
 profiles are labelled educational interpretations based on standard zoological
@@ -110,7 +110,7 @@ src/App.jsx                   Entrance flow, sections, specimen panel, Professor
 src/styles/index.css          Victorian design system and animations
 src/styles/fonts.css          Self-hosted @font-face declarations
 src/styles/fonts/             WOFF2 files (Cinzel, Cormorant, EB Garamond, IM Fell SC)
-src/data/catalogue.js         Exact PDF transcription, accessions and shelf index
+src/data/catalogue.js         Exact PDF transcription and accessions
 src/data/profiles.js          Curated scientific profiles and aliases
 src/data/exhibits.js          Timeline, journals, quizzes, glossary, practicals, tour
 src/data/plates.js            13 original SVG engraved plates

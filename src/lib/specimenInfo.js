@@ -118,11 +118,11 @@ const DIVISION_NOTES = {
     commonName: "Gastropod (division-level label)",
     habitat: "Marine intertidal and deep sea, freshwater and terrestrial habitats.",
     distribution: "Worldwide; the largest molluscan class with over 60,000 described species.",
-    morphology: "Asymmetric head with tentacles and typically a radula, a broad muscular foot, and (in most species) a single spirally coiled shell; torsion rotates the mantle cavity anteriorly during development.",
-    adaptations: "Operculum seals the shell against desiccation; pulmonate lung enables terrestrial life; radula rasps algae or prey; shell shape and sculpture vary with wave exposure and predation.",
-    evolutionarySignificance: "Gastropod torsion and shell coiling are classic developmental and biomechanical models; pulmonates document the invasion of land by molluscs.",
+    morphology: "Asymmetric head with tentacles and typically a radula, a broad muscular foot, and (in most species) a single spirally coiled external form; torsion rotates the mantle cavity anteriorly during development.",
+    adaptations: "Operculum seals the opening against desiccation; pulmonate lung enables terrestrial life; radula rasps algae or prey; form and sculpture vary with wave exposure and predation.",
+    evolutionarySignificance: "Gastropod torsion and coiling are classic developmental and biomechanical models; pulmonates document the invasion of land by molluscs.",
     conservation: "Freshwater gastropods are among the most imperilled animal groups; island land snails have suffered severe extinctions.",
-    facts: ["Torsion is a 180° rotation of the visceral mass and mantle cavity, distinct from the coiling of the shell.", "Pila globosa breathes through both a gill and a pulmonary sac."],
+    facts: ["Torsion is a 180° rotation of the visceral mass and mantle cavity, distinct from external coiling.", "Pila globosa breathes through both a gill and a pulmonary sac."],
     references: ["Ruppert, E.E. et al. (2004). Invertebrate Zoology.", "Brusca, R.C. et al. (2023). Invertebrates, 4th ed."]
   },
   bivalvia: {
@@ -140,20 +140,20 @@ const DIVISION_NOTES = {
     commonName: "Cephalopod (division-level label)",
     habitat: "Marine pelagic and benthic zones from shallow reefs to the abyss.",
     distribution: "Worldwide in oceans; absent from fresh water.",
-    morphology: "Elongate body with a muscular mantle, head bearing large camera-type eyes, 8 or 10 arms (or more in nautiloids), a funnel for jet propulsion, closed circulatory system and reduced or internalised shell (except Nautilus).",
+    morphology: "Elongate body with a muscular mantle, head bearing large camera-type eyes, 8 or 10 arms (or more in nautiloids), a funnel for jet propulsion, and a closed circulatory system (except Nautilus, which retains an external chambered form).",
     adaptations: "Chromatophores and papillae for rapid camouflage; ink sac; jet propulsion; copper-based haemocyanin blood; distributed neural processing along the arms.",
     evolutionarySignificance: "Cephalopods evolved large brains, complex eyes and closed circulation independently of vertebrates, offering a premier case of convergent evolution and alternative intelligence.",
     conservation: "Most species are unassessed; overfishing and ocean change affect commercially important cephalopods.",
-    facts: ["Three hearts circulate blue, copper-rich haemocyanin blood.", "The chambered Nautilus is the sole surviving externally shelled cephalopod."],
+    facts: ["Three hearts circulate blue, copper-rich haemocyanin blood.", "The chambered Nautilus is the sole surviving cephalopod with a prominent external chambered form."],
     references: ["Crook, R.J. (2021). Behavioral and Neural Biology of Cephalopods. Current Biology.", "Ruppert, E.E. et al. (2004). Invertebrate Zoology."]
   },
   amphineura: {
     commonName: "Chiton (division-level label)",
-    habitat: "Rocky marine shores, from the intertidal zone to deep water, clinging to stones and shells.",
+    habitat: "Rocky marine shores, from the intertidal zone to deep water, clinging to stones and hard surfaces.",
     distribution: "Worldwide, most diverse on temperate rocky coasts.",
-    morphology: "Flattened oval body with a muscular foot, a head reduced without eyes or tentacles, a radula with mineralised teeth, and eight overlapping dorsal shell plates embedded in a girdle.",
+    morphology: "Flattened oval body with a muscular foot, a head reduced without eyes or tentacles, a radula with mineralised teeth, and eight overlapping dorsal plates embedded in a girdle.",
     adaptations: "Eight articulated plates and a strong foot allow firm adhesion and conforming to irregular rock surfaces; teeth are reinforced with iron-bearing magnetite for rasping encrusting algae.",
-    evolutionarySignificance: "Polyplacophorans retain a segmented series of shell plates and repeated gills, offering insight into the ancestral molluscan body plan.",
+    evolutionarySignificance: "Polyplacophorans retain a segmented series of dorsal plates and repeated gills, offering insight into the ancestral molluscan body plan.",
     conservation: "Most species are unassessed; intertidal habitat alteration and acidification are potential pressures.",
     facts: ["A chiton's girdle may bear scales, spines or bristles.", "Some chiton radular teeth are among the hardest biomineralised materials known."],
     references: ["Brusca, R.C. et al. (2023). Invertebrates, 4th ed.", "Ruppert, E.E. et al. (2004). Invertebrate Zoology."]
@@ -261,7 +261,7 @@ export function resolveSpecimenInfo(specimen) {
       label: specimen.name,
       groupTitle: specimen.groupTitle,
       groupDescription: group?.description || "",
-      shelfRefs: specimen.shelfRefs || [],
+      
       curatorNote: specimen.note || ""
     };
   }
@@ -280,12 +280,12 @@ export function resolveSpecimenInfo(specimen) {
     conservation: division.conservation || "Not assessed for this departmental label.",
     facts: division.facts || [],
     references: division.references || [],
-    plate: specimen.plate || "shell",
+    plate: specimen.plate || "mollusc",
     accession: specimen.accession,
     label: specimen.name,
     groupTitle: specimen.groupTitle,
     groupDescription: group?.description || "",
-    shelfRefs: specimen.shelfRefs || [],
+    
     curatorNote: specimen.note || ""
   };
 }
