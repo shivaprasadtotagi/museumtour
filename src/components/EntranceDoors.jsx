@@ -136,7 +136,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
             <button type="button" onClick={handleEnter} className="brass-btn enter-glow text-base px-9 py-4">
               <span>✦</span> Enter the Museum <span>✦</span>
             </button>
-            <p className="font-serif italic text-[#f3e8c8]/95 text-sm">
+            <p className="font-serif italic text-[#f7efd8] text-sm">
               Step inside to explore six exhibition halls, 392 specimens &amp; Darwin's study
             </p>
           </div>
@@ -154,7 +154,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
               {soundOn ? "Atmospheric Sound: On" : "Atmospheric Sound: Off"}
             </button>
             <span className="text-[#c9a35b]/40">|</span>
-            <button type="button" onClick={finish} className="text-[#f3e8c8]/95 hover:text-[#f1dfb9] transition">
+            <button type="button" onClick={finish} className="text-[#f7efd8] hover:text-[#f1dfb9] transition">
               Skip Entrance →
             </button>
           </div>

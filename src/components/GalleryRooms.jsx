@@ -31,7 +31,7 @@ export function CabinetDrawer({ group, index, onSelect }) {
           </span>
           <span className="min-w-0">
             <span className="display text-sm tracking-[0.12em] engraved-text block truncate">{group.title}</span>
-            <span className="font-serif italic text-[12px] text-[#efe0bc]/92 block truncate">{group.heading.toLowerCase()}</span>
+            <span className="font-serif italic text-[12px] text-[#f5eccf] block truncate">{group.heading.toLowerCase()}</span>
           </span>
         </span>
         <span className="flex items-center gap-2 shrink-0 text-[#f5ebce]">
@@ -50,7 +50,7 @@ export function CabinetDrawer({ group, index, onSelect }) {
             className="overflow-hidden"
           >
             <div className="drawer-body parchment px-4 py-3" style={{ border: "1px solid #9a7540", borderTop: 0 }}>
-              <p className="font-serif italic text-[13px] text-[#4a3520] mb-2">{group.description}</p>
+              <p className="font-serif italic text-[13px] text-[#3d2a18] mb-2">{group.description}</p>
               <ul className="space-y-1 mb-2">
                 {sample.map((raw, i) => {
                   const name = typeof raw === "string" ? raw : raw.name;
@@ -59,18 +59,18 @@ export function CabinetDrawer({ group, index, onSelect }) {
                       <button
                         type="button"
                         onClick={() => onSelect(name)}
-                        className="font-serif text-[15px] italic text-[#2c1e13] hover:text-[#8c2f22] text-left underline decoration-[#b79b74]/50 underline-offset-2"
+                        className="font-serif text-[15px] italic text-[#24160d] hover:text-[#7a2418] text-left underline decoration-[#b79b74]/50 underline-offset-2"
                       >
                         {name}
                       </button>
-                      <span className="font-fell text-[9px] tracking-widest text-[#6d4a1a] shrink-0">
+                      <span className="font-fell text-[9px] tracking-widest text-[#5a3a12] shrink-0">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                     </li>
                   );
                 })}
                 {group.items.length > 4 && (
-                  <li className="font-fell text-[11px] tracking-[0.14em] text-[#6d4a1a] pt-1">
+                  <li className="font-fell text-[11px] tracking-[0.14em] text-[#5a3a12] pt-1">
                     … and {group.items.length - 4} further labels in the cabinet
                   </li>
                 )}
@@ -216,11 +216,11 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
                     onClick={() => onOpenSpecimen(activeRoom === "invertebrates"
                       ? { medusa: "Aurelia", beetle: "Mantis religiosa", shell: "Pila globosa" }[plate]
                       : { fish: "Scoliodon", frog: "Bufo", mammal: "Rat" }[plate])}
-                    className="parchment p-2 hover:shadow-[0_0_18px_rgba(243,184,92,.4)] transition group"
+                    className="parchment p-2 hover:shadow-[0_0_18px_rgba(243,184,92,.4)] transition-all duration-300 ease-out group"
                     title={`Inspect ${label}`}
                   >
                     <Illustration plate={plate} className="h-20" />
-                    <span className="font-fell text-[9px] tracking-[0.18em] text-[#6d4a1a] block text-center mt-1 group-hover:text-[#8c2f22]">
+                    <span className="font-fell text-[9px] tracking-[0.18em] text-[#5a3a12] block text-center mt-1 group-hover:text-[#7a2418]">
                       {label}
                     </span>
                   </button>
@@ -237,7 +237,7 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
             </div>
           </div>
           <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-            <p className="font-serif italic text-sm text-[#f3e8c8]/95">
+            <p className="font-serif italic text-sm text-[#f7efd8]">
               {activeRoom === "invertebrates"
                 ? "From the cellular sponge Spongia to the armoured arthropod and chambered shell — the longest chapter of animal history."
                 : "Backboned forms displayed with skeletal preparations, including the frog arterial and digestive series and the rat digestive system."}
@@ -288,10 +288,10 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
                   ))}
                 </div>
                 <div className="parchment mt-4 p-5 brass-frame">
-                  <p className="kicker !text-[#6d4a1a]">{GEOLOGICAL_SCALE[selectedEra].range}</p>
-                  <h4 className="display text-2xl text-[#2c1e13] mt-1">{GEOLOGICAL_SCALE[selectedEra].name}</h4>
-                  <p className="font-serif text-[17px] text-[#3a2819] mt-2">{GEOLOGICAL_SCALE[selectedEra].label}</p>
-                  <p className="font-fell text-[11px] tracking-[0.16em] text-[#6d4a1a] mt-3">
+                  <p className="kicker !text-[#5a3a12]">{GEOLOGICAL_SCALE[selectedEra].range}</p>
+                  <h4 className="display text-2xl text-[#24160d] mt-1">{GEOLOGICAL_SCALE[selectedEra].name}</h4>
+                  <p className="font-serif text-[17px] text-[#2a1a10] mt-2">{GEOLOGICAL_SCALE[selectedEra].label}</p>
+                  <p className="font-fell text-[11px] tracking-[0.16em] text-[#5a3a12] mt-3">
                     INDEX FOSSILS: {GEOLOGICAL_SCALE[selectedEra].fossils.join(" · ")}
                   </p>
                 </div>
@@ -302,10 +302,10 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
                       <div className="h-24 flex items-center justify-center">
                         {f.name === "Trilobite" ? <Trilobite className="h-24" /> : f.name === "Ammonite" ? <Ammonite className="h-24" /> : <Illustration plate="reptile" className="h-24" />}
                       </div>
-                      <h5 className="display text-sm text-[#2c1e13] text-center mt-1">{f.name}</h5>
-                      <p className="font-serif italic text-xs text-[#4a3520] text-center">{f.scientific}</p>
-                      <p className="font-serif text-[13px] text-[#3a2819] mt-2 leading-snug">{f.note}</p>
-                      <p className="font-fell text-[9px] tracking-[0.14em] text-[#6d4a1a] mt-2">{f.age}</p>
+                      <h5 className="display text-sm text-[#24160d] text-center mt-1">{f.name}</h5>
+                      <p className="font-serif italic text-xs text-[#3d2a18] text-center">{f.scientific}</p>
+                      <p className="font-serif text-[13px] text-[#2a1a10] mt-2 leading-snug">{f.note}</p>
+                      <p className="font-fell text-[9px] tracking-[0.14em] text-[#5a3a12] mt-2">{f.age}</p>
                     </div>
                   ))}
                 </div>
@@ -340,8 +340,8 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
                 >
                   <Pickaxe size={16} /> {fossilFound ? "Reset Excavation" : `Brush Stratum ${Math.min(digDepth + 1, 4)} of 4`}
                 </button>
-                <p className="font-serif italic text-xs text-[#f3e8c8]/95 text-center mt-3">
-                  Ammonoids were marine cephalopods whose chambered shells provide fine-scale Mesozoic index fossils.
+                <p className="font-serif italic text-xs text-[#f7efd8] text-center mt-3">
+                  Ammonoids were marine cephalopods whose chambered forms provide fine-scale Mesozoic index fossils.
                 </p>
               </div>
             </div>

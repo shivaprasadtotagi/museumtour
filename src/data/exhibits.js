@@ -26,7 +26,7 @@ export const ROOMS = [
   { id: "invertebrates", numeral: "I", title: "Hall of Invertebrates", subtitle: "The Unchromate Multitude", plate: "medusa", accent: "#9fc5bc", description: "From cellular sponges to the jointed legions of arthropods, the invertebrate halls preserve the longest chapter of animal history." },
   { id: "vertebrates", numeral: "II", title: "Hall of Vertebrates", subtitle: "Backboned Lineages · Craniata", plate: "fish", accent: "#d9b476", description: "Fishes, amphibians, reptiles, birds and mammals displayed alongside skeletal and anatomical preparations." },
   { id: "evolution", numeral: "III", title: "Gallery of Evolution", subtitle: "Descent with Modification", plate: "chordate", accent: "#c5a46a", description: "Lamarck, Darwin, Wallace, de Vries and the Modern Synthesis — with interactive trees and selection simulations." },
-  { id: "fossils", numeral: "IV", title: "Fossil Chamber", subtitle: "Records in Stone", plate: "shell", accent: "#b9a07b", description: "Ammonites, trilobites and the deep chronology of geological time, excavated layer by layer." },
+  { id: "fossils", numeral: "IV", title: "Fossil Chamber", subtitle: "Records in Stone", plate: "ammonite", accent: "#b9a07b", description: "Ammonites, trilobites and the deep chronology of geological time, excavated layer by layer." },
   { id: "laboratory", numeral: "V", title: "Comparative Anatomy Laboratory", subtitle: "Structure & Homology", plate: "frog", accent: "#b79b74", description: "Toggle skeletal, circulatory, digestive and nervous layers across representative vertebrate plans." },
   { id: "darwin", numeral: "VI", title: "Darwin's Study", subtitle: "H.M.S. Beagle, 1831–1836", plate: "bird", accent: "#c99d65", description: "An antique desk, leather journals, handwritten notes and the voyage chart that reshaped natural history." }
 ];
@@ -143,10 +143,10 @@ export const GEOLOGICAL_SCALE = [
 ];
 
 export const FOSSIL_SPECIMENS = [
-  { name: "Ammonite", scientific: "Ammonoidea", age: "Devonian – Cretaceous", era: "Mesozoic (abundant)", plate: "shell", note: "Extinct cephalopods with chambered, coiled shells; index fossils for Mesozoic marine correlation. ridged sutures distinguish ammonites from nautiloids." },
+  { name: "Ammonite", scientific: "Ammonoidea", age: "Devonian – Cretaceous", era: "Mesozoic (abundant)", plate: "ammonite", note: "Extinct cephalopods with chambered, coiled forms; index fossils for Mesozoic marine correlation. ridged sutures distinguish ammonites from nautiloids." },
   { name: "Trilobite", scientific: "Trilobita", age: "Cambrian – Permian", era: "Palaeozoic", plate: "crustacean", note: "Arthropods with a three-lobed calcitic exoskeleton; among the most informative early Palaeozoic index fossils, preserving detailed compound eyes." },
   { name: "Dinosaur (Becomes / Femur)", scientific: "Dinosauria", age: "Triassic – Cretaceous (non-avian)", era: "Mesozoic", plate: "reptile", note: "Archosaurian reptiles with erect limb posture; avian dinosaurs survive today as birds. Hollow, pneumatic bones are frequently preserved." },
-  { name: "Nautiloid", scientific: "Nautiloidea", age: "Ordovician – Present", era: "Palaeozoic to Recent", plate: "shell", note: "Chambered cephalopods with simple sutures; Nautilus is a living relic lineage, providing a model for ammonoid buoyancy." },
+  { name: "Nautiloid", scientific: "Nautiloidea", age: "Ordovician – Present", era: "Palaeozoic to Recent", plate: "ammonite", note: "Chambered cephalopods with simple sutures; Nautilus is a living relic lineage, providing a model for ammonoid buoyancy." },
   { name: "Crinoid", scientific: "Crinoidea", age: "Ordovician – Present", era: "Palaeozoic (abundant)", plate: "echinoderm", note: "Sea lilies with articulated stalk and calyx; stem ossicles form extensive Palaeozoic 'crinoid limestones'." }
 ];
 
@@ -203,7 +203,7 @@ export const DARWIN_JOURNALS = [
     handwriting: "“I have always been a great admirer of the Plinian faces in the old museums; the collection at South America no less than the Geology has interested me deeply.”",
     body: "Darwin sailed from Plymouth in December 1831, surveying the coasts of South America, the Galápagos Islands, Tahiti, New Zealand, Australia and South Africa. He amassed thousands of specimens, noted the geographical replacement of related species, and observed that island forms resembled nearest mainland forms rather than ecologically identical species elsewhere.",
     significance: "Biogeographical patterns, fossil succession and variation among Galápagos mockingbirds and finches supplied the evidence that led, after years of breeding experiments and correspondence, to the theory of natural selection.",
-    plates: ["bird", "shell", "reptile"]
+    plates: ["bird", "ammonite", "reptile"]
   },
   {
     id: "finches",
@@ -359,13 +359,13 @@ export const VIRTUAL_PRACTICALS = [
 export const GUIDED_TOUR = [
   { stop: 1, target: "entrance", title: "The Antique Doors", text: "Begin at the carved mahogany doors of the Department of Zoology. Notice the engraved brass nameplate and the warmth of the hall beyond." },
   { stop: 2, target: "galleries", title: "The Great Hall", text: "Look upward to the suspended whale skeleton — a reminder of the scale of vertebrate life — and to the illuminated glass cabinets lining the walls." },
-  { stop: 3, target: "room-invertebrates", title: "Hall of Invertebrates", text: "Open a wooden drawer to reveal sponges, jellyfish, insects and shells. Compare the radial symmetry of Cnidaria with the bilateral plan of Arthropoda." },
+  { stop: 3, target: "room-invertebrates", title: "Hall of Invertebrates", text: "Open a wooden drawer to reveal sponges, jellyfish, insects and molluscs. Compare the radial symmetry of Cnidaria with the bilateral plan of Arthropoda." },
   { stop: 4, target: "room-vertebrates", title: "Hall of Vertebrates", text: "Follow the backboned lineage from cartilaginous fishes through amphibians and reptiles to birds and mammals." },
   { stop: 5, target: "evolution", title: "Gallery of Evolution", text: "Walk the timeline from Lamarck through Darwin and Wallace to the Modern Synthesis, then test natural selection in the simulation." },
   { stop: 6, target: "fossils", title: "Fossil Chamber", text: "Excavate a fossil and explore the geological time scale — deep time made tangible through ammonites and trilobites." },
   { stop: 7, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
   { stop: 8, target: "darwin", title: "Darwin's Study", text: "Turn the pages of the leather journals and trace the Beagle's voyage across the chart." },
-  { stop: 9, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names, cross-reference the 157 shelf jars, and inspect detailed scientific profiles with the magnifying glass." }
+  { stop: 9, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
 ];
 
 export const STUDY_NOTE_SECTIONS = [

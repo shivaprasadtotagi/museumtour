@@ -29,7 +29,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
 body {
   margin: 0;
   background: var(--mahogany-deep);
@@ -40,8 +40,15 @@ body {
   letter-spacing: 0.01em;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
+img, svg { display: block; }
+img { max-width: 100%; height: auto; }
+section[id] { scroll-margin-top: 5.5rem; }
+.room-section { content-visibility: auto; contain-intrinsic-size: 1px 900px; }
+button, a, input, select, textarea { transition: color .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .25s ease, opacity .2s ease, transform .2s ease; }
+
 ::selection { background: var(--brass); color: var(--mahogany-deep); }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
@@ -127,7 +134,7 @@ a { color: inherit; text-decoration: none; }
 .fleuron { color: var(--brass); font-size: 1.1rem; }
 
 /* ---------- Typography ---------- */
-.display { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; }
+.display { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; text-rendering: optimizeLegibility; }
 .serif-title { font-family: var(--font-serif); font-weight: 700; }
 .fell, .font-fell {
   font-family: var(--font-fell);
@@ -197,6 +204,7 @@ a { color: inherit; text-decoration: none; }
     0 8px 20px rgba(0, 0, 0, 0.5),
     0 0 22px rgba(243, 184, 92, 0.22);
 }
+.brass-btn:active, .parchment-btn:active { transform: translateY(0); }
 .parchment-btn {
   display: inline-flex;
   align-items: center;
