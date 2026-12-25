@@ -624,7 +624,49 @@ export const MUSEUM_DATA = (function () {
     }
   ];
 
+  /* Anatomy and life-history jars recorded in Part II of the cabinet list. */
+  const preparations = [
+    { name: "Arterial System of Frog", group: "Amphibia", note: "Frog anatomical series" },
+    { name: "Brain of Frog", group: "Amphibia", note: "Frog anatomical series" },
+    { name: "Digestive System of Frog", group: "Amphibia", note: "Frog anatomical series" },
+    { name: "Frog Development", group: "Amphibia", note: "Life-history series" },
+    { name: "Life History of Frog", group: "Amphibia", note: "Life-history series" },
+    { name: "Reproductive System of Frog", group: "Amphibia", note: "Frog anatomical series" },
+    { name: "Venous System of Frog", group: "Amphibia", note: "Frog anatomical series" },
+    { name: "Digestive System of Rat", group: "Mammalia", note: "Mammalian anatomy" },
+    { name: "Viper Dissected showing Poison Gland", group: "Reptilia", note: "Ophidian anatomy" },
+    { name: "Development of Lizard", group: "Reptilia", note: "Life-history series" },
+    { name: "Wall Lizard", group: "Reptilia", note: "Representative of Lizard" },
+    { name: "Squilla Alima Larva", group: "Crustacea", note: "Larval stage" },
+    { name: "Beetle Larva", group: "Insecta", note: "Larval stage" },
+    { name: "Cocoon of Silk worm", group: "Insecta", note: "Sericultural specimen" },
+    { name: "Cocoon of Tasar", group: "Insecta", note: "Sericultural specimen" },
+    { name: "Crab Egg mass", group: "Crustacea", note: "Embryological specimen" },
+    { name: "Eggs of ...", group: "Insecta", note: "Label partly illegible in original register (jar 15)" },
+    { name: "Mollusc specimens", group: "Mollusca", note: "Original register, jar 22" },
+    { name: "Anencephallic Monster", group: "Pisces", note: "Teratological specimen, original register (jar 15)" },
+    { name: "Digestive System", group: "Pisces", note: "Original register, jar 30" }
+  ];
+
+  /* Flatten catalogue with stable accession numbers. */
+  let counter = 0;
+  const specimens = [];
+  groups.forEach((group) => {
+    group.items.forEach((raw) => {
+      const entry = typeof raw === "string" ? { name: raw } : raw;
+      counter += 1;
+      specimens.push({
+        accession: "ZM-" + String(counter).padStart(4, "0"),
+        name: entry.name,
+        note: entry.note || "",
+        groupId: group.id,
+        groupTitle: group.title,
+        plate: group.plate
+      });
+    });
+  });
+
   specimens.forEach((spec) => { spec.recordRefs = []; });
 
-  return { groups, shelves, preparations, specimens };
+  return { groups, preparations, specimens };
 })();
