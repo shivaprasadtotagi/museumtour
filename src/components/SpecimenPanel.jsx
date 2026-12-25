@@ -36,6 +36,32 @@ function Field({ icon: Icon, label, children }) {
   );
 }
 
+
+const RANK_ORDER = ["Domain", "Kingdom", "Phylum", "Subphylum", "Division", "Superclass", "Class", "Subclass", "Clade", "Infraclass", "Order", "Suborder", "Superfamily", "Family", "Subfamily", "Genus", "Species"];
+function TaxonomyBlock({ taxonomy }) {
+  const parts = String(taxonomy || "").split("·").map((p) => p.trim()).filter(Boolean);
+  const rows = parts.map((part) => {
+    const found = RANK_ORDER.find((r) => part.toLowerCase().startsWith(r.toLowerCase() + " ") || part.toLowerCase() === r.toLowerCase());
+    if (found) {
+      const value = part.slice(found.length).trim().replace(/^[:\-]\s*/, "");
+      return { rank: found, value: value || part };
+    }
+    return { rank: "Note", value: part };
+  });
+  return (
+    <div className="mt-2">
+      <div className="grid sm:grid-cols-2 gap-x-4 gap-y-1.5">
+        {rows.map((row, i) => (
+          <div key={i} className="flex gap-2 text-[14px] leading-snug border-b border-[#d8c7a3]/70 pb-1">
+            <span className="font-fell text-[10px] tracking-[0.12em] text-[#6d4a1a] uppercase min-w-[84px] pt-0.5">{row.rank}</span>
+            <span className="font-serif text-[#24160d]">{row.value}</span>
+          </div>
+        ))}
+      </div>
+      <p className="font-serif italic text-[12px] text-[#5a3a12] mt-2">Hierarchy: Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species (sub-ranks shown where relevant).</p>
+    </div>
+  );
+}
 export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reducedMotion }) {
   const [magnify, setMagnify] = useState(false);
   const [view, setView] = useState("photo");
@@ -182,7 +208,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                   </p>
                 )}
 
-                <Field icon={ScrollText} label="Taxonomic Classification">{info.taxonomy}</Field>
+                <Field icon={ScrollText} label="Taxonomic Classification"><TaxonomyBlock taxonomy={info.taxonomy} /></Field>
                 <Field icon={Globe2} label="Habitat & Distribution"><strong>Habitat:</strong> {info.habitat}<br /><strong>Distribution:</strong> {info.distribution}</Field>
                 <Field icon={Microscope} label="Morphological Characteristics">{info.morphology}</Field>
                 <Field icon={Leaf} label="Adaptations">{info.adaptations}</Field>

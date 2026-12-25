@@ -270,7 +270,7 @@ export function resolveSpecimenInfo(specimen) {
     curated: false,
     commonName: division.commonName || `${specimen.groupTitle} specimen`,
     scientificName: specimen.name,
-    taxonomy: `Kingdom Animalia · Division: ${specimen.groupTitle}${group ? ` (${group.heading.toLowerCase()})` : ""} · Departmental accession ${specimen.accession}`,
+    taxonomy: `Domain Eukarya · Kingdom Animalia · Division: ${specimen.groupTitle}${group ? ` (${group.heading.toLowerCase()})` : ""} · Departmental accession ${specimen.accession}`,
     labelNote: "Departmental jar or cabinet label only — no species-level determination is asserted. The account below describes the taxonomic division to which the label belongs, with representative examples from the collection.",
     habitat: division.habitat || "Not recorded on the departmental label.",
     distribution: division.distribution || "Not recorded on the departmental label.",

@@ -10,7 +10,7 @@ export const PROFILES = {
   "Spongia officinalis": {
     commonName: "Bath Sponge",
     scientificName: "Spongia officinalis Linnaeus, 1759",
-    taxonomy: "Kingdom Animalia · Phylum Porifera · Class Demospongiae · Order Dictyoceratida · Family Spongiidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Porifera · Class Demospongiae · Order Dictyoceratida · Family Spongiidae",
     habitat: "Subtidal rocky bottoms and coralligenous beds at 1–30 m depth.",
     distribution: "Mediterranean Sea and eastern Atlantic; related species commercially harvested worldwide.",
     morphology: "Massive, rounded or flattened colonies with a dark, tough cortex of spongin fibres and no siliceous spicules; numerous oscula and a dense network of inhalant pores (ostia).",
@@ -31,7 +31,7 @@ export const PROFILES = {
   Aurelia: {
     commonName: "Moon Jellyfish",
     scientificName: "Aurelia aurita (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Cnidaria · Class Scyphozoa · Order Semaeostomeae · Family Ulmaridae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Cnidaria · Class Scyphozoa · Order Semaeostomeae · Family Ulmaridae",
     labelNote: "Jar labelled at genus level; profile describes the widespread moon jelly, A. aurita.",
     habitat: "Coastal and estuarine waters, tolerating brackish salinities and low oxygen.",
     distribution: "Cosmopolitan in temperate and tropical seas, including British and Indian coastal waters.",
@@ -53,7 +53,7 @@ export const PROFILES = {
   Physalia: {
     commonName: "Portuguese Man o' War",
     scientificName: "Physalia physalis (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Cnidaria · Class Hydrozoa · Order Siphonophorae · Family Physaliidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Cnidaria · Class Hydrozoa · Order Siphonophorae · Family Physaliidae",
     labelNote: "Original jar label 'physelia' (register jar 13); corrected here to Physalia.",
     habitat: "Floating at the ocean surface, carried by wind and surface currents.",
     distribution: "Warm and temperate Atlantic, Indian and Pacific Oceans; strandings on British and Indian coasts.",
@@ -75,7 +75,7 @@ export const PROFILES = {
   "Taenia solium": {
     commonName: "Pork Tapeworm",
     scientificName: "Taenia solium Linnaeus, 1758",
-    taxonomy: "Kingdom Animalia · Phylum Platyhelminthes · Class Cestoda · Order Cyclophyllidea · Family Taeniidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Platyhelminthes · Class Cestoda · Order Cyclophyllidea · Family Taeniidae",
     habitat: "Adult in the small intestine of humans; larvae (cysticerci) in the muscles of pigs, occasional humans.",
     distribution: "Worldwide where undercooked pork and poor sanitation occur; endemic in parts of Asia, Africa and Latin America.",
     morphology: "Dorso-ventrally flattened ribbon of 3–5 m with a scolex bearing four suckers and a rostellum of hooks, followed by hundreds of proglottids, each containing male and female reproductive organs.",
@@ -96,7 +96,7 @@ export const PROFILES = {
   Ascaris: {
     commonName: "Large Roundworm",
     scientificName: "Ascaris lumbricoides Linnaeus, 1758",
-    taxonomy: "Kingdom Animalia · Phylum Nematoda · Class Chromadorea · Order Rhabditida · Family Ascaridae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Nematoda · Class Chromadorea · Order Rhabditida · Family Ascaridae",
     labelNote: "Original register (jar 24) records 'Ascaris male female'; the male is shorter with a curled posterior and spicules.",
     habitat: "Small intestine of humans; embryonated eggs survive for years in soil.",
     distribution: "Cosmopolitan, most prevalent in warm regions with inadequate sanitation.",
@@ -118,7 +118,7 @@ export const PROFILES = {
   Hirudinaria: {
     commonName: "Indian Cattle Leech",
     scientificName: "Hirudinaria granulosa (Johnson, 1868)",
-    taxonomy: "Kingdom Animalia · Phylum Annelida · Class Clitellata · Subclass Hirudinea · Order Arhynchobdellida · Family Cicobdellidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Annelida · Class Clitellata · Subclass Hirudinea · Order Arhynchobdellida · Family Cicobdellidae",
     habitat: "Freshwater ponds, tanks and slow streams; attaches to cattle and amphibians.",
     distribution: "South Asia, especially India and Sri Lanka.",
     morphology: "Flattened, elongated body of 34 segments with anterior and posterior suckers, 5 pairs of eyes and a clitellum; coelom reduced by botryoidal tissue.",
@@ -139,7 +139,7 @@ export const PROFILES = {
   Peripatus: {
     commonName: "Velvet Worm",
     scientificName: "Peripatus spp. Guilding, 1825",
-    taxonomy: "Kingdom Animalia · Phylum Onychophora · Family Peripatidae / Peripatopsidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Onychophora · Family Peripatidae / Peripatopsidae",
     labelNote: "Genus-level jar label; approximately 200 extant onychophoran species are described.",
     habitat: "Humid leaf litter, rotting logs and damp crevices in tropical and subtropical forests.",
     distribution: "Neotropics, Afrotropics, Australasia and the Indo-Malayan region (disjunct Gondwanan distribution).",
@@ -161,7 +161,7 @@ export const PROFILES = {
   Squilla: {
     commonName: "Mantis Shrimp",
     scientificName: "Squilla mantis (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Arthropoda · Subphylum Crustacea · Class Malacostraca · Order Stomatopoda · Family Squillidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Arthropoda · Subphylum Crustacea · Class Malacostraca · Order Stomatopoda · Family Squillidae",
     labelNote: "Genus-level jar label; original register (jar 27) records the larval stage 'Squilla Alima Larva'.",
     habitat: "Burrows in muddy or sandy marine substrata from the intertidal to ~100 m.",
     distribution: "Mediterranean and eastern Atlantic; related stomatopods abundant in Indo-Pacific reefs.",
@@ -183,7 +183,7 @@ export const PROFILES = {
   "Mantis religiosa": {
     commonName: "European Mantis",
     scientificName: "Mantis religiosa (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Arthropoda · Class Insecta · Order Mantodea · Family Mantidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Arthropoda · Class Insecta · Order Mantodea · Family Mantidae",
     habitat: "Grasslands, scrub, hedgerows and gardens with abundant insect prey.",
     distribution: "Southern and central Europe, Africa and Asia; introduced in North America.",
     morphology: "Elongated prothorax, triangular mobile head with large compound eyes, and raptorial forelegs lined with spines; cryptic green or brown coloration.",
@@ -204,7 +204,7 @@ export const PROFILES = {
   "Pila globosa": {
     commonName: "Indian Apple Snail",
     scientificName: "Pila globosa (Swainson, 1842)",
-    taxonomy: "Kingdom Animalia · Phylum Mollusca · Class Gastropoda · Order Architaenioglossa · Family Ampullariidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Mollusca · Class Gastropoda · Order Architaenioglossa · Family Ampullariidae",
     habitat: "Freshwater tanks, ponds, rice fields and low-flow streams.",
     distribution: "Indian subcontinent and adjoining regions of South Asia.",
     morphology: "Globose, dextral spiralled form with a wide aperture and operculum; large muscular foot, two pairs of tentacles, mantle cavity with both a ctenidium and a pulmonary sac.",
@@ -225,7 +225,7 @@ export const PROFILES = {
   Cypraea: {
     commonName: "Cowrie",
     scientificName: "Cypraea moneta Linnaeus, 1758",
-    taxonomy: "Kingdom Animalia · Phylum Mollusca · Class Gastropoda · Order Littorinimorpha · Family Cypraeidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Mollusca · Class Gastropoda · Order Littorinimorpha · Family Cypraeidae",
     labelNote: "Genus-level jar label; the money cowrie C. moneta is the historic type.",
     habitat: "Shallow tropical coral reefs and sandy lagoons, sheltering beneath corals by day.",
     distribution: "Indo-Pacific, including the Maldives, Indian coasts and Pacific islands.",
@@ -247,7 +247,7 @@ export const PROFILES = {
   Octopus: {
     commonName: "Common Octopus",
     scientificName: "Octopus vulgaris Cuvier, 1797",
-    taxonomy: "Kingdom Animalia · Phylum Mollusca · Class Cephalopoda · Order Octopoda · Family Octopodidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Mollusca · Class Cephalopoda · Order Octopoda · Family Octopodidae",
     labelNote: "Genus-level jar label; O. vulgaris is the standard teaching species.",
     habitat: "Rocky, sandy and seagrass bottoms from the intertidal to ~200 m.",
     distribution: "Temperate and tropical Atlantic, Mediterranean and Indo-West Pacific.",
@@ -269,7 +269,7 @@ export const PROFILES = {
   Asterias: {
     commonName: "Common Starfish",
     scientificName: "Asterias rubens Linnaeus, 1758",
-    taxonomy: "Kingdom Animalia · Phylum Echinodermata · Class Asteroidea · Order Forcipulatida · Family Asteriidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Echinodermata · Class Asteroidea · Order Forcipulatida · Family Asteriidae",
     labelNote: "Genus-level label; original register also records 'Star Fish' and 'Pentacerous'.",
     habitat: "Rocky shores, mussel beds and sandy substrata down to ~50 m.",
     distribution: "Northeast Atlantic, North Sea and Baltic; related Asterias species circumpolar.",
@@ -291,7 +291,7 @@ export const PROFILES = {
   Balanoglossus: {
     commonName: "Acorn Worm",
     scientificName: "Balanoglossus gigas Fr. Müller, 1898",
-    taxonomy: "Kingdom Animalia · Phylum Hemichordata · Class Enteropneusta · Family Ptychoderidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Hemichordata · Class Enteropneusta · Family Ptychoderidae",
     habitat: "Burrows in intertidal and subtidal sandy or muddy marine sediments.",
     distribution: "Atlantic and Indo-Pacific coasts; B. gigas occurs along the Brazilian coast.",
     morphology: "Soft, worm-like body divided into proboscis, collar and trunk; pharyngeal gill slits; a dorsal nerve cord in the collar and a stomochord.",
@@ -312,7 +312,7 @@ export const PROFILES = {
   Amphioxus: {
     commonName: "Lancelet",
     scientificName: "Branchiostoma lanceolatum (Pallas, 1774)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Subphylum Cephalochordata · Family Branchiostomidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Subphylum Cephalochordata · Family Branchiostomidae",
     habitat: "Shallow coastal seas, buried in clean coarse sand with only the anterior end exposed.",
     distribution: "Northeast Atlantic, Mediterranean and adjoining seas.",
     morphology: "Fish-like, translucent body 4–6 cm long with a persistent notochord extending to the rostrum, dorsal hollow nerve cord, numerous pharyngeal gill slits and segmented myotomes.",
@@ -333,7 +333,7 @@ export const PROFILES = {
   Scoliodon: {
     commonName: "Spadenose Shark / Dogfish Shark",
     scientificName: "Scoliodon laticaudus Müller & Henle, 1838",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Chondrichthyes · Order Carcharhiniformes · Family Carcharhinidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Chondrichthyes · Order Carcharhiniformes · Family Carcharhinidae",
     labelNote: "Genus-level jar label; original notes include 'Dogfish shark' and 'Tiger shark'.",
     habitat: "Coastal waters, estuaries and shallow continental shelves.",
     distribution: "Indo-West Pacific from East Africa through India and Southeast Asia to Australia.",
@@ -355,7 +355,7 @@ export const PROFILES = {
   Torpedo: {
     commonName: "Electric Ray",
     scientificName: "Torpedo torpedo (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Chondrichthyes · Order Torpediniformes · Family Torpedinidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Chondrichthyes · Order Torpediniformes · Family Torpedinidae",
     habitat: "Soft sandy or muddy seabeds from the shoreline to ~200 m.",
     distribution: "Mediterranean and eastern Atlantic; related species occur in the Indo-Pacific.",
     morphology: "Flattened disc-like body with a thick, smooth electric organ in each pectoral fin, reduced tail fin, small dorsal fins and a broad, rounded snout.",
@@ -376,7 +376,7 @@ export const PROFILES = {
   Hippocampus: {
     commonName: "Seahorse",
     scientificName: "Hippocampus kuda Bleeker, 1852",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Actinopterygii · Order Syngnathiformes · Family Syngnathidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Actinopterygii · Order Syngnathiformes · Family Syngnathidae",
     labelNote: "Genus-level jar label; H. kuda is a widespread Indo-Pacific species.",
     habitat: "Seagrass meadows, mangrove roots, coral reefs and estuaries.",
     distribution: "Indo-Pacific; approximately 46 seahorse species occur worldwide.",
@@ -398,7 +398,7 @@ export const PROFILES = {
   Protopterus: {
     commonName: "African Lungfish",
     scientificName: "Protopterus annectens (Owen, 1839)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Sarcopterygii · Order Lepidosireniformes · Family Protopteridae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Sarcopterygii · Order Lepidosireniformes · Family Protopteridae",
     habitat: "Freshwater swamps, floodplains and seasonal rivers across sub-Saharan Africa.",
     distribution: "West, central and southern Africa; four extant Protopterus species.",
     morphology: "Eel-like body with pectoral and pelvic fins, a single lung arising from the gut, gills, and a cartilaginous skeleton with a notochord-like persistent rod.",
@@ -419,7 +419,7 @@ export const PROFILES = {
   Bufo: {
     commonName: "Common Toad",
     scientificName: "Bufo bufo (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Amphibia · Order Anura · Family Bufonidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Amphibia · Order Anura · Family Bufonidae",
     habitat: "Woodland, grassland, gardens and ponds; terrestrial away from breeding sites.",
     distribution: "Europe and parts of northwest Asia and North Africa.",
     morphology: "Warty, dry skin with prominent parotoid glands, stout body, short hind limbs suited to walking rather than leaping, and horizontal pupils.",
@@ -440,7 +440,7 @@ export const PROFILES = {
   "Ambystoma mexicanum": {
     commonName: "Axolotl",
     scientificName: "Ambystoma mexicanum (Shaw & Nodder, 1789)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Amphibia · Order Caudata · Family Ambystomatidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Amphibia · Order Caudata · Family Ambystomatidae",
     habitat: "Freshwater lakes and canals of the Xochimilco basin, Mexico City.",
     distribution: "Native only to the Xochimilco–Chalco wetland system; widespread in laboratories and aquaria worldwide.",
     morphology: "Neotenic salamander retaining external feathery gills, a dorsal fin along the tail and aquatic larvae traits throughout adult life; broad head and small limbs.",
@@ -461,7 +461,7 @@ export const PROFILES = {
   Cobra: {
     commonName: "Indian Cobra",
     scientificName: "Naja naja (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Reptilia · Order Squamata · Suborder Serpentes · Family Elapidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Reptilia · Order Squamata · Suborder Serpentes · Family Elapidae",
     labelNote: "Cabinet list also records 'Cobra (Naja naja)' and 'Viper Dissected showing Poison Gland'.",
     habitat: "Forests, agricultural land, scrub and villages, often near water and rodent prey.",
     distribution: "Indian subcontinent, Sri Lanka, Nepal, Bangladesh and southern Bhutan.",
@@ -483,7 +483,7 @@ export const PROFILES = {
   Crocodylus: {
     commonName: "Mugger / Saltwater Crocodile",
     scientificName: "Crocodylus porosus Schneider, 1801",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Reptilia · Order Crocodilia · Family Crocodylidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Reptilia · Order Crocodilia · Family Crocodylidae",
     labelNote: "Genus-level jar label; the Indo-Pacific C. porosus is the largest living reptile.",
     habitat: "Estuaries, mangroves, rivers, lagoons and coastal seas.",
     distribution: "South and Southeast Asia, northern Australia and the western Pacific.",
@@ -505,7 +505,7 @@ export const PROFILES = {
   Gallus: {
     commonName: "Red Junglefowl",
     scientificName: "Gallus gallus (Linnaeus, 1758)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Aves · Order Galliformes · Family Phasianidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Aves · Order Galliformes · Family Phasianidae",
     labelNote: "Genus-level label; G. gallus is the wild ancestor of the domestic chicken.",
     habitat: "Tropical and subtropical forest edges, bamboo groves and scrub.",
     distribution: "Northeast India, Southeast Asia and southern China; feral populations elsewhere.",
@@ -527,7 +527,7 @@ export const PROFILES = {
   Pteropus: {
     commonName: "Indian Flying Fox",
     scientificName: "Pteropus medius Temminck, 1825",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Chiroptera · Suborder Megachiroptera · Family Pteropodidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Chiroptera · Suborder Megachiroptera · Family Pteropodidae",
     labelNote: "Genus-level jar label; P. medius is the largest Indian bat.",
     habitat: "Large roost trees near water, wetland forest, orchards and urban groves.",
     distribution: "Indian subcontinent and adjoining regions of South Asia.",
@@ -549,7 +549,7 @@ export const PROFILES = {
   "Manis crassicaudata": {
     commonName: "Indian Pangolin",
     scientificName: "Manis crassicaudata (Gray, 1827)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Pholidota · Family Manidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Pholidota · Family Manidae",
     habitat: "Tropical dry forests, scrubland, grassland and agricultural mosaics.",
     distribution: "India, Pakistan, Sri Lanka and southern Nepal.",
     morphology: "Overlapping keratin scales covering the dorsal body and tail, tapered snout, small eyes, powerful digging foreclaws and a long prehensile tongue.",
@@ -570,7 +570,7 @@ export const PROFILES = {
   Rat: {
     commonName: "Norway Rat / Laboratory Rat",
     scientificName: "Rattus norvegicus (Berkenhout, 1769)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Rodentia · Family Muridae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Rodentia · Family Muridae",
     labelNote: "Cabinet lists record 'Rat' and 'Digestive System of Rat'; R. norvegicus is the standard laboratory and dissection species.",
     habitat: "Burrows, sewers, buildings, fields and urban environments.",
     distribution: "Native to northeast Asia; now cosmopolitan alongside human settlements.",
@@ -592,7 +592,7 @@ export const PROFILES = {
   "Canis lupus": {
     commonName: "Grey Wolf",
     scientificName: "Canis lupus Linnaeus, 1758",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Carnivora · Family Canidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Mammalia · Order Carnivora · Family Canidae",
     habitat: "Boreal forest, tundra, steppe, mountainous woodland and semi-arid plains.",
     distribution: "Northern Hemisphere; Eurasia, North America and small relict populations in Europe and the Middle East.",
     morphology: "Large cursorial canid with deep chest, long legs, bushy tail, dense double coat and heterodont carnassial dentition allowing both shearing and crushing.",
@@ -613,7 +613,7 @@ export const PROFILES = {
   Frog: {
     commonName: "Indian Bullfrog",
     scientificName: "Hoplobatrachus tigerinus (Daudin, 1802)",
-    taxonomy: "Kingdom Animalia · Phylum Chordata · Class Amphibia · Order Anura · Family Dicroglossidae",
+    taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Amphibia · Order Anura · Family Dicroglossidae",
     labelNote: "Common-name jar label; the museum's seven 'Frog' anatomy and life-history jars illustrate arterial, venous, digestive, reproductive and nervous systems plus metamorphosis.",
     habitat: "Ponds, paddy fields, marshes and seasonal pools.",
     distribution: "South Asia, Myanmar and parts of Southeast Asia; introduced in Madagascar and the Maldives.",
