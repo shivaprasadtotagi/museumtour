@@ -4,12 +4,12 @@
    photographs of this college department's physical cabinets. */
 export const HALL_ART = {
   "grand-hall": {
-    "src": "hall-art/grand-hall.jpg",
-    "title": "Oxford University Museum of Natural History, Oxford, UK - Diliff.jpg",
-    "caption": "Victorian Gothic museum court at Oxford, with cast-iron arches and natural history displays",
-    "artist": "Diliff",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oxford_University_Museum_of_Natural_History,_Oxford,_UK_-_Diliff.jpg"
+    "src": "hall-art/grand-hall-indian.svg",
+    "title": "Indian Fauna Natural History Cabinet (original illustration)",
+    "caption": "Indian-style natural-history museum illustration featuring elephant, Bengal tiger, peafowl and spotted deer in a Victorian cabinet setting",
+    "artist": "Original illustration created for this project",
+    "license": "Project original (educational illustration)",
+    "sourceUrl": ""
   },
   "whale-hall": {
     "src": "hall-art/whale-hall.jpg",

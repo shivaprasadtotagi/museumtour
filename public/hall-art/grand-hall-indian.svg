@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Indian natural history museum animal illustration">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3a2114"/><stop offset="100%" stop-color="#1a0e09"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f3df9a"/><stop offset="50%" stop-color="#c79a45"/><stop offset="100%" stop-color="#8a5a22"/>
+  </linearGradient>
+  <linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f6ecd1"/><stop offset="100%" stop-color="#dfc89a"/>
+  </linearGradient>
+  <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1.2" fill="#c79a45" opacity=".35"/>
+  </pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .ink{fill:none;stroke:#5a3518;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .fill{stroke:#5a3518;stroke-width:1.8;stroke-linejoin:round}
+    .gold{fill:none;stroke:url(#gold);stroke-width:2.5}
+    .label{font-family:Georgia,'Times New Roman',serif; fill:#5a3518;}
+  </style>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<!-- ornate frame -->
+<rect x="28" y="28" width="1544" height="844" rx="10" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<rect x="48" y="48" width="1504" height="804" rx="6" fill="none" stroke="#d8b86a" stroke-width="1.5" opacity=".8"/>
+<rect x="60" y="60" width="1480" height="780" fill="url(#parch)"/>
+<rect x="60" y="60" width="1480" height="780" fill="url(#dots)" opacity=".35"/>
+<!-- inner arch / museum hall -->
+<path d="M160 760 L160 260 Q160 160 260 140 L1340 140 Q1440 160 1440 260 L1440 760 Z" fill="#efe3c2" stroke="#8a6530" stroke-width="3"/>
+<path d="M260 760 L260 300 Q260 220 340 200 L1260 200 Q1340 220 1340 300 L1340 760 Z" fill="#f7efd8" stroke="#b58a4a" stroke-width="2"/>
+<!-- pillars -->
+<g fill="#e8d8b0" stroke="#8a6530" stroke-width="2">
+  <rect x="210" y="260" width="70" height="500"/><rect x="520" y="260" width="70" height="500"/>
+  <rect x="1010" y="260" width="70" height="500"/><rect x="1320" y="260" width="70" height="500"/>
+</g>
+<!-- floor -->
+<path d="M120 760 L1480 760 L1520 840 L80 840 Z" fill="#c9ad78" stroke="#8a6530" stroke-width="2"/>
+<g stroke="#a07a4a" stroke-width="1" opacity=".6">
+  <path d="M300 760 L220 840"/><path d="M500 760 L420 840"/><path d="M700 760 L660 840"/><path d="M900 760 L940 840"/><path d="M1100 760 L1180 840"/><path d="M1300 760 L1380 840"/>
+</g>
+<!-- hanging lamp glow -->
+<ellipse cx="800" cy="250" rx="180" ry="45" fill="#f3cf7a" opacity=".18" filter="url(#glow)"/>
+<path d="M800 150 L800 210" stroke="#8a6530" stroke-width="3"/>
+<path d="M760 210 Q800 260 840 210 Z" fill="#d8b060" stroke="#8a6530" stroke-width="2"/>
+
+<!-- TITLE BANNER -->
+<g transform="translate(800 108)">
+  <path d="M-360 0 L-320 -34 L320 -34 L360 0 L320 34 L-320 34 Z" fill="#6a3f20" stroke="url(#gold)" stroke-width="2.5"/>
+  <text x="0" y="7" text-anchor="middle" class="label" font-size="28" fill="#f3dfad" style="letter-spacing:6px;font-weight:700">INDIAN FAUNA — NATURAL HISTORY CABINET</text>
+</g>
+
+<!-- ELEPHANT -->
+<g transform="translate(430 560)">
+  <ellipse cx="0" cy="70" rx="150" ry="28" fill="#000" opacity=".08"/>
+  <path class="fill" fill="#8fa0a6" d="M-120 10 C-150 -10 -170 -60 -140 -100 C-120 -130 -70 -150 -10 -145 C40 -155 100 -140 135 -100 C170 -60 170 10 140 45 C120 70 80 85 30 85 L-70 85 C-100 85 -120 60 -125 35 Z"/>
+  <path class="ink" d="M-140 -60 C-160 -20 -165 30 -130 70 M-120 -110 C-90 -150 -20 -160 40 -150 M120 -120 C160 -90 175 -30 150 30"/>
+  <path class="fill" fill="#9aaab0" d="M-145 -20 C-185 -10 -210 30 -200 80 C-195 105 -175 120 -160 110 C-145 95 -150 60 -145 30 Z"/>
+  <path class="fill" fill="#9aaab0" d="M150 -10 C185 0 205 45 190 85 C180 110 160 115 150 95 C145 70 145 25 150 -10 Z"/>
+  <path class="fill" fill="#7f9198" d="M-165 75 C-175 110 -165 150 -150 165 C-130 175 -120 150 -125 110 Z"/>
+  <path class="ink" d="M-75 85 L-85 150 L-55 150 L-50 85 M55 85 L55 150 L85 150 L90 85 M-10 85 L-15 145 L15 145 L10 85"/>
+  <path class="ink" d="M-155 10 C-170 30 -165 60 -150 75"/>
+  <circle cx="-60" cy="-55" r="5" fill="#3a2a1a"/>
+  <path class="ink" d="M-95 -95 C-110 -120 -100 -145 -80 -150 M-105 -70 C-130 -85 -145 -70 -150 -50"/>
+  <path class="fill" fill="#d8b060" d="M-30 -150 L-10 -175 L10 -150 Z" opacity=".9"/>
+  <path class="ink" d="M-40 5 C-10 15 20 15 55 0" />
+  <text x="0" y="205" text-anchor="middle" class="label" font-size="20" font-style="italic">Elephas maximus (Indian Elephant)</text>
+</g>
+
+<!-- TIGER -->
+<g transform="translate(860 610)">
+  <ellipse cx="0" cy="60" rx="165" ry="24" fill="#000" opacity=".08"/>
+  <path class="fill" fill="#e08a2a" d="M-150 10 C-170 -10 -165 -40 -130 -55 L-90 -65 C-60 -80 -10 -90 50 -80 C100 -70 145 -40 165 -10 C175 15 160 45 120 55 L-110 55 C-145 50 -155 35 -150 10 Z"/>
+  <path class="ink" d="M165 -10 C200 0 230 -10 245 -35 M245 -35 L260 -55 M245 -35 L265 -25 M245 -35 L255 -10"/>
+  <g stroke="#3a1f10" stroke-width="3" fill="none">
+    <path d="M-60 -75 L-65 -35 M-20 -85 L-20 -35 M20 -82 L20 -35 M60 -72 L65 -35 M100 -55 L100 -15 M-100 -45 L-100 -10 M130 -30 L130 10"/>
+  </g>
+  <path class="fill" fill="#e8a34a" d="M-130 -55 C-160 -70 -175 -45 -170 -15 C-160 10 -140 25 -120 15 C-115 -5 -115 -35 -130 -55 Z"/>
+  <path class="ink" d="M-145 -5 C-130 10 -115 10 -100 0 M-150 -20 L-175 -25 M-150 -10 L-178 -5 M-150 0 L-175 10"/>
+  <circle cx="-145" cy="-35" r="4" fill="#2a1a10"/>
+  <path class="ink" d="M-165 -60 L-175 -85 L-150 -70 M-130 -72 L-125 -95 L-110 -72"/>
+  <path class="ink" d="M-95 55 L-105 105 L-75 105 L-70 55 M-20 55 L-25 105 L5 105 L0 55 M60 55 L55 105 L85 105 L90 50 M120 50 L130 95 L155 95 L150 35"/>
+  <path class="fill" fill="#f2d9b0" d="M-120 10 C-110 30 -95 35 -80 25 C-75 10 -90 -5 -110 -10 Z"/>
+  <text x="0" y="145" text-anchor="middle" class="label" font-size="20" font-style="italic">Panthera tigris (Bengal Tiger)</text>
+</g>
+
+<!-- PEACOCK -->
+<g transform="translate(1185 470)">
+  <ellipse cx="0" cy="165" rx="90" ry="18" fill="#000" opacity=".08"/>
+  <!-- tail fan -->
+  <g transform="translate(60,-20)">
+    <path class="fill" fill="#2f7a5a" d="M0 120 C-140 80 -180 -40 -150 -120 C-90 -180 40 -190 120 -140 C180 -80 170 40 60 110 Z" opacity=".9"/>
+    <path class="fill" fill="#4aa77a" d="M0 110 C-110 70 -140 -30 -110 -100 C-60 -145 35 -150 95 -110 C145 -60 130 35 45 100 Z"/>
+    <g fill="#1e5f8a" stroke="#d8c060" stroke-width="1.5">
+      <ellipse cx="-70" cy="-70" rx="14" ry="22"/><ellipse cx="-20" cy="-110" rx="14" ry="22"/>
+      <ellipse cx="35" cy="-115" rx="14" ry="22"/><ellipse cx="85" cy="-80" rx="14" ry="22"/>
+      <ellipse cx="110" cy="-20" rx="14" ry="22"/><ellipse cx="-100" cy="-10" rx="14" ry="22"/>
+      <ellipse cx="-40" cy="-40" rx="11" ry="17"/><ellipse cx="20" cy="-55" rx="11" ry="17"/><ellipse cx="70" cy="-25" rx="11" ry="17"/>
+    </g>
+    <g fill="#6bc3a0" stroke="#2f6a50" stroke-width="1">
+      <ellipse cx="-70" cy="-70" rx="6" ry="10"/><ellipse cx="-20" cy="-110" rx="6" ry="10"/>
+      <ellipse cx="35" cy="-115" rx="6" ry="10"/><ellipse cx="85" cy="-80" rx="6" ry="10"/>
+      <ellipse cx="110" cy="-20" rx="6" ry="10"/><ellipse cx="-100" cy="-10" rx="6" ry="10"/>
+    </g>
+  </g>
+  <!-- body -->
+  <path class="fill" fill="#2a6ea3" d="M-30 40 C-60 20 -70 -20 -45 -50 C-20 -75 20 -75 45 -50 C70 -20 60 30 25 60 C10 75 -10 75 -30 60 Z"/>
+  <path class="fill" fill="#3d8fc2" d="M-10 -45 C-20 -70 -10 -100 10 -115 C30 -100 38 -70 28 -45 Z"/>
+  <circle cx="5" cy="-80" r="3.5" fill="#2a1a10"/>
+  <path class="ink" d="M15 -95 L35 -90 L15 -85 Z" fill="#d8a040"/>
+  <path class="ink" d="M10 -115 L5 -145 M10 -115 L15 -148 M10 -115 L-5 -140" />
+  <circle cx="5" cy="-147" r="3" fill="#2f7a5a"/><circle cx="15" cy="-150" r="3" fill="#2f7a5a"/><circle cx="-5" cy="-142" r="3" fill="#2f7a5a"/>
+  <path class="ink" d="M-10 65 L-25 140 M10 65 L20 140 M-35 140 L-10 140 M5 140 L35 140"/>
+  <text x="20" y="185" text-anchor="middle" class="label" font-size="20" font-style="italic">Pavo cristatus (Indian Peafowl)</text>
+</g>
+
+<!-- DEER -->
+<g transform="translate(250 600)">
+  <ellipse cx="0" cy="78" rx="90" ry="16" fill="#000" opacity=".08"/>
+  <path class="fill" fill="#c98a4a" d="M-80 10 C-95 -10 -90 -40 -60 -55 L-20 -65 C20 -75 70 -60 95 -30 C110 -5 100 30 70 45 L-50 45 C-75 40 -85 30 -80 10 Z"/>
+  <g fill="#f3e6c8" opacity=".9">
+    <circle cx="-30" cy="-10" r="5"/><circle cx="0" cy="-25" r="5"/><circle cx="30" cy="-15" r="5"/><circle cx="55" cy="0" r="4.5"/><circle cx="10" cy="5" r="4.5"/><circle cx="-45" cy="10" r="4.5"/><circle cx="40" cy="20" r="4"/>
+  </g>
+  <path class="fill" fill="#d39a5c" d="M-70 -45 C-95 -55 -115 -45 -120 -20 C-120 5 -100 20 -80 15 C-70 0 -60 -25 -70 -45 Z"/>
+  <path class="ink" d="M-105 -55 L-125 -95 M-105 -55 L-95 -100 M-125 -95 L-145 -110 M-125 -95 L-115 -125 M-95 -100 L-80 -125 M-95 -100 L-105 -130"/>
+  <circle cx="-98" cy="-25" r="3.5" fill="#2a1a10"/>
+  <path class="ink" d="M-55 45 L-60 100 L-40 100 L-38 45 M-5 45 L-10 100 L10 100 L10 45 M45 45 L45 95 L65 95 L60 40 M75 35 L85 90 L100 90 L90 20"/>
+  <text x="0" y="135" text-anchor="middle" class="label" font-size="18" font-style="italic">Axis axis (Spotted Deer)</text>
+</g>
+
+<!-- small birds -->
+<g transform="translate(760 330)" fill="none" stroke="#6a4a2a" stroke-width="2">
+  <path d="M0 0 Q15 -12 30 0 Q45 -12 60 0"/><path d="M120 40 Q132 30 144 40 Q156 30 168 40"/>
+</g>
+
+<!-- corner lotus ornaments -->
+<g fill="#c77a5a" stroke="#8a4a2a" stroke-width="1.2" opacity=".85">
+  <g transform="translate(110 110)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
+  <g transform="translate(1490 110) scale(-1 1)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
+  <g transform="translate(110 790) scale(1 -1)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
+  <g transform="translate(1490 790) scale(-1 -1)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
+</g>
+
+<!-- caption strip -->
+<rect x="260" y="800" width="1080" height="46" rx="4" fill="#f3e6c2" stroke="#b58a4a" stroke-width="1.5"/>
+<text x="800" y="829" text-anchor="middle" class="label" font-size="18" fill="#5a3518">A Victorian natural-history cabinet imagined in Indian miniature style — original educational illustration</text>
+</svg>
