@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Zoological Museum — Departmental Cabinet of Specimens</title>
+  <meta name="description" content="A Victorian-style catalogue of the College Department of Zoology museum specimens, shelf inventories and anatomical preparations." />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="wood-frame">
+    <span class="corner corner--tl" aria-hidden="true"></span>
+    <span class="corner corner--tr" aria-hidden="true"></span>
+    <span class="corner corner--bl" aria-hidden="true"></span>
+    <span class="corner corner--br" aria-hidden="true"></span>
+
+    <header class="masthead" id="top">
+      <div class="masthead__rule"><span>❦</span></div>
+      <div class="masthead__inner">
+        <div class="crest" aria-hidden="true">
+          <svg viewBox="0 0 84 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 10 H76 V52 C76 74 58 86 42 92 C26 86 8 74 8 52 Z" fill="#3a2417" stroke="#c9a45c" stroke-width="2"/>
+            <path d="M13 15 H71 V51 C71 69 56 80 42 86 C28 80 13 69 13 51 Z" fill="none" stroke="#9e7b40" stroke-width="0.8"/>
+            <circle cx="42" cy="43" r="20" fill="none" stroke="#c9a45c" stroke-width="1.2"/>
+            <path d="M42 25 C34 32 30 40 32 49 C34 56 40 60 42 61 C44 60 50 56 52 49 C54 40 50 32 42 25 Z" fill="none" stroke="#e0c283" stroke-width="1.1"/>
+            <path d="M42 30 V61 M36 38 L42 42 L48 38 M35 47 L42 50 L49 47" fill="none" stroke="#e0c283" stroke-width="0.7"/>
+            <path d="M22 70 Q42 78 62 70" fill="none" stroke="#c9a45c" stroke-width="0.9"/>
+            <text x="42" y="81" text-anchor="middle" font-family="Georgia,serif" font-size="7.5" letter-spacing="1.5" fill="#e0c283">ZOOLOGIA</text>
+          </svg>
+        </div>
+        <p class="masthead__kicker">Department of Zoology · Cabinet of Natural History</p>
+        <h1 class="masthead__title">The Zoological Museum</h1>
+        <p class="masthead__latin">Museum Zoologicum · Natura, Ars et Scientia</p>
+        <p class="masthead__plate">A Departmental Inventory of Preserved Specimens, Shells, Anatomical Preparations &amp; Life Histories</p>
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#gallery" class="nav__link is-active">The Gallery</a>
+        <a href="#catalogue" class="nav__link">Specimen Catalogue</a>
+        <a href="#shelves" class="nav__link">Shelf Inventories</a>
+        <a href="#preparations" class="nav__link">Anatomical Preparations</a>
+        <a href="#about" class="nav__link">Notes &amp; Provenance</a>
+      </nav>
+    </header>
+
+    <main class="parchment">
+      <!-- ===================== GALLERY ===================== -->
+      <section id="gallery" class="section section--hero">
+        <div class="hero">
+          <div class="hero__copy">
+            <p class="section-kicker">Being a Catalogue of the College Collections</p>
+            <h2 class="hero__title">A Cabinet of <em>Zoological</em> Curiosities</h2>
+            <div class="fleuron" aria-hidden="true">❦</div>
+            <p class="dropcap">
+              Within these walnut cabinets are preserved the varied forms of the animal kingdom,
+              arranged after the manner of the great natural history collections of London: each
+              jar numbered, each label faithfully transcribed, and each division of the animal
+              realm set apart in its own case. From the humble sponge and the coiled shell to the
+              lungfish, the cobra and the birds of the countryside, the collection is intended
+              for the instruction of the student and the delight of the curious observer.
+            </p>
+            <div class="hero__actions">
+              <a href="#catalogue" class="btn btn--brass">Enter the Catalogue</a>
+              <a href="#shelves" class="btn btn--outline">Inspect the Shelves</a>
+            </div>
+            <dl class="stats" id="stats"></dl>
+          </div>
+
+          <div class="hero__case" aria-label="Illustrated museum display cabinet">
+            <div class="display-case">
+              <div class="display-case__cornice"><span>ZOOLOGICAL CABINET · NO. I</span></div>
+              <div class="display-case__glass">
+                <div class="display-case__shelf">
+                  <div class="jar">
+                    <div class="jar__cork"></div>
+                    <div class="jar__body" data-plate="sponge"></div>
+                    <div class="jar__label">PORIFERA</div>
+                  </div>
+                  <div class="jar">
+                    <div class="jar__cork"></div>
+                    <div class="jar__body" data-plate="shell"></div>
+                    <div class="jar__label">MOLLUSCA</div>
+                  </div>
+                  <div class="jar">
+                    <div class="jar__cork"></div>
+                    <div class="jar__body" data-plate="medusa"></div>
+                    <div class="jar__label">CNIDARIA</div>
+                  </div>
+                </div>
+                <div class="display-case__shelf">
+                  <div class="jar">
+                    <div class="jar__cork"></div>
+                    <div class="jar__body" data-plate="beetle"></div>
+                    <div class="jar__label">INSECTA</div>
+                  </div>
+                  <div class="jar jar--tall">
+                    <div class="jar__cork"></div>
+                    <div class="jar__body" data-plate="fish"></div>
+                    <div class="jar__label">PISCES</div>
+                  </div>
+                  <div class="jar">
+                    <div class="jar__cork"></div>
+                    <div class="jar__body" data-plate="frog"></div>
+                    <div class="jar__label">AMPHIBIA</div>
+                  </div>
+                </div>
+              </div>
+              <div class="display-case__plinth">
+                <span class="brass-plaque">COLLECTIO ZOOLOGICA · DEPARTMENT OF ZOOLOGY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cabinets" id="featured-cabinets"></div>
+      </section>
+
+      <!-- ===================== CATALOGUE ===================== -->
+      <section id="catalogue" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">Part I · The General Catalogue</p>
+          <h2>Specimens Arranged by Division</h2>
+          <div class="ornate-rule" aria-hidden="true"><span>❦</span></div>
+          <p class="section-intro">
+            Search by name, browse the twenty-two taxonomic divisions, or consult the ledger.
+            Names and original jar-label spellings are retained exactly as recorded in the
+            departmental inventories.
+          </p>
+        </div>
+
+        <div class="catalogue-layout">
+          <aside class="taxonomy" aria-label="Taxonomic divisions">
+            <div class="taxonomy__header">
+              <h3>Taxonomic Divisions</h3>
+              <button type="button" class="link-btn" id="reset-groups" hidden>Show all</button>
+            </div>
+            <ul class="taxonomy__list" id="group-list"></ul>
+          </aside>
+
+          <div class="catalogue-main">
+            <div class="controls">
+              <div class="controls__row">
+                <label class="search" for="specimen-search">
+                  <span class="search__icon" aria-hidden="true">⌕</span>
+                  <input type="search" id="specimen-search" placeholder="Search specimens, genera, jar labels…" autocomplete="off" />
+                </label>
+                <div class="view-toggle" role="group" aria-label="Catalogue view">
+                  <button type="button" class="view-toggle__btn is-active" data-view="plaques" title="Plaque view">Plaques</button>
+                  <button type="button" class="view-toggle__btn" data-view="ledger" title="Ledger view">Ledger</button>
+                </div>
+              </div>
+              <div class="controls__row controls__row--sub">
+                <div class="alpha-index" id="alpha-index" aria-label="Alphabetical index"></div>
+                <p class="result-count" id="result-count" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div id="catalogue-results" class="results"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SHELVES ===================== -->
+      <section id="shelves" class="section section--tinted">
+        <div class="section-heading">
+          <p class="section-kicker">Part II · Departmental Specimen Inventory</p>
+          <h2>Shelf-by-Shelf Jar Register</h2>
+          <div class="ornate-rule" aria-hidden="true"><span>❦</span></div>
+          <p class="section-intro">
+            The exact order of the jars as entered in the departmental inventory, including
+            duplicate jars, uncertain readings and original orthography.
+          </p>
+        </div>
+        <div class="shelf-tabs" id="shelf-tabs" role="tablist" aria-label="Cabinet shelves"></div>
+        <div class="shelf-panel" id="shelf-panel"></div>
+      </section>
+
+      <!-- ===================== PREPARATIONS ===================== -->
+      <section id="preparations" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">Part III · Dissections &amp; Life Histories</p>
+          <h2>Anatomical Preparations</h2>
+          <div class="ornate-rule" aria-hidden="true"><span>❦</span></div>
+          <p class="section-intro">
+            Jars illustrating internal structure, development and metamorphosis, recorded
+            among the cabinet photographs and shelf lists.
+          </p>
+        </div>
+        <div class="prep-grid" id="prep-grid"></div>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section id="about" class="section section--tinted">
+        <div class="section-heading">
+          <p class="section-kicker">Part IV · Notes Upon the Collection</p>
+          <h2>Provenance &amp; Catalogue Conventions</h2>
+          <div class="ornate-rule" aria-hidden="true"><span>❦</span></div>
+        </div>
+        <div class="about-grid">
+          <article class="ledger-card">
+            <h3>Of the Names Herein</h3>
+            <p>
+              Scientific names, genus- and family-level labels, common names and handwritten jar
+              labels are reproduced as they appear in the source inventories. This catalogue is a
+              faithful record of the museum's labels rather than a revised taxonomic checklist;
+              certain entries are duplicates, larval stages, anatomical preparations or common
+              names, and a few readings are uncertain. Such instances are noted upon the relevant
+              specimen label.
+            </p>
+          </article>
+          <article class="ledger-card">
+            <h3>Sources of the Inventory</h3>
+            <ul>
+              <li><em>Zoology Museum Specimen Catalogue</em> — shelf-by-shelf jar inventory and combined cabinet list.</li>
+              <li><em>Zoology Museum Catalogue — Consolidated Name List</em> — twenty-two taxonomic divisions.</li>
+            </ul>
+            <p>
+              Accession numbers (<span class="mono">ZM-0001</span> onward) are assigned for the
+              convenience of this digital catalogue and follow the order of the consolidated list.
+            </p>
+          </article>
+          <article class="ledger-card">
+            <h3>Visiting the Cabinet</h3>
+            <p>
+              The Zoological Museum is maintained by the Department of Zoology for the use of
+              students, scholars and visitors by appointment with the department. Enquiries
+              concerning the collection, or corrections to specimen labels, may be directed to
+              the museum curator.
+            </p>
+            <p class="about-edit-hint">
+              To personalise this page with your college name, curator and visiting hours, edit
+              the <code>About</code> section in <code>index.html</code>.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__rule"><span>❦</span></div>
+      <p class="footer__title">Museum Zoologicum</p>
+      <p class="footer__meta">Department of Zoology · Catalogue of Specimens &amp; Cabinet Inventories</p>
+      <div class="footer__actions">
+        <button type="button" class="btn btn--brass btn--small" id="print-catalogue">Print Catalogue</button>
+        <a href="#top" class="footer__top">Return to the Top ↑</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Specimen detail dialog -->
+  <div class="modal-backdrop" id="specimen-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button type="button" class="modal__close" id="modal-close" aria-label="Close specimen details">×</button>
+      <div class="modal__inner">
+        <div class="modal__plate" id="modal-plate"></div>
+        <div class="modal__info">
+          <p class="modal__accession" id="modal-accession"></p>
+          <h3 class="modal__name" id="modal-name"></h3>
+          <p class="modal__group" id="modal-group"></p>
+          <div class="modal__divider" aria-hidden="true">❦</div>
+          <dl class="modal__facts" id="modal-facts"></dl>
+          <div class="modal__nav">
+            <button type="button" class="btn btn--outline btn--small" id="modal-prev">← Previous</button>
+            <button type="button" class="btn btn--outline btn--small" id="modal-next">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/plates.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

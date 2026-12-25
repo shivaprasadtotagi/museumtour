@@ -1,0 +1,423 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+/* ==========================================================================
+   THE ZOOLOGICAL MUSEUM — Victorian Dark Academia Design System
+   ========================================================================== */
+
+:root {
+  --mahogany: #2a140d;
+  --mahogany-deep: #180b06;
+  --oak: #4a2c1a;
+  --oak-light: #6d4529;
+  --oak-highlight: #8b5d38;
+  --brass: #c9a35b;
+  --brass-light: #e8cf99;
+  --brass-deep: #8a672f;
+  --parchment: #f1e5ca;
+  --parchment-light: #faf2df;
+  --parchment-aged: #dcc69f;
+  --ink: #2c1e13;
+  --ink-soft: #5c442d;
+  --oxblood: #6c2a21;
+  --moss: #37432d;
+  --amber: #f3b85c;
+  --font-display: "Cinzel", "Palatino Linotype", Georgia, serif;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+  --font-body: "EB Garamond", "IM Fell English SC", Georgia, serif;
+  --font-fell: "IM Fell English SC", "Palatino Linotype", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--mahogany-deep);
+  color: var(--parchment);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--brass); color: var(--mahogany-deep); }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--brass-light); outline-offset: 3px; }
+
+/* Custom brass scrollbar */
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-track { background: var(--mahogany-deep); border-left: 1px solid var(--brass-deep); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, var(--brass-deep), var(--brass), var(--brass-deep));
+  border: 2px solid var(--mahogany);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--brass-light); }
+
+/* ---------- Textures ---------- */
+.wood-dark {
+  background-color: var(--mahogany);
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(242, 184, 92, 0.14), transparent 60%),
+    repeating-linear-gradient(89deg,
+      rgba(255, 220, 170, 0.024) 0 2px, transparent 2px 8px,
+      rgba(0, 0, 0, 0.11) 9px 11px, transparent 12px 26px),
+    repeating-linear-gradient(1deg,
+      rgba(0, 0, 0, 0.07) 0 1px, transparent 1px 44px),
+    linear-gradient(180deg, #3b2014, #241109 65%, #160a05);
+}
+.wood-oak {
+  background-color: var(--oak);
+  background-image:
+    repeating-linear-gradient(88deg,
+      rgba(255, 215, 160, 0.035) 0 2px, transparent 2px 9px,
+      rgba(0, 0, 0, 0.10) 10px 12px, transparent 13px 28px),
+    linear-gradient(160deg, #754a2c, #452917 55%, #2f1a0f);
+}
+.parchment {
+  color: var(--ink);
+  background-color: var(--parchment);
+  background-image:
+    radial-gradient(circle at 14% 18%, rgba(156, 111, 51, 0.11), transparent 34%),
+    radial-gradient(circle at 85% 70%, rgba(140, 93, 40, 0.10), transparent 36%),
+    radial-gradient(circle at 50% 100%, rgba(122, 78, 32, 0.13), transparent 45%),
+    repeating-linear-gradient(0deg, rgba(120, 85, 45, 0.018) 0 1px, transparent 1px 4px);
+  box-shadow: inset 0 0 48px rgba(110, 70, 28, 0.22);
+}
+.brass-frame {
+  border: 1px solid var(--brass-deep);
+  box-shadow:
+    inset 0 0 0 2px rgba(201, 163, 91, 0.55),
+    inset 0 0 0 5px rgba(42, 20, 13, 0.12),
+    0 8px 28px rgba(0, 0, 0, 0.45);
+}
+.wood-frame {
+  border: 8px solid var(--oak);
+  outline: 1px solid var(--brass-deep);
+  box-shadow:
+    0 0 0 3px var(--mahogany-deep),
+    0 0 0 4px var(--brass-deep),
+    inset 0 0 0 2px var(--brass),
+    inset 0 0 0 6px rgba(42, 20, 13, 0.35),
+    0 16px 42px rgba(0, 0, 0, 0.55);
+}
+.nameplate {
+  background: linear-gradient(180deg, #ddba75 0%, #b48b45 48%, #8a6430 100%);
+  color: #2b180d;
+  border: 1px solid #f2dca8;
+  box-shadow:
+    inset 0 0 0 2px rgba(58, 34, 18, 0.4),
+    0 3px 10px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-shadow: 0 1px 0 rgba(255, 236, 190, 0.45);
+}
+.engraved-text {
+  color: var(--brass-light);
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.75), 0 1px 0 rgba(255, 220, 160, 0.15);
+}
+.fleuron { color: var(--brass); font-size: 1.1rem; }
+
+/* ---------- Typography ---------- */
+.display { font-family: var(--font-display); font-weight: 700; }
+.serif-title { font-family: var(--font-serif); font-weight: 700; }
+.fell, .font-fell {
+  font-family: var(--font-fell);
+  font-weight: 700;
+  -webkit-text-stroke: 0.25px currentColor;
+}
+.fell { letter-spacing: 0.14em; }
+.kicker {
+  font-family: var(--font-fell);
+  font-weight: 700;
+  -webkit-text-stroke: 0.25px currentColor;
+  font-size: 0.78rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: 0.03em;
+}
+.dropcap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3.8rem;
+  line-height: 0.8;
+  padding: 5px 10px 0 0;
+  color: var(--oxblood);
+}
+
+/* ---------- Buttons ---------- */
+.brass-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.72rem 1.5rem;
+  font-family: var(--font-fell);
+  font-weight: 700;
+  -webkit-text-stroke: 0.25px currentColor;
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fdf0d3;
+  background: linear-gradient(180deg, #6e4729, #3e2415);
+  border: 1px solid var(--brass);
+  box-shadow:
+    inset 0 0 0 2px rgba(232, 207, 153, 0.2),
+    0 4px 14px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+.brass-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(180deg, #835635, #4b2c1a);
+  box-shadow:
+    inset 0 0 0 2px rgba(232, 207, 153, 0.42),
+    0 8px 20px rgba(0, 0, 0, 0.5),
+    0 0 22px rgba(243, 184, 92, 0.22);
+}
+.parchment-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.15rem;
+  font-family: var(--font-fell);
+  font-weight: 700;
+  -webkit-text-stroke: 0.25px currentColor;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: linear-gradient(180deg, #fbf4e2, #e6d5b3);
+  border: 1px solid var(--brass-deep);
+  box-shadow: inset 0 0 0 2px rgba(255, 250, 236, 0.7), 0 2px 8px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.parchment-btn:hover { transform: translateY(-1px); background: #fff8e8; }
+
+/* ---------- Amber light, dust, wildlife ---------- */
+.amber-glow {
+  background: radial-gradient(circle at 50% 35%, rgba(243, 184, 92, 0.22), rgba(243, 184, 92, 0.05) 45%, transparent 70%);
+}
+.candle-flicker { animation: candle 4.2s ease-in-out infinite alternate; }
+@keyframes candle {
+  0%, 100% { opacity: 0.78; filter: brightness(1); }
+  35% { opacity: 0.96; filter: brightness(1.12); }
+  62% { opacity: 0.84; filter: brightness(0.94); }
+}
+
+.dust-layer { position: fixed; inset: 0; pointer-events: none; z-index: 12; overflow: hidden; }
+.dust-mote {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 224, 160, 0.9), rgba(243, 184, 92, 0.1) 70%, transparent);
+  animation: dust-drift linear infinite;
+}
+@keyframes dust-drift {
+  0% { transform: translate3d(0, 0, 0); opacity: 0; }
+  12% { opacity: var(--max-op, 0.65); }
+  85% { opacity: var(--max-op, 0.65); }
+  100% { transform: translate3d(var(--dx, 30px), -110vh, 0); opacity: 0; }
+}
+
+.butterfly {
+  position: absolute;
+  pointer-events: none;
+  z-index: 14;
+  animation: butterfly-flight var(--dur, 22s) ease-in-out infinite alternate;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
+}
+@keyframes butterfly-flight {
+  0% { transform: translate3d(0, 0, 0) rotate(-6deg); }
+  25% { transform: translate3d(70px, -45px, 0) rotate(8deg); }
+  50% { transform: translate3d(145px, 15px, 0) rotate(-4deg); }
+  75% { transform: translate3d(60px, -70px, 0) rotate(10deg); }
+  100% { transform: translate3d(210px, -30px, 0) rotate(-8deg); }
+}
+.butterfly-wing { transform-box: fill-box; transform-origin: center; animation: wing-flap 0.38s ease-in-out infinite alternate; }
+@keyframes wing-flap { from { transform: scaleX(1); } to { transform: scaleX(0.35); } }
+
+.bird-flight {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.42;
+  animation: bird-cross var(--dur, 34s) linear infinite;
+}
+@keyframes bird-cross {
+  0% { transform: translate3d(-15vw, 0, 0) scale(0.9); opacity: 0; }
+  10% { opacity: 0.42; }
+  85% { opacity: 0.42; }
+  100% { transform: translate3d(115vw, -60px, 0) scale(1.05); opacity: 0; }
+}
+
+/* ---------- Doors & entrance ---------- */
+.door-panel {
+  background:
+    radial-gradient(circle at 50% 40%, rgba(255, 200, 130, 0.06), transparent 60%),
+    repeating-linear-gradient(89deg,
+      rgba(255, 210, 155, 0.03) 0 2px, transparent 2px 10px,
+      rgba(0, 0, 0, 0.14) 11px 13px, transparent 14px 32px),
+    linear-gradient(160deg, #5b341e, #351c11 55%, #1e0f08);
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.65);
+}
+.door-carving {
+  border: 2px solid rgba(201, 163, 91, 0.45);
+  box-shadow: inset 0 0 0 6px rgba(24, 11, 6, 0.55), inset 0 0 0 8px rgba(201, 163, 91, 0.28);
+}
+.enter-glow {
+  animation: enter-pulse 3.2s ease-in-out infinite;
+}
+@keyframes enter-pulse {
+  0%, 100% { box-shadow: 0 0 18px rgba(243, 184, 92, 0.35), inset 0 0 0 2px rgba(232, 207, 153, 0.28); }
+  50% { box-shadow: 0 0 42px rgba(243, 184, 92, 0.72), inset 0 0 0 2px rgba(232, 207, 153, 0.55); }
+}
+
+/* ---------- Compass loader ---------- */
+.compass-rose { animation: compass-spin 3.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+@keyframes compass-spin {
+  0% { transform: rotate(0deg); }
+  55% { transform: rotate(320deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ---------- Cabinets, jars, drawers ---------- */
+.glass-case {
+  position: relative;
+  background:
+    linear-gradient(112deg, rgba(255, 255, 255, 0.13) 0%, transparent 28%, transparent 65%, rgba(255, 255, 255, 0.08) 74%, transparent 90%),
+    linear-gradient(180deg, rgba(235, 220, 186, 0.15), rgba(180, 148, 100, 0.12));
+  border: 3px solid #2a170d;
+  box-shadow: inset 0 0 32px rgba(0, 0, 0, 0.45), 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.glass-case:hover, .glass-case.is-lit {
+  border-color: var(--brass);
+  box-shadow:
+    inset 0 0 28px rgba(243, 184, 92, 0.16),
+    0 0 30px rgba(243, 184, 92, 0.22),
+    0 10px 30px rgba(0, 0, 0, 0.45);
+}
+.specimen-jar {
+  position: relative;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0.42), rgba(226, 202, 155, 0.25) 35%, rgba(255, 255, 255, 0.18) 72%, rgba(120, 82, 40, 0.22));
+  border: 1.5px solid rgba(74, 49, 32, 0.7);
+  border-radius: 6px 6px 10px 10px;
+  box-shadow: inset 4px 0 8px rgba(255, 255, 255, 0.35), inset -5px 0 8px rgba(85, 55, 30, 0.18);
+}
+.drawer-body {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+  transform-origin: top center;
+}
+.drawer-open .drawer-body {
+  transform: translateY(16px) scaleY(1.08);
+  box-shadow: 0 22px 32px rgba(0, 0, 0, 0.55);
+}
+
+/* ---------- Ink drawing reveal ---------- */
+.ink-draw path, .ink-draw ellipse, .ink-draw circle, .ink-draw line, .ink-draw polygon {
+  stroke-dasharray: 620;
+  stroke-dashoffset: 620;
+  animation: ink-appear 2.6s ease forwards;
+}
+@keyframes ink-appear { to { stroke-dashoffset: 0; } }
+
+/* ---------- Parchment page turn ---------- */
+.page-turn {
+  transform-origin: left center;
+  transition: transform 0.7s cubic-bezier(0.45, 0.05, 0.35, 1), box-shadow 0.7s ease;
+  backface-visibility: hidden;
+}
+.page-turning { transform: rotateY(-105deg); box-shadow: -18px 10px 26px rgba(0, 0, 0, 0.35); }
+
+/* ---------- Magnifier ---------- */
+.magnifier-lens {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 5px solid var(--brass);
+  box-shadow: 0 0 0 2px var(--mahogany-deep), 0 8px 26px rgba(0, 0, 0, 0.5), inset 0 0 18px rgba(255, 240, 210, 0.5);
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--parchment-light);
+  z-index: 30;
+}
+.magnifier-lens > svg,
+.magnifier-lens > img {
+  width: 260px;
+  height: 260px;
+  position: absolute;
+  object-fit: contain;
+  max-width: none;
+}
+
+/* ---------- Whale skeleton hover ---------- */
+.suspended-whale { animation: whale-sway 11s ease-in-out infinite alternate; transform-origin: 50% 0%; }
+@keyframes whale-sway {
+  from { transform: rotate(-1.1deg) translateY(0); }
+  to { transform: rotate(1.1deg) translateY(-6px); }
+}
+
+/* ---------- Gallery room shell ---------- */
+.room-section { position: relative; overflow: hidden; }
+.room-divider {
+  height: 22px;
+  background: linear-gradient(180deg, #2a170d, #5b3821 40%, #2a170d);
+  border-top: 1px solid var(--brass-deep);
+  border-bottom: 1px solid var(--brass-deep);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+.ledger-entry { border-bottom: 1px dotted rgba(138, 103, 47, 0.45); }
+.brass-select {
+  color: var(--ink);
+  background: var(--parchment-light);
+  border: 1px solid var(--brass-deep);
+  padding: 0.45rem 0.7rem;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+.reduce-motion .dust-layer,
+.reduce-motion .butterfly,
+.reduce-motion .bird-flight { display: none !important; }
+
+@keyframes jellyPulse {
+  0%, 100% { transform: scale(1, 1) translateY(0); }
+  50% { transform: scale(1.07, 0.93) translateY(-10px); }
+}
+
+/* ---------- Professor Mode ---------- */
+.professor-mode {
+  font-size: 20px;
+}
+.professor-mode .display { letter-spacing: 0.06em; }
+.professor-mode .parchment p,
+.professor-mode .parchment li,
+.professor-mode .parchment dd,
+.professor-mode .parchment td { font-size: 1.08em; }
+.professor-mode .glass-case svg { max-height: 420px; }
+.professor-mode .brass-btn { font-size: 0.95rem; padding: 0.85rem 1.6rem; }
+
+@media print {
+  .no-print, .dust-layer, .butterfly, .bird-flight { display: none !important; }
+  body { background: #fff; color: #000; }
+  .wood-dark, .wood-oak, .parchment { background: #fff !important; color: #000 !important; box-shadow: none !important; }
+  section { break-inside: avoid; }
+}

@@ -1,0 +1,258 @@
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
+import { ArrowDown, Landmark, Search, Compass, Printer, ExternalLink } from "lucide-react";
+import { MUSEUM_DATA } from "./data/catalogue.js";
+import { NAV_ITEMS } from "./data/exhibits.js";
+import { useReducedMotion } from "./lib/useReducedMotion.js";
+import { museumAudio } from "./lib/audio.js";
+import BrassCompassLoader from "./components/BrassCompassLoader.jsx";
+import EntranceDoors from "./components/EntranceDoors.jsx";
+import SignboardNav from "./components/SignboardNav.jsx";
+import AmbientLayer from "./components/AmbientLayer.jsx";
+import { WhaleSkeleton, CompassRose } from "./components/ScientificIllustrations.jsx";
+import { GalleryRooms } from "./components/GalleryRooms.jsx";
+import CollectionRoom from "./components/CollectionRoom.jsx";
+import SpecimenPanel from "./components/SpecimenPanel.jsx";
+import EvolutionGallery from "./components/EvolutionGallery.jsx";
+import ComparativeLab from "./components/ComparativeLab.jsx";
+import DarwinStudy from "./components/DarwinStudy.jsx";
+import StudentResources from "./components/StudentResources.jsx";
+
+function scrollToId(id, reducedMotion) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+}
+
+export default function App() {
+  const { reducedMotion, override, setOverride } = useReducedMotion();
+  const [loaded, setLoaded] = useState(false);
+  const [entered, setEntered] = useState(false);
+  const [soundOn, setSoundOn] = useState(false);
+  const [professorMode, setProfessorMode] = useState(false);
+  const [activeSection, setActiveSection] = useState("entrance");
+  const [selectedSpecimen, setSelectedSpecimen] = useState(null);
+  const heroRef = useRef(null);
+
+  const jump = useCallback((id) => scrollToId(id, reducedMotion), [reducedMotion]);
+
+  /* Scroll-spy for engraved signboard */
+  useEffect(() => {
+    if (!entered) return;
+    const ids = [...NAV_ITEMS.map((n) => n.id), "fossils"];
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible[0]) {
+          const id = visible[0].target.id;
+          setActiveSection(id === "fossils" ? "galleries" : id);
+        }
+      },
+      { rootMargin: "-18% 0px -60% 0px", threshold: [0, 0.15, 0.4] }
+    );
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+    return () => observer.disconnect();
+  }, [entered]);
+
+  /* Cinematic parallax on the Great Hall */
+  useEffect(() => {
+    if (!entered || reducedMotion || !heroRef.current) return;
+    const ctx = gsap.context(() => {
+      gsap.to(".hero-whale", { yPercent: 18, ease: "none", scrollTrigger: { trigger: heroRef.current, start: "top top", end: "bottom top", scrub: 0.6 } });
+      gsap.to(".hero-light", { yPercent: 25, opacity: 0.35, ease: "none", scrollTrigger: { trigger: heroRef.current, start: "top top", end: "bottom top", scrub: 0.8 } });
+    }, heroRef);
+    return () => ctx.revert();
+  }, [entered, reducedMotion]);
+
+  /* Escape closes the parchment specimen panel, arrow keys step through records */
+  useEffect(() => {
+    if (!selectedSpecimen) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") setSelectedSpecimen(null);
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+        const list = MUSEUM_DATA.specimens;
+        const i = list.findIndex((s) => s.accession === selectedSpecimen.accession);
+        const next = list[(i + (e.key === "ArrowRight" ? 1 : -1) + list.length) % list.length];
+        setSelectedSpecimen(next);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [selectedSpecimen]);
+
+  const stepSpecimen = (delta) => {
+    const list = MUSEUM_DATA.specimens;
+    const i = list.findIndex((s) => s.accession === selectedSpecimen?.accession);
+    if (i < 0) return;
+    setSelectedSpecimen(list[(i + delta + list.length) % list.length]);
+  };
+
+  const openSpecimenByName = useCallback((name) => {
+    const found = MUSEUM_DATA.specimens.find((s) => s.name === name)
+      || MUSEUM_DATA.specimens.find((s) => s.name.toLowerCase().includes(name.toLowerCase()));
+    if (found) setSelectedSpecimen(found);
+  }, []);
+
+  const onEnter = () => {
+    setEntered(true);
+    setTimeout(() => window.scrollTo({ top: 0, behavior: "auto" }), 30);
+  };
+
+  return (
+    <div className={professorMode ? "professor-mode" : ""}>
+      {!loaded && <BrassCompassLoader reducedMotion={reducedMotion} onDone={() => setLoaded(true)} />}
+      {loaded && !entered && (
+        <EntranceDoors
+          onEnter={onEnter}
+          reducedMotion={reducedMotion}
+          soundOn={soundOn}
+          setSoundOn={setSoundOn}
+        />
+      )}
+
+      {entered && (
+        <>
+          <SignboardNav
+            activeSection={activeSection}
+            soundOn={soundOn}
+            setSoundOn={setSoundOn}
+            professorMode={professorMode}
+            setProfessorMode={setProfessorMode}
+            reducedMotion={reducedMotion}
+            setReducedMotion={setOverride}
+          />
+          <AmbientLayer reducedMotion={reducedMotion} professorMode={professorMode} />
+
+          <main>
+            {/* Great Hall — cinematic hero */}
+            <section id="entrance" ref={heroRef} className="room-section wood-dark relative min-h-screen flex items-center justify-center pt-24 pb-14 overflow-hidden">
+              <div className="hero-light absolute inset-0 amber-glow candle-flicker pointer-events-none" />
+              <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#150905] to-transparent pointer-events-none" />
+              <div className="relative max-w-5xl mx-auto px-4 text-center">
+                <p className="kicker mb-4">Department of Zoology · Cabinet of Natural History</p>
+                <div className="nameplate inline-block px-6 py-3 sm:px-10 sm:py-4">
+                  <p className="font-fell text-[10px] sm:text-xs tracking-[0.24em] text-[#4a2c14]">❖ ESTABLISHED FOR THE STUDY OF ANIMAL LIFE ❖</p>
+                  <h1 className="display text-2xl sm:text-5xl md:text-6xl font-semibold mt-1">THE ZOOLOGICAL MUSEUM</h1>
+                  <p className="font-serif italic text-base sm:text-xl text-[#4a2c14]">A Journey Through the Wonders of Life</p>
+                </div>
+
+                <div className="hero-whale mt-6 -mb-4 opacity-85">
+                  <WhaleSkeleton className="w-full max-w-4xl mx-auto" />
+                </div>
+
+                <p className="font-serif text-lg sm:text-xl text-[#f1e5ca]/85 max-w-3xl mx-auto text-center mt-2">
+                  Welcome to the departmental collection of animal form and affinity. Within these mahogany cabinets are {MUSEUM_DATA.specimens.length} catalogued names across {MUSEUM_DATA.groups.length} taxonomic divisions, {MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} numbered shelf jars and {MUSEUM_DATA.preparations.length} anatomical and life-history preparations — a nineteenth-century museum of discovery reimagined for the student of zoology.
+                </p>
+
+                <div className="flex flex-wrap items-center justify-center gap-3 mt-7">
+                  <button type="button" onClick={() => jump("galleries")} className="brass-btn enter-glow">
+                    <Landmark size={16} /> Explore the Galleries
+                  </button>
+                  <button type="button" onClick={() => jump("collection")} className="brass-btn">
+                    <Search size={16} /> Search the Collection
+                  </button>
+                  <button type="button" onClick={() => jump("resources")} className="brass-btn">
+                    <Compass size={16} /> Begin the Guided Tour
+                  </button>
+                </div>
+
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mt-10">
+                  {[
+                    [MUSEUM_DATA.specimens.length, "Catalogued Names"],
+                    [MUSEUM_DATA.groups.length, "Taxonomic Divisions"],
+                    [MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0), "Numbered Shelf Jars"],
+                    [MUSEUM_DATA.preparations.length, "Anatomical Preps"]
+                  ].map(([n, label]) => (
+                    <div key={label} className="glass-case parchment !border-[#8a672f] py-3 px-2">
+                      <span className="display text-2xl sm:text-3xl text-[#8c2f22] block">{n}</span>
+                      <span className="font-fell text-[9px] tracking-[0.16em] text-[#5c442d] uppercase">{label}</span>
+                    </div>
+                  ))}
+                </div>
+
+                <button type="button" onClick={() => jump("galleries")} className="mt-8 inline-flex flex-col items-center gap-1 text-[#c9a35b]/80 hover:text-[#f1dfb9] transition font-fell text-[10px] tracking-[0.22em]">
+                  DESCEND INTO THE HALLS <ArrowDown size={17} className="animate-bounce" />
+                </button>
+              </div>
+              <div className="room-divider absolute bottom-0 inset-x-0" />
+            </section>
+
+            <GalleryRooms
+              onOpenSpecimen={openSpecimenByName}
+              onJumpToCollection={() => jump("collection")}
+              reducedMotion={reducedMotion}
+            />
+            <CollectionRoom onOpenSpecimen={setSelectedSpecimen} selectedSpecimen={selectedSpecimen} />
+            <EvolutionGallery reducedMotion={reducedMotion} />
+            <ComparativeLab reducedMotion={reducedMotion} />
+            <DarwinStudy reducedMotion={reducedMotion} />
+            <StudentResources onStartTour={jump} professorMode={professorMode} setProfessorMode={setProfessorMode} />
+
+            {/* About the Museum */}
+            <section id="about" className="room-section wood-dark pt-24 pb-16 relative">
+              <div className="absolute inset-0 amber-glow pointer-events-none" />
+              <div className="relative max-w-5xl mx-auto px-4 sm:px-8">
+                <div className="text-center mb-9">
+                  <p className="kicker">Curatorial Notice &amp; Sources</p>
+                  <h2 className="section-title engraved-text mt-2">About the Museum</h2>
+                  <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
+                    <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
+                  </div>
+                </div>
+                <div className="parchment brass-frame p-6 sm:p-10 grid md:grid-cols-[1fr_170px] gap-8 items-start">
+                  <div className="space-y-4 font-serif text-[16px] text-[#2c1e13] leading-relaxed">
+                    <h3 className="display text-2xl text-[#8c2f22]">The Departmental Cabinet</h3>
+                    <p>
+                      This digital museum preserves and interprets the zoological teaching collection of a college Department of Zoology. The backbone of the collection is two departmental inventories: a consolidated 22-division species list of {MUSEUM_DATA.specimens.length} names, and a shelf-by-shelf jar register of {MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} jars together with combined cabinet and anatomical preparation lists.
+                    </p>
+                    <p>
+                      Original spellings, genus-only labels, duplicate jars and uncertain readings are retained faithfully in the jar register and catalogue. Scientific profiles have been written for representative specimens to support undergraduate and postgraduate study; where a jar bears only a departmental label without a species determination, the information panel explicitly offers division-level context rather than asserting an identification.
+                    </p>
+                    <p>
+                      The evolutionary galleries, natural-selection simulation, rotatable 3D schematic and excavation tray are <strong>labelled educational demonstrations</strong> based on standard zoological literature, not records of physical objects in the college cabinets. All illustrations in this site are original hand-drawn public-domain SVG engravings created for this exhibition; fonts are self-hosted under the SIL Open Font License.
+                    </p>
+                    <div className="border-t border-[#b79b74] pt-4">
+                      <p className="kicker !text-[#8a672f]">Primary Inventories Transcribed</p>
+                      <ul className="list-disc pl-5 mt-2 text-[15px]">
+                        <li><em>Zoology_Catalogue_Species_List (1).pdf</em> — 22 taxonomic groups, {MUSEUM_DATA.specimens.length} names including cross-referenced cabinet labels.</li>
+                        <li><em>Zoology Museum Specimen Catalogue.pdf</em> — five numbered shelves, combined cabinet list and 20 anatomical / life-history preparations.</li>
+                      </ul>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-3 pt-2">
+                      <button type="button" onClick={() => window.print()} className="parchment-btn"><Printer size={14} /> Print Catalogue</button>
+                      <button type="button" onClick={() => jump("entrance")} className="parchment-btn"><ExternalLink size={14} /> Return to Entrance</button>
+                    </div>
+                  </div>
+                  <div className="flex flex-col items-center gap-4">
+                    <CompassRose className="w-32 h-32" />
+                    <p className="font-fell text-[10px] tracking-[0.2em] text-[#8a672f] text-center">NATURAL HISTORY<br />DEPARTMENTAL CABINET</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </main>
+
+          <footer className="wood-dark border-t-2 border-[#8a672f] py-8 text-center no-print">
+            <p className="display text-lg engraved-text tracking-[0.16em]">THE ZOOLOGICAL MUSEUM</p>
+            <p className="font-serif italic text-sm text-[#e8cf99]/65 mt-1">A Journey Through the Wonders of Life</p>
+            <p className="font-fell text-[10px] tracking-[0.16em] text-[#c9a35b]/60 mt-3">
+              ❖ {MUSEUM_DATA.specimens.length} SPECIMEN NAMES · {MUSEUM_DATA.groups.length} DIVISIONS · {MUSEUM_DATA.shelves.reduce((a, s) => a + s.items.length, 0)} SHELF JARS ❖
+            </p>
+          </footer>
+
+          <SpecimenPanel
+            specimen={selectedSpecimen}
+            onClose={() => setSelectedSpecimen(null)}
+            onPrev={() => stepSpecimen(-1)}
+            onNext={() => stepSpecimen(1)}
+            reducedMotion={reducedMotion}
+          />
+        </>
+      )}
+    </div>
+  );
+}

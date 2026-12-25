@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="Curatorial study plate for Rhynocbdella">
+  <defs>
+    <linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6ecd6"/><stop offset="0.55" stop-color="#e6d5b2"/><stop offset="1" stop-color="#d9c198"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.65">
+      <stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#5c3a18" stop-opacity="0.28"/>
+    </radialGradient>
+    <pattern id="fibres" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 3 L7 3" stroke="#9c7a48" stroke-width="0.25" stroke-opacity="0.14"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#6b4b31" stroke-width="0.55" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="520" fill="url(#sheet)"/>
+  <rect width="400" height="520" fill="url(#fibres)"/>
+  <rect width="400" height="520" fill="url(#vignette)"/>
+  <rect x="14" y="14" width="372" height="492" fill="none" stroke="#8a672f" stroke-width="1.4"/>
+  <rect x="21" y="21" width="358" height="478" fill="none" stroke="#c9a35b" stroke-width="0.7"/>
+  <path d="M28 40 L28 28 L40 28 M360 28 L372 28 L372 40 M28 480 L28 492 L40 492 M360 492 L372 492 L372 480" stroke="#8a672f" stroke-width="1.2" fill="none"/>
+  <text x="200" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="3" fill="#6b4b31">CURATORIAL STUDY PLATE</text>
+  <path d="M120 70 L280 70" stroke="#9c7a48" stroke-width="0.7"/>
+  <text x="42" y="92" font-family="Georgia, serif" font-size="9" letter-spacing="1.5" fill="#8a672f">ZM-0193 · PISCES</text>
+  <text x="358" y="92" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="10" fill="#8c2f22">unconfirmed label</text>
+  <g stroke="#8b6b40" stroke-width="0.9" fill="none" opacity="0.5">
+        <path d="M108 216 L108 196 Q108 188 118 188 L282 188 Q292 188 292 196 L292 216"/>
+        <rect x="106" y="216" width="188" height="160" rx="14"/>
+        <path d="M118 228 L118 360 M282 228 L282 360" stroke-width="0.5"/>
+        <path d="M110 342 Q200 336 290 342" stroke-dasharray="3 4"/>
+      </g>
+  <g transform="translate(70 160) rotate(-3 130 130) translate(400 0) scale(-1 1)">
+    <svg x="0" y="0" width="260" height="260" viewBox="0 0 260 260"><defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="5" stroke="#6b4b31" stroke-width="0.55" stroke-opacity="0.55"/></pattern></defs><ellipse cx="130" cy="126" rx="112" ry="104" fill="#f4ead5" fill-opacity="0.55" stroke="#9c7a48" stroke-width="0.9"/><ellipse cx="130" cy="126" rx="106" ry="98" fill="none" stroke="#c0a06b" stroke-width="0.5" stroke-dasharray="2 3"/><g stroke="#4a3120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2">
+          <path d="M50 130 C72 102 112 92 150 100 C176 105 190 118 200 130 C190 142 176 155 150 160 C112 168 72 158 50 130 Z" fill="#c9a86a" fill-opacity="0.16" stroke="#4a3120" stroke-width="1.2"/>
+          <path d="M198 130 L228 100 L218 130 L228 160 Z" fill="#c9a86a" fill-opacity="0.16" stroke="#4a3120" stroke-width="1.2"/>
+          <path d="M110 99 C118 80 136 70 154 74 L148 102 M112 161 C120 178 138 188 154 184 L148 158" fill="#c9a86a" fill-opacity="0.16" stroke="#4a3120" stroke-width="1.2"/>
+          <path d="M92 110 L72 92 L86 118 M94 150 L74 168 L88 142" fill="#c9a86a" fill-opacity="0.16"/>
+          <path d="M88 104 C96 114 96 146 88 156" stroke-width="1.1"/>
+          <circle cx="70" cy="122" r="6" fill="#f4ead5" stroke-width="1"/>
+          <circle cx="69" cy="122" r="2.7" fill="#4a3120"/>
+          <path d="M52 130 Q60 128 66 132" stroke="#6b4b31" fill="none" stroke-width="0.7" stroke-linecap="round"/>
+          <g stroke="#6b4b31" fill="none" stroke-width="0.7" stroke-linecap="round">
+            <path d="M104 104 Q108 130 104 156 M116 100 Q120 130 116 160 M128 99 Q132 130 128 161 M140 100 Q144 130 140 160 M152 103 Q156 130 152 157 M164 108 Q168 130 164 152 M176 115 Q180 130 176 145"/>
+            <path d="M118 80 L124 98 M132 75 L136 99 M146 75 L148 100 M120 182 L124 161 M134 186 L136 160 M148 183 L148 158"/>
+            <path d="M202 130 L222 108 M202 130 L216 130 M202 130 L222 152"/>
+            <circle cx="96" cy="122" r="1"/><circle cx="96" cy="136" r="1"/>
+          </g>
+        </g><text x="130" y="247" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="2.4" fill="#6b4b31">PISCES</text></svg>
+  </g>
+  <g stroke="#8b6b40" stroke-width="0.6" opacity="0.45" fill="none">
+    <path d="M50 414 L350 414 M50 428 L350 428 M50 442 L260 442"/>
+  </g>
+  <text x="200" y="462" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="11" fill="#5c442d">Slender fish study · jar outline</text>
+  <text x="200" y="480" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" letter-spacing="1.7" fill="#8a672f">ARTISTIC INTERPRETATION · NOT A VERIFIED SPECIMEN PHOTOGRAPH</text>
+</svg>
