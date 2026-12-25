@@ -10,7 +10,7 @@ export default function HallArtwork({ art, height = "h-44 sm:h-64", className = 
         loading="lazy"
         decoding="async"
         className={`w-full ${height} object-cover block`}
-        style={{ filter: "sepia(0.18) saturate(0.9) brightness(0.96)" }}
+        style={art.sourceUrl ? { filter: "sepia(0.18) saturate(0.9) brightness(0.96)" } : undefined}
       />
       {caption && (
         <figcaption className="px-3 py-2 bg-[#2a140d] border-t border-[#8a672f]/60 font-serif text-[12px] leading-snug text-[#f5ebce] flex flex-wrap items-baseline gap-x-2">

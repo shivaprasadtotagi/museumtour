@@ -15,9 +15,9 @@ ROOT = base.ROOT
 IMG_DIR = ROOT / "public" / "hall-art"
 OUT_FILE = ROOT / "src" / "data" / "hallArt.js"
 
+# Note: "grand-hall" is an original Indian-style illustration at
+# public/hall-art/grand-hall-indian.svg and is maintained by hand in hallArt.js.
 FILES = {
-    "grand-hall": ("File:Oxford University Museum of Natural History, Oxford, UK - Diliff.jpg",
-                   "Victorian Gothic museum court at Oxford, with cast-iron arches and natural history displays"),
     "whale-hall": ("File:Central Hall.JPG",
                    "Hintze Hall at the Natural History Museum, London, with the suspended blue whale skeleton"),
     "specimen-jars": ("File:2013 Naturkunde-Museum Biodiversitaet 00 anagoria.JPG",

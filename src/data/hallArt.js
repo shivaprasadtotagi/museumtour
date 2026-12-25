@@ -5,8 +5,8 @@
 export const HALL_ART = {
   "grand-hall": {
     "src": "hall-art/grand-hall-indian.svg",
-    "title": "Indian Fauna Natural History Cabinet (original illustration)",
-    "caption": "Indian-style natural-history museum illustration featuring elephant, Bengal tiger, peafowl and spotted deer in a Victorian cabinet setting",
+    "title": "Indian Court of Natural History (original illustration)",
+    "caption": "Indian miniature–style museum court with arched alcoves and native fauna — elephant, Bengal tiger, peafowl, chital deer, hornbill and cobra",
     "artist": "Original illustration created for this project",
     "license": "Project original (educational illustration)",
     "sourceUrl": ""

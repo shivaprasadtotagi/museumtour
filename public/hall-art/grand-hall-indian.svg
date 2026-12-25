@@ -1,147 +1,265 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Indian natural history museum animal illustration">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#3a2114"/><stop offset="100%" stop-color="#1a0e09"/>
-  </linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#f3df9a"/><stop offset="50%" stop-color="#c79a45"/><stop offset="100%" stop-color="#8a5a22"/>
-  </linearGradient>
-  <linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#f6ecd1"/><stop offset="100%" stop-color="#dfc89a"/>
-  </linearGradient>
-  <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="12" cy="12" r="1.2" fill="#c79a45" opacity=".35"/>
-  </pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <style>
-    .ink{fill:none;stroke:#5a3518;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-    .fill{stroke:#5a3518;stroke-width:1.8;stroke-linejoin:round}
-    .gold{fill:none;stroke:url(#gold);stroke-width:2.5}
-    .label{font-family:Georgia,'Times New Roman',serif; fill:#5a3518;}
-  </style>
-</defs>
-<rect width="1600" height="900" fill="url(#bg)"/>
-<!-- ornate frame -->
-<rect x="28" y="28" width="1544" height="844" rx="10" fill="none" stroke="url(#gold)" stroke-width="5"/>
-<rect x="48" y="48" width="1504" height="804" rx="6" fill="none" stroke="#d8b86a" stroke-width="1.5" opacity=".8"/>
-<rect x="60" y="60" width="1480" height="780" fill="url(#parch)"/>
-<rect x="60" y="60" width="1480" height="780" fill="url(#dots)" opacity=".35"/>
-<!-- inner arch / museum hall -->
-<path d="M160 760 L160 260 Q160 160 260 140 L1340 140 Q1440 160 1440 260 L1440 760 Z" fill="#efe3c2" stroke="#8a6530" stroke-width="3"/>
-<path d="M260 760 L260 300 Q260 220 340 200 L1260 200 Q1340 220 1340 300 L1340 760 Z" fill="#f7efd8" stroke="#b58a4a" stroke-width="2"/>
-<!-- pillars -->
-<g fill="#e8d8b0" stroke="#8a6530" stroke-width="2">
-  <rect x="210" y="260" width="70" height="500"/><rect x="520" y="260" width="70" height="500"/>
-  <rect x="1010" y="260" width="70" height="500"/><rect x="1320" y="260" width="70" height="500"/>
-</g>
-<!-- floor -->
-<path d="M120 760 L1480 760 L1520 840 L80 840 Z" fill="#c9ad78" stroke="#8a6530" stroke-width="2"/>
-<g stroke="#a07a4a" stroke-width="1" opacity=".6">
-  <path d="M300 760 L220 840"/><path d="M500 760 L420 840"/><path d="M700 760 L660 840"/><path d="M900 760 L940 840"/><path d="M1100 760 L1180 840"/><path d="M1300 760 L1380 840"/>
-</g>
-<!-- hanging lamp glow -->
-<ellipse cx="800" cy="250" rx="180" ry="45" fill="#f3cf7a" opacity=".18" filter="url(#glow)"/>
-<path d="M800 150 L800 210" stroke="#8a6530" stroke-width="3"/>
-<path d="M760 210 Q800 260 840 210 Z" fill="#d8b060" stroke="#8a6530" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Indian-style natural history museum court with native fauna">
+  <defs>
+    <radialGradient id="court" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#4a3320"/>
+      <stop offset="48%" stop-color="#241811"/>
+      <stop offset="100%" stop-color="#0c0806"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0d79a"/>
+      <stop offset="45%" stop-color="#c69a4c"/>
+      <stop offset="100%" stop-color="#7d5622"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7d487" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#c98a3a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d2b1d"/>
+      <stop offset="100%" stop-color="#160e09"/>
+    </linearGradient>
+    <linearGradient id="elephant" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c6b5d"/>
+      <stop offset="55%" stop-color="#4a3d34"/>
+      <stop offset="100%" stop-color="#241c17"/>
+    </linearGradient>
+    <linearGradient id="tiger" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#e09a45"/>
+      <stop offset="55%" stop-color="#b46022"/>
+      <stop offset="100%" stop-color="#6b3113"/>
+    </linearGradient>
+    <linearGradient id="deer" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#c98a4d"/>
+      <stop offset="100%" stop-color="#6e4222"/>
+    </linearGradient>
+    <linearGradient id="peacock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f8a76"/>
+      <stop offset="55%" stop-color="#1d576e"/>
+      <stop offset="100%" stop-color="#122f46"/>
+    </linearGradient>
+    <radialGradient id="lampGlow">
+      <stop offset="0%" stop-color="#ffdf9a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e8a950" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="canvasGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0 0.25  0 0 0 0.07 0"/>
+    </filter>
+    <style>
+      .ink { fill:none; stroke:#1a0f09; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+      .fine { fill:none; stroke:#d8b36c; stroke-width:1.15; stroke-linecap:round; stroke-linejoin:round; opacity:.72; }
+      .goldline { fill:none; stroke:url(#gold); stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+      .stripe { fill:none; stroke:#1c0d07; stroke-width:4; stroke-linecap:round; }
+    </style>
+  </defs>
 
-<!-- TITLE BANNER -->
-<g transform="translate(800 108)">
-  <path d="M-360 0 L-320 -34 L320 -34 L360 0 L320 34 L-320 34 Z" fill="#6a3f20" stroke="url(#gold)" stroke-width="2.5"/>
-  <text x="0" y="7" text-anchor="middle" class="label" font-size="28" fill="#f3dfad" style="letter-spacing:6px;font-weight:700">INDIAN FAUNA — NATURAL HISTORY CABINET</text>
-</g>
+  <rect width="1600" height="900" fill="url(#court)"/>
 
-<!-- ELEPHANT -->
-<g transform="translate(430 560)">
-  <ellipse cx="0" cy="70" rx="150" ry="28" fill="#000" opacity=".08"/>
-  <path class="fill" fill="#8fa0a6" d="M-120 10 C-150 -10 -170 -60 -140 -100 C-120 -130 -70 -150 -10 -145 C40 -155 100 -140 135 -100 C170 -60 170 10 140 45 C120 70 80 85 30 85 L-70 85 C-100 85 -120 60 -125 35 Z"/>
-  <path class="ink" d="M-140 -60 C-160 -20 -165 30 -130 70 M-120 -110 C-90 -150 -20 -160 40 -150 M120 -120 C160 -90 175 -30 150 30"/>
-  <path class="fill" fill="#9aaab0" d="M-145 -20 C-185 -10 -210 30 -200 80 C-195 105 -175 120 -160 110 C-145 95 -150 60 -145 30 Z"/>
-  <path class="fill" fill="#9aaab0" d="M150 -10 C185 0 205 45 190 85 C180 110 160 115 150 95 C145 70 145 25 150 -10 Z"/>
-  <path class="fill" fill="#7f9198" d="M-165 75 C-175 110 -165 150 -150 165 C-130 175 -120 150 -125 110 Z"/>
-  <path class="ink" d="M-75 85 L-85 150 L-55 150 L-50 85 M55 85 L55 150 L85 150 L90 85 M-10 85 L-15 145 L15 145 L10 85"/>
-  <path class="ink" d="M-155 10 C-170 30 -165 60 -150 75"/>
-  <circle cx="-60" cy="-55" r="5" fill="#3a2a1a"/>
-  <path class="ink" d="M-95 -95 C-110 -120 -100 -145 -80 -150 M-105 -70 C-130 -85 -145 -70 -150 -50"/>
-  <path class="fill" fill="#d8b060" d="M-30 -150 L-10 -175 L10 -150 Z" opacity=".9"/>
-  <path class="ink" d="M-40 5 C-10 15 20 15 55 0" />
-  <text x="0" y="205" text-anchor="middle" class="label" font-size="20" font-style="italic">Elephas maximus (Indian Elephant)</text>
-</g>
+  <!-- Ornate Indo-Saracenic outer frame -->
+  <rect x="22" y="22" width="1556" height="856" rx="12" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <rect x="40" y="40" width="1520" height="820" rx="8" fill="none" stroke="#c69a4c" stroke-width="1.3" opacity=".75"/>
+  <rect x="52" y="52" width="1496" height="796" rx="4" fill="none" stroke="#8a622c" stroke-width="1" opacity=".6"/>
 
-<!-- TIGER -->
-<g transform="translate(860 610)">
-  <ellipse cx="0" cy="60" rx="165" ry="24" fill="#000" opacity=".08"/>
-  <path class="fill" fill="#e08a2a" d="M-150 10 C-170 -10 -165 -40 -130 -55 L-90 -65 C-60 -80 -10 -90 50 -80 C100 -70 145 -40 165 -10 C175 15 160 45 120 55 L-110 55 C-145 50 -155 35 -150 10 Z"/>
-  <path class="ink" d="M165 -10 C200 0 230 -10 245 -35 M245 -35 L260 -55 M245 -35 L265 -25 M245 -35 L255 -10"/>
-  <g stroke="#3a1f10" stroke-width="3" fill="none">
-    <path d="M-60 -75 L-65 -35 M-20 -85 L-20 -35 M20 -82 L20 -35 M60 -72 L65 -35 M100 -55 L100 -15 M-100 -45 L-100 -10 M130 -30 L130 10"/>
-  </g>
-  <path class="fill" fill="#e8a34a" d="M-130 -55 C-160 -70 -175 -45 -170 -15 C-160 10 -140 25 -120 15 C-115 -5 -115 -35 -130 -55 Z"/>
-  <path class="ink" d="M-145 -5 C-130 10 -115 10 -100 0 M-150 -20 L-175 -25 M-150 -10 L-178 -5 M-150 0 L-175 10"/>
-  <circle cx="-145" cy="-35" r="4" fill="#2a1a10"/>
-  <path class="ink" d="M-165 -60 L-175 -85 L-150 -70 M-130 -72 L-125 -95 L-110 -72"/>
-  <path class="ink" d="M-95 55 L-105 105 L-75 105 L-70 55 M-20 55 L-25 105 L5 105 L0 55 M60 55 L55 105 L85 105 L90 50 M120 50 L130 95 L155 95 L150 35"/>
-  <path class="fill" fill="#f2d9b0" d="M-120 10 C-110 30 -95 35 -80 25 C-75 10 -90 -5 -110 -10 Z"/>
-  <text x="0" y="145" text-anchor="middle" class="label" font-size="20" font-style="italic">Panthera tigris (Bengal Tiger)</text>
-</g>
-
-<!-- PEACOCK -->
-<g transform="translate(1185 470)">
-  <ellipse cx="0" cy="165" rx="90" ry="18" fill="#000" opacity=".08"/>
-  <!-- tail fan -->
-  <g transform="translate(60,-20)">
-    <path class="fill" fill="#2f7a5a" d="M0 120 C-140 80 -180 -40 -150 -120 C-90 -180 40 -190 120 -140 C180 -80 170 40 60 110 Z" opacity=".9"/>
-    <path class="fill" fill="#4aa77a" d="M0 110 C-110 70 -140 -30 -110 -100 C-60 -145 35 -150 95 -110 C145 -60 130 35 45 100 Z"/>
-    <g fill="#1e5f8a" stroke="#d8c060" stroke-width="1.5">
-      <ellipse cx="-70" cy="-70" rx="14" ry="22"/><ellipse cx="-20" cy="-110" rx="14" ry="22"/>
-      <ellipse cx="35" cy="-115" rx="14" ry="22"/><ellipse cx="85" cy="-80" rx="14" ry="22"/>
-      <ellipse cx="110" cy="-20" rx="14" ry="22"/><ellipse cx="-100" cy="-10" rx="14" ry="22"/>
-      <ellipse cx="-40" cy="-40" rx="11" ry="17"/><ellipse cx="20" cy="-55" rx="11" ry="17"/><ellipse cx="70" cy="-25" rx="11" ry="17"/>
+  <!-- Cusped Mughal arch arcade -->
+  <g opacity=".92">
+    <path d="M110 700 L110 280 Q110 210 175 195 Q205 150 265 145 Q330 145 355 195 Q420 210 420 280 L420 700 Z"
+          fill="#120c08" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M590 700 L590 250 Q590 185 660 168 Q700 115 800 100 Q900 115 940 168 Q1010 185 1010 250 L1010 700 Z"
+          fill="#0e0906" stroke="url(#gold)" stroke-width="3.5"/>
+    <path d="M1180 700 L1180 280 Q1180 210 1245 195 Q1275 150 1335 145 Q1400 145 1425 195 Q1490 210 1490 280 L1490 700 Z"
+          fill="#120c08" stroke="url(#gold)" stroke-width="3"/>
+    <!-- inner cusped tracery -->
+    <path class="fine" d="M126 690 L126 285 Q126 225 180 208 Q212 166 265 160 Q318 166 350 208 Q404 225 404 285 L404 690"/>
+    <path class="fine" d="M606 690 L606 255 Q606 198 665 182 Q705 132 800 116 Q895 132 935 182 Q994 198 994 255 L994 690"/>
+    <path class="fine" d="M1196 690 L1196 285 Q1196 225 1250 208 Q1282 166 1335 160 Q1388 166 1420 208 Q1474 225 1474 285 L1474 690"/>
+    <!-- pillars -->
+    <g fill="url(#stone)" stroke="url(#gold)" stroke-width="1.8">
+      <rect x="430" y="250" width="56" height="450"/><rect x="1114" y="250" width="56" height="450"/>
+      <rect x="88" y="260" width="34" height="440"/><rect x="1478" y="260" width="34" height="440"/>
     </g>
-    <g fill="#6bc3a0" stroke="#2f6a50" stroke-width="1">
-      <ellipse cx="-70" cy="-70" rx="6" ry="10"/><ellipse cx="-20" cy="-110" rx="6" ry="10"/>
-      <ellipse cx="35" cy="-115" rx="6" ry="10"/><ellipse cx="85" cy="-80" rx="6" ry="10"/>
-      <ellipse cx="110" cy="-20" rx="6" ry="10"/><ellipse cx="-100" cy="-10" rx="6" ry="10"/>
+    <g class="fine">
+      <path d="M438 270 L478 270 M438 350 L478 350 M438 430 L478 430 M438 510 L478 510 M438 590 L478 590"/>
+      <path d="M1122 270 L1162 270 M1122 350 L1162 350 M1122 430 L1162 430 M1122 510 L1162 510 M1122 590 L1162 590"/>
     </g>
   </g>
-  <!-- body -->
-  <path class="fill" fill="#2a6ea3" d="M-30 40 C-60 20 -70 -20 -45 -50 C-20 -75 20 -75 45 -50 C70 -20 60 30 25 60 C10 75 -10 75 -30 60 Z"/>
-  <path class="fill" fill="#3d8fc2" d="M-10 -45 C-20 -70 -10 -100 10 -115 C30 -100 38 -70 28 -45 Z"/>
-  <circle cx="5" cy="-80" r="3.5" fill="#2a1a10"/>
-  <path class="ink" d="M15 -95 L35 -90 L15 -85 Z" fill="#d8a040"/>
-  <path class="ink" d="M10 -115 L5 -145 M10 -115 L15 -148 M10 -115 L-5 -140" />
-  <circle cx="5" cy="-147" r="3" fill="#2f7a5a"/><circle cx="15" cy="-150" r="3" fill="#2f7a5a"/><circle cx="-5" cy="-142" r="3" fill="#2f7a5a"/>
-  <path class="ink" d="M-10 65 L-25 140 M10 65 L20 140 M-35 140 L-10 140 M5 140 L35 140"/>
-  <text x="20" y="185" text-anchor="middle" class="label" font-size="20" font-style="italic">Pavo cristatus (Indian Peafowl)</text>
-</g>
 
-<!-- DEER -->
-<g transform="translate(250 600)">
-  <ellipse cx="0" cy="78" rx="90" ry="16" fill="#000" opacity=".08"/>
-  <path class="fill" fill="#c98a4a" d="M-80 10 C-95 -10 -90 -40 -60 -55 L-20 -65 C20 -75 70 -60 95 -30 C110 -5 100 30 70 45 L-50 45 C-75 40 -85 30 -80 10 Z"/>
-  <g fill="#f3e6c8" opacity=".9">
-    <circle cx="-30" cy="-10" r="5"/><circle cx="0" cy="-25" r="5"/><circle cx="30" cy="-15" r="5"/><circle cx="55" cy="0" r="4.5"/><circle cx="10" cy="5" r="4.5"/><circle cx="-45" cy="10" r="4.5"/><circle cx="40" cy="20" r="4"/>
+  <!-- Warm lamp light -->
+  <ellipse cx="800" cy="300" rx="360" ry="260" fill="url(#lampGlow)" filter="url(#softGlow)"/>
+  <ellipse cx="265" cy="330" rx="180" ry="140" fill="url(#lampGlow)" opacity=".6" filter="url(#softGlow)"/>
+  <ellipse cx="1335" cy="330" rx="180" ry="140" fill="url(#lampGlow)" opacity=".6" filter="url(#softGlow)"/>
+  <g stroke="url(#gold)" stroke-width="2" fill="#c69a4c">
+    <path d="M800 96 L800 172" fill="none"/>
+    <path d="M760 172 Q800 218 840 172 Z"/>
+    <circle cx="800" cy="196" r="9" fill="#ffe3a0" stroke="none"/>
+    <path d="M265 165 L265 216" fill="none"/>
+    <path d="M238 216 Q265 250 292 216 Z"/>
+    <circle cx="265" cy="235" r="6" fill="#ffe3a0" stroke="none"/>
+    <path d="M1335 165 L1335 216" fill="none"/>
+    <path d="M1308 216 Q1335 250 1362 216 Z"/>
+    <circle cx="1335" cy="235" r="6" fill="#ffe3a0" stroke="none"/>
   </g>
-  <path class="fill" fill="#d39a5c" d="M-70 -45 C-95 -55 -115 -45 -120 -20 C-120 5 -100 20 -80 15 C-70 0 -60 -25 -70 -45 Z"/>
-  <path class="ink" d="M-105 -55 L-125 -95 M-105 -55 L-95 -100 M-125 -95 L-145 -110 M-125 -95 L-115 -125 M-95 -100 L-80 -125 M-95 -100 L-105 -130"/>
-  <circle cx="-98" cy="-25" r="3.5" fill="#2a1a10"/>
-  <path class="ink" d="M-55 45 L-60 100 L-40 100 L-38 45 M-5 45 L-10 100 L10 100 L10 45 M45 45 L45 95 L65 95 L60 40 M75 35 L85 90 L100 90 L90 20"/>
-  <text x="0" y="135" text-anchor="middle" class="label" font-size="18" font-style="italic">Axis axis (Spotted Deer)</text>
-</g>
 
-<!-- small birds -->
-<g transform="translate(760 330)" fill="none" stroke="#6a4a2a" stroke-width="2">
-  <path d="M0 0 Q15 -12 30 0 Q45 -12 60 0"/><path d="M120 40 Q132 30 144 40 Q156 30 168 40"/>
-</g>
+  <!-- Stone floor and dais -->
+  <path d="M70 700 L1530 700 L1570 848 L30 848 Z" fill="url(#stone)" stroke="#8a622c" stroke-width="2"/>
+  <g stroke="#8a622c" stroke-width="1" opacity=".42">
+    <path d="M300 700 L210 848 M540 700 L480 848 M800 700 L800 848 M1060 700 L1120 848 M1300 700 L1390 848"/>
+    <path d="M50 748 L1550 748 M40 798 L1560 798"/>
+  </g>
+  <ellipse cx="800" cy="716" rx="560" ry="34" fill="#e8b15c" opacity=".09" filter="url(#softGlow)"/>
 
-<!-- corner lotus ornaments -->
-<g fill="#c77a5a" stroke="#8a4a2a" stroke-width="1.2" opacity=".85">
-  <g transform="translate(110 110)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
-  <g transform="translate(1490 110) scale(-1 1)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
-  <g transform="translate(110 790) scale(1 -1)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
-  <g transform="translate(1490 790) scale(-1 -1)"><path d="M0 0 C-20 -20 -20 -45 0 -65 C20 -45 20 -20 0 0 Z"/><path d="M0 0 C-28 -5 -45 -25 -50 -50 C-25 -50 -5 -35 0 0 Z"/><path d="M0 0 C28 -5 45 -25 50 -50 C25 -50 5 -35 0 0 Z"/><circle cx="0" cy="-18" r="5" fill="#e8c060"/></g>
-</g>
+  <!-- Botanical flourishes: palm & lotus -->
+  <g fill="none" stroke="#9a7b3e" stroke-width="1.8" opacity=".7">
+    <path d="M140 690 Q105 560 130 430 M130 500 Q90 460 78 410 M130 520 Q175 470 195 430 M130 570 Q85 535 66 500 M130 585 Q180 545 205 515"/>
+    <path d="M1460 690 Q1495 560 1470 430 M1470 500 Q1510 460 1522 410 M1470 520 Q1425 470 1405 430 M1470 570 Q1515 535 1534 500 M1470 585 Q1420 545 1395 515"/>
+  </g>
+  <g fill="#9a5638" stroke="#d8b36c" stroke-width="1" opacity=".8" transform="translate(800 66)">
+    <path d="M0 0 C-16 -18 -16 -38 0 -52 C16 -38 16 -18 0 0 Z"/>
+    <path d="M0 0 C-26 -4 -40 -20 -44 -42 C-22 -42 -4 -28 0 0 Z"/>
+    <path d="M0 0 C26 -4 40 -20 44 -42 C22 -42 4 -28 0 0 Z"/>
+    <circle cx="0" cy="-16" r="5" fill="#e8c46e"/>
+  </g>
 
-<!-- caption strip -->
-<rect x="260" y="800" width="1080" height="46" rx="4" fill="#f3e6c2" stroke="#b58a4a" stroke-width="1.5"/>
-<text x="800" y="829" text-anchor="middle" class="label" font-size="18" fill="#5a3518">A Victorian natural-history cabinet imagined in Indian miniature style — original educational illustration</text>
+  <!-- HORNBILL perched on right arch -->
+  <g transform="translate(1335 300)">
+    <path class="ink" fill="#191512" d="M-30 20 C-45 -5 -42 -45 -20 -62 C-4 -74 22 -72 36 -55 C50 -38 52 -5 36 18 C22 36 -14 38 -30 20 Z"/>
+    <path fill="#efe7d2" stroke="#1a0f09" stroke-width="1.6" d="M-34 -20 C-52 -12 -78 16 -96 34 C-84 42 -58 36 -34 12 Z"/>
+    <path fill="#d69b3c" stroke="#1a0f09" stroke-width="1.6" d="M22 -62 C50 -78 82 -72 92 -52 C82 -42 56 -44 34 -48 Z"/>
+    <path fill="#e6b85c" stroke="#1a0f09" stroke-width="1.6" d="M34 -54 L94 -50 L88 -32 L36 -38 Z"/>
+    <circle cx="20" cy="-48" r="4" fill="#f4dfb0" stroke="#1a0f09" stroke-width="1.4"/>
+    <circle cx="21" cy="-48" r="1.8" fill="#120b08"/>
+    <path class="ink" d="M-12 30 L-16 62 M10 30 L14 62 M-26 62 L-8 62 M4 62 L24 62"/>
+    <path class="fine" d="M-24 -30 C-14 -50 6 -58 24 -54"/>
+  </g>
+
+  <!-- CHITAL DEER (left) -->
+  <g transform="translate(240 620)">
+    <ellipse cx="0" cy="96" rx="100" ry="16" fill="#000" opacity=".35"/>
+    <path class="ink" fill="url(#deer)" d="M-78 10 C-92 -10 -84 -42 -56 -54 L-16 -64 C24 -74 66 -58 90 -28 C104 -6 96 28 68 44 L-52 44 C-74 40 -84 30 -78 10 Z"/>
+    <g fill="#f0dfba" opacity=".92">
+      <circle cx="-28" cy="-12" r="4.5"/><circle cx="2" cy="-26" r="4.5"/><circle cx="32" cy="-16" r="4.5"/>
+      <circle cx="58" cy="0" r="4"/><circle cx="14" cy="8" r="4"/><circle cx="-44" cy="12" r="4"/>
+      <circle cx="44" cy="22" r="3.5"/><circle cx="-12" cy="26" r="3.5"/>
+    </g>
+    <path class="ink" fill="#b87c41" d="M-66 -44 C-92 -56 -114 -44 -118 -18 C-120 8 -98 22 -80 14 C-68 0 -56 -24 -66 -44 Z"/>
+    <path class="ink" d="M-102 -56 L-122 -98 M-102 -56 L-92 -102 M-122 -98 L-144 -112 M-122 -98 L-112 -130 M-92 -102 L-76 -128 M-92 -102 L-102 -134 M-110 -82 L-130 -82 M-96 -84 L-78 -84"/>
+    <circle cx="-98" cy="-22" r="3.6" fill="#140c08"/>
+    <path class="ink" d="M-52 44 L-58 96 L-38 96 L-34 44 M-4 44 L-10 96 L10 96 L12 44 M46 44 L46 92 L64 92 L62 42 M76 36 L86 90 L102 90 L92 24"/>
+    <path class="fine" d="M-60 -46 C-30 -62 20 -64 62 -44"/>
+  </g>
+
+  <!-- INDIAN ELEPHANT (center-left) -->
+  <g transform="translate(500 590)">
+    <ellipse cx="0" cy="118" rx="190" ry="26" fill="#000" opacity=".42"/>
+    <path class="ink" fill="url(#elephant)" d="M-134 12 C-160 -14 -168 -66 -140 -104 C-116 -138 -62 -158 6 -150 C66 -160 128 -140 154 -98 C182 -54 178 14 148 52 C126 80 86 92 32 92 L-74 92 C-108 92 -130 66 -134 12 Z"/>
+    <path class="fine" d="M-130 -72 C-100 -120 -40 -140 22 -136 M136 -104 C166 -66 172 -8 148 40 M-120 20 C-126 54 -108 78 -80 86"/>
+    <!-- ear -->
+    <path class="ink" fill="#5f5045" d="M-132 -42 C-176 -30 -198 22 -184 84 C-176 112 -154 122 -138 108 C-126 92 -134 42 -128 -6 Z"/>
+    <path class="fine" d="M-142 -22 C-168 -4 -178 40 -168 82"/>
+    <!-- trunk -->
+    <path class="ink" fill="#67584c" d="M-164 44 C-198 62 -214 116 -198 166 C-190 192 -168 206 -150 192 C-138 180 -146 148 -148 116 Z"/>
+    <g class="fine" d="M-180 86 Q-166 92 -152 86 M-188 108 Q-172 114 -152 108 M-192 132 Q-176 138 -150 132 M-190 156 Q-174 162 -152 156"/>
+    <!-- tusks -->
+    <path fill="#efe2c2" stroke="#1a0f09" stroke-width="1.8" d="M-150 30 C-186 48 -204 86 -198 116 C-188 92 -168 60 -138 48 Z"/>
+    <path class="ink" d="M-84 92 L-92 158 L-62 158 L-56 92 M52 92 L52 158 L82 158 L88 92 M-12 92 L-16 152 L14 152 L10 92"/>
+    <circle cx="-76" cy="-56" r="5" fill="#120b08"/>
+    <path class="fine" d="M-92 -70 C-78 -82 -60 -80 -50 -68"/>
+    <!-- ceremonial caparison -->
+    <path fill="#7d2d1e" stroke="url(#gold)" stroke-width="2.2" d="M-40 -144 C10 -154 74 -140 108 -112 L128 28 C80 46 16 50 -42 34 Z"/>
+    <path class="fine" d="M-30 -124 C16 -134 70 -122 98 -96 M-34 -84 C18 -92 80 -80 112 -56 M-38 -42 C18 -48 84 -36 120 -12"/>
+    <g fill="#e5bf6c" opacity=".9">
+      <circle cx="10" cy="-108" r="5"/><circle cx="54" cy="-102" r="5"/><circle cx="88" cy="-78" r="5"/>
+      <circle cx="-6" cy="-64" r="5"/><circle cx="40" cy="-58" r="5"/><circle cx="86" cy="-40" r="5"/>
+      <circle cx="14" cy="-18" r="5"/><circle cx="66" cy="-8" r="5"/>
+    </g>
+    <path fill="url(#gold)" stroke="#1a0f09" stroke-width="1.4" d="M-38 -154 L-14 -186 L16 -186 L40 -154 Z"/>
+  </g>
+
+  <!-- BENGAL TIGER (center-right) -->
+  <g transform="translate(910 628)">
+    <ellipse cx="0" cy="92" rx="178" ry="22" fill="#000" opacity=".42"/>
+    <path class="ink" fill="url(#tiger)" d="M-154 12 C-176 -10 -170 -44 -134 -60 L-92 -70 C-58 -88 -8 -98 52 -86 C106 -74 148 -42 170 -10 C182 16 166 48 126 60 L-112 60 C-146 54 -158 36 -154 12 Z"/>
+    <path class="fine" d="M-140 -48 C-96 -76 -26 -92 52 -78 M130 -52 C162 -24 172 12 152 42"/>
+    <!-- head -->
+    <path class="ink" fill="#cf7d2e" d="M-132 -58 C-166 -74 -184 -46 -178 -14 C-168 12 -144 28 -120 18 C-112 -4 -114 -38 -132 -58 Z"/>
+    <path fill="#f2dfb8" stroke="#1a0f09" stroke-width="1.6" d="M-148 0 C-138 18 -120 22 -106 10 C-102 -6 -118 -20 -138 -18 Z"/>
+    <path class="ink" d="M-162 -12 C-146 2 -124 2 -108 -10 M-168 -20 L-192 -24 M-166 -8 L-192 -2 M-164 2 L-188 14"/>
+    <circle cx="-150" cy="-38" r="4.4" fill="#140c08"/>
+    <path class="ink" fill="#e3a34c" d="M-168 -62 L-180 -88 L-154 -72 Z M-132 -74 L-126 -98 L-110 -72 Z"/>
+    <circle cx="-180" cy="-88" r="4" fill="#1a0f09"/><circle cx="-126" cy="-98" r="4" fill="#1a0f09"/>
+    <!-- stripes -->
+    <g class="stripe">
+      <path d="M-62 -82 L-68 -32 M-24 -92 L-26 -34 M16 -92 L18 -32 M56 -82 L62 -24 M96 -66 L100 -10 M128 -44 L132 8"/>
+      <path d="M-96 -60 L-96 -18 M-80 16 L-76 56 M-30 16 L-28 58 M24 16 L26 58 M78 12 L82 54 M120 6 L122 46"/>
+    </g>
+    <!-- legs & tail -->
+    <path class="ink" fill="#b46022" d="M-98 58 L-110 118 L-82 118 L-72 58 M-22 60 L-28 118 L2 118 L6 58 M62 58 L56 114 L86 114 L92 54 M122 52 L132 108 L158 108 L152 38"/>
+    <path class="ink" d="M170 -10 C206 -2 236 -16 252 -44 M252 -44 L268 -64 M252 -44 L270 -36 M252 -44 L260 -20"/>
+    <path class="fine" d="M-100 18 C-60 34 40 34 120 14"/>
+  </g>
+
+  <!-- INDIAN PEAFOWL (right) -->
+  <g transform="translate(1260 490)">
+    <ellipse cx="0" cy="196" rx="108" ry="18" fill="#000" opacity=".35"/>
+    <g transform="translate(58 -28)">
+      <path class="ink" fill="url(#peacock)" d="M0 126 C-152 86 -196 -42 -164 -132 C-100 -196 48 -204 132 -148 C196 -84 186 42 66 116 Z"/>
+      <path class="fine" d="M0 118 C-120 76 -158 -36 -132 -118 C-76 -172 42 -178 112 -130 C168 -76 158 36 56 108"/>
+      <g fill="#17465e" stroke="#e2bd6c" stroke-width="1.6">
+        <ellipse cx="-78" cy="-78" rx="15" ry="23"/><ellipse cx="-26" cy="-120" rx="15" ry="23"/>
+        <ellipse cx="36" cy="-126" rx="15" ry="23"/><ellipse cx="92" cy="-86" rx="15" ry="23"/>
+        <ellipse cx="120" cy="-22" rx="15" ry="23"/><ellipse cx="-110" cy="-12" rx="15" ry="23"/>
+        <ellipse cx="-44" cy="-42" rx="12" ry="18"/><ellipse cx="22" cy="-58" rx="12" ry="18"/><ellipse cx="76" cy="-28" rx="12" ry="18"/>
+        <ellipse cx="-6" cy="-8" rx="11" ry="16"/><ellipse cx="46" cy="18" rx="10" ry="15"/>
+      </g>
+      <g fill="#57b694" opacity=".85">
+        <ellipse cx="-78" cy="-78" rx="6" ry="10"/><ellipse cx="-26" cy="-120" rx="6" ry="10"/>
+        <ellipse cx="36" cy="-126" rx="6" ry="10"/><ellipse cx="92" cy="-86" rx="6" ry="10"/>
+        <ellipse cx="120" cy="-22" rx="6" ry="10"/><ellipse cx="-110" cy="-12" rx="6" ry="10"/>
+        <ellipse cx="-44" cy="-42" rx="5" ry="8"/><ellipse cx="22" cy="-58" rx="5" ry="8"/><ellipse cx="76" cy="-28" rx="5" ry="8"/>
+      </g>
+    </g>
+    <path class="ink" fill="#1b5a7a" d="M-32 48 C-64 24 -72 -20 -46 -52 C-20 -80 22 -80 48 -52 C74 -22 62 30 26 62 C10 78 -12 78 -32 48 Z"/>
+    <path class="fine" d="M-36 -18 C-14 -44 20 -44 42 -18"/>
+    <path class="ink" fill="#287a9a" d="M-12 -50 C-22 -76 -10 -104 10 -118 C30 -104 38 -76 28 -50 Z"/>
+    <circle cx="8" cy="-82" r="3.6" fill="#f2e2c0" stroke="#140c08" stroke-width="1"/>
+    <circle cx="9" cy="-82" r="1.7" fill="#140c08"/>
+    <path fill="#e3b354" stroke="#1a0f09" stroke-width="1.2" d="M18 -98 L38 -92 L18 -86 Z"/>
+    <g class="ink" stroke="#d8b36c" stroke-width="1.4">
+      <path d="M10 -118 L4 -148 M10 -118 L16 -150 M10 -118 L-6 -142"/>
+    </g>
+    <g fill="#4fb28f" stroke="#1a0f09" stroke-width="1"><circle cx="4" cy="-150" r="3"/><circle cx="16" cy="-152" r="3"/><circle cx="-6" cy="-144" r="3"/></g>
+    <path class="ink" d="M-10 68 L-26 152 M12 68 L22 152 M-44 152 L-10 152 M6 152 L40 152"/>
+  </g>
+
+  <!-- COBRA on dais foreground -->
+  <g transform="translate(755 730)">
+    <path class="ink" fill="#5c4528" d="M-60 62 C-20 46 40 62 84 34 C104 20 96 2 76 8 C44 18 -10 20 -52 36 Z"/>
+    <path class="ink" fill="#584125" d="M74 22 C62 -10 66 -48 86 -70 C104 -88 128 -78 134 -52 C140 -22 124 8 106 24 Z"/>
+    <path class="fine" d="M84 -40 C96 -56 114 -56 124 -40 M88 -24 C100 -36 116 -36 126 -22"/>
+    <circle cx="98" cy="-56" r="3" fill="#e8c46e"/><circle cx="116" cy="-56" r="3" fill="#e8c46e"/>
+    <path class="ink" stroke="#d8b36c" stroke-width="1.4" d="M106 -44 L110 -32 L102 -32 Z"/>
+  </g>
+
+  <!-- Foreground marigold garland -->
+  <g fill="#c77b28" stroke="#e8c46e" stroke-width="1" opacity=".88">
+    <g transform="translate(80 818)">
+      <circle cx="0" cy="0" r="10"/><circle cx="34" cy="0" r="10"/><circle cx="68" cy="0" r="10"/><circle cx="102" cy="0" r="10"/>
+      <circle cx="136" cy="0" r="10"/><circle cx="170" cy="0" r="10"/><circle cx="204" cy="0" r="10"/><circle cx="238" cy="0" r="10"/>
+    </g>
+    <g transform="translate(1280 818)">
+      <circle cx="0" cy="0" r="10"/><circle cx="34" cy="0" r="10"/><circle cx="68" cy="0" r="10"/><circle cx="102" cy="0" r="10"/>
+      <circle cx="136" cy="0" r="10"/><circle cx="170" cy="0" r="10"/><circle cx="204" cy="0" r="10"/><circle cx="238" cy="0" r="10"/>
+    </g>
+  </g>
+
+  <!-- corner lotus medallions -->
+  <g fill="#b76a38" stroke="url(#gold)" stroke-width="1.2" opacity=".9">
+    <g transform="translate(92 92)"><path d="M0 0 C-16 -18 -16 -38 0 -54 C16 -38 16 -18 0 0 Z"/><path d="M0 0 C-24 -4 -38 -20 -42 -42 C-20 -42 -4 -28 0 0 Z"/><path d="M0 0 C24 -4 38 -20 42 -42 C20 -42 4 -28 0 0 Z"/><circle cx="0" cy="-16" r="4" fill="#e8c46e"/></g>
+    <g transform="translate(1508 92) scale(-1 1)"><path d="M0 0 C-16 -18 -16 -38 0 -54 C16 -38 16 -18 0 0 Z"/><path d="M0 0 C-24 -4 -38 -20 -42 -42 C-20 -42 -4 -28 0 0 Z"/><path d="M0 0 C24 -4 38 -20 42 -42 C20 -42 4 -28 0 0 Z"/><circle cx="0" cy="-16" r="4" fill="#e8c46e"/></g>
+    <g transform="translate(92 808) scale(1 -1)"><path d="M0 0 C-16 -18 -16 -38 0 -54 C16 -38 16 -18 0 0 Z"/><path d="M0 0 C-24 -4 -38 -20 -42 -42 C-20 -42 -4 -28 0 0 Z"/><path d="M0 0 C24 -4 38 -20 42 -42 C20 -42 4 -28 0 0 Z"/><circle cx="0" cy="-16" r="4" fill="#e8c46e"/></g>
+    <g transform="translate(1508 808) scale(-1 -1)"><path d="M0 0 C-16 -18 -16 -38 0 -54 C16 -38 16 -18 0 0 Z"/><path d="M0 0 C-24 -4 -38 -20 -42 -42 C-20 -42 -4 -28 0 0 Z"/><path d="M0 0 C24 -4 38 -20 42 -42 C20 -42 4 -28 0 0 Z"/><circle cx="0" cy="-16" r="4" fill="#e8c46e"/></g>
+  </g>
+
+  <!-- Painterly canvas texture, no baked-in text or watermark -->
+  <rect width="1600" height="900" filter="url(#canvasGrain)" opacity=".45" pointer-events="none"/>
 </svg>
