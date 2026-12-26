@@ -57,6 +57,9 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
       <div className="absolute inset-0 amber-glow pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8">
         <div className="text-center mb-9">
+          <div className="flex justify-center mb-3">
+            <span className="holo-chip"><span className="holo-dot" /> Specimen Index · Live Scan</span>
+          </div>
           <p className="kicker">The Departmental Cabinet · {MUSEUM_DATA.specimens.length} Catalogued Names</p>
           <h2 className="section-title engraved-text mt-2"><span className="shimmer-brass">Specimen Collection</span></h2>
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
@@ -133,7 +136,8 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-          <p className="font-fell text-xs tracking-[0.2em] text-[#ecdba8]">
+          <p className="holo-chip !text-[10px]">
+            <span className="holo-dot" />
             {results.length} OF {MUSEUM_DATA.specimens.length} NAMES
             {activeGroups.length === 1 ? ` · ${MUSEUM_DATA.groups.find((g) => g.id === activeGroups[0])?.title}` : ""}
             {letter ? ` · INITIAL ${letter}` : ""}

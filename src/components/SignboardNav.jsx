@@ -75,6 +75,9 @@ export default function SignboardNav({
         </nav>
 
         <div className="flex items-center gap-1.5">
+          <span className="holo-chip hidden lg:inline-flex" aria-hidden="true">
+            <span className="holo-dot" /> Digital Archive
+          </span>
           <button
             type="button"
             onClick={() => setProfessorMode(!professorMode)}
@@ -140,6 +143,7 @@ export default function SignboardNav({
           ))}
         </nav>
       )}
+      <span className="holo-rail" aria-hidden="true" />
     </header>
   );
 }

@@ -107,6 +107,9 @@ export default function EvolutionGallery({ reducedMotion }) {
       <div className="absolute inset-0 amber-glow pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-4 sm:px-8">
         <div className="text-center mb-10">
+          <div className="flex justify-center mb-3">
+            <span className="holo-chip"><span className="holo-dot" /> Evolutionary Model · Interactive</span>
+          </div>
           <p className="kicker">Room III · Descent with Modification</p>
           <h2 className="section-title engraved-text mt-2">Gallery of Evolution</h2>
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">

@@ -102,6 +102,9 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                 <span className="font-fell text-[12px] tracking-[0.16em] text-[#5a3a12] truncate">
                   {info.curated ? "CURATED SCIENTIFIC PROFILE" : "DEPARTMENTAL LABEL RECORD"}
                 </span>
+                <span className="holo-chip hidden sm:inline-flex !py-1 !text-[9px]" aria-hidden="true">
+                  <span className="holo-dot" /> Record Scan
+                </span>
               </div>
               <div className="flex items-center gap-1.5 shrink-0">
                 <button type="button" onClick={() => setMagnify(!magnify)} className={`parchment-btn !py-1.5 !px-2.5 !text-[11px] ${magnify ? "!bg-[#e6cda1]" : ""}`} title="Toggle magnifying glass on the plate">
@@ -120,6 +123,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
               {/* Left: plate & taxonomic card */}
               <div>
                 <div className="glass-case parchment !border-[#8a672f] p-3">
+                  <div className="scan-overlay" aria-hidden="true" />
                   <div className="flex flex-wrap items-center justify-between gap-2 font-fell text-[9px] tracking-[0.18em] text-[#5a3a12] mb-2">
                     <span>
                       {view === "photo" ? "SPECIMEN PHOTOGRAPH" : view === "study" ? "CURATORIAL STUDY PLATE" : `PLATE · ${info.plate.toUpperCase()}`}

@@ -87,6 +87,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
       >
         <WhaleSkeleton className="w-[95vw] max-w-5xl opacity-55" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#f3b85c]/10 via-transparent to-black/70" />
+        <div className="scan-overlay" aria-hidden="true" />
         <a
           href={HALL_ART["whale-hall"].sourceUrl}
           target="_blank"
@@ -126,6 +127,9 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
       {/* Brass pediment, nameplate & controls */}
       <div ref={uiRef} className="absolute inset-0 flex flex-col items-center justify-center px-5 text-center pointer-events-none">
         <div className="w-full max-w-3xl pointer-events-auto">
+          <div className="flex justify-center mb-3">
+            <span className="holo-chip"><span className="holo-dot" /> Archive Online · Est. 1850</span>
+          </div>
           <p className="kicker mb-4">Department of Zoology · Cabinet of Natural History</p>
           <div className="entrance-nameplate nameplate px-5 py-4 md:px-10 md:py-6">
             <div className="flex items-center justify-center gap-3 text-[#5a3618] text-xs md:text-sm">❖ <span>ESTABLISHED FOR THE STUDY OF ANIMAL LIFE</span> ❖</div>

@@ -19,10 +19,11 @@ export default function AmbientLayer({ reducedMotion, professorMode }) {
       op: 0.25 + seeded(i, 7) * 0.45
     })), [professorMode]);
 
-  if (reducedMotion || professorMode) return null;
-
   return (
     <>
+      <div className="cyber-grid" aria-hidden="true" />
+      {reducedMotion || professorMode ? null : (
+        <>
       <div className="vignette" aria-hidden="true" />
       <div className="grain" aria-hidden="true" />
       <div className="dust-layer" aria-hidden="true">
@@ -66,6 +67,8 @@ export default function AmbientLayer({ reducedMotion, professorMode }) {
         <BirdSvg />
       </div>
       </div>
+        </>
+      )}
     </>
   );
 }

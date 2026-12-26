@@ -142,6 +142,9 @@ export default function App() {
               <div className="hero-light absolute inset-0 amber-glow candle-flicker pointer-events-none" />
               <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#150905] to-transparent pointer-events-none" />
               <div className="relative max-w-5xl mx-auto px-4 text-center">
+                <div className="flex justify-center mb-3">
+                  <span className="holo-chip"><span className="holo-dot" /> Digital Cabinet · Live Archive</span>
+                </div>
                 <p className="kicker mb-4">Department of Zoology · Cabinet of Natural History</p>
                 <div className="nameplate inline-block px-6 py-3 sm:px-10 sm:py-4">
                   <p className="font-fell text-[10px] sm:text-xs tracking-[0.24em] text-[#4a2c14]">❖ ESTABLISHED FOR THE STUDY OF ANIMAL LIFE ❖</p>
