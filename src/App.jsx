@@ -23,11 +23,10 @@ import DarwinStudy from "./components/DarwinStudy.jsx";
 import StudentResources from "./components/StudentResources.jsx";
 
 const GOLD_SPARKS = [
-  { left: "17%", top: "14%", s: 11, t: "3.2s", d: "0s" },
-  { left: "79%", top: "11%", s: 13, t: "3.8s", d: "0.8s" },
-  { left: "70%", top: "55%", s: 9, t: "2.9s", d: "1.5s" },
-  { left: "25%", top: "58%", s: 10, t: "3.5s", d: "2.1s" },
-  { left: "50%", top: "6%", s: 8, t: "4.1s", d: "1.1s" }
+  { left: "16%", top: "18%", s: 10, t: "3.6s", d: "0s" },
+  { left: "82%", top: "15%", s: 11, t: "4.2s", d: "1.1s" },
+  { left: "74%", top: "52%", s: 8, t: "3.4s", d: "2.0s" },
+  { left: "24%", top: "54%", s: 9, t: "4.0s", d: "0.7s" }
 ];
 
 function scrollToId(id, reducedMotion) {
@@ -182,12 +181,6 @@ export default function App() {
                     [MUSEUM_DATA.preparations.length, "Anatomical Preps"]
                   ].map(([n, label]) => (
                     <div key={label} className="gold-plaque">
-                      {["tl", "tr", "bl", "br"].map((c) => (
-                        <span key={c} className={`hud-corner ${c}`} aria-hidden="true" />
-                      ))}
-                      <span className="gold-rivet" style={{ top: 12, left: 12 }} aria-hidden="true" />
-                      <span className="gold-rivet" style={{ top: 12, right: 12 }} aria-hidden="true" />
-                      <span className="gold-scanline" style={{ animationDelay: `${label.length * 0.25}s` }} aria-hidden="true" />
                       {GOLD_SPARKS.map((sp, i) => (
                         <span
                           key={i}
@@ -199,7 +192,7 @@ export default function App() {
                         </span>
                       ))}
                       <span className="gold-numeral">{n}</span>
-                      <span className="stat-pill"><span className="stat-dot" aria-hidden="true" />{label}</span>
+                      <span className="stat-label">{label}</span>
                     </div>
                   ))}
                 </div>
