@@ -21,6 +21,14 @@ import ComparativeLab from "./components/ComparativeLab.jsx";
 import DarwinStudy from "./components/DarwinStudy.jsx";
 import StudentResources from "./components/StudentResources.jsx";
 
+const GOLD_SPARKS = [
+  { left: "17%", top: "14%", s: 11, t: "3.2s", d: "0s" },
+  { left: "79%", top: "11%", s: 13, t: "3.8s", d: "0.8s" },
+  { left: "70%", top: "55%", s: 9, t: "2.9s", d: "1.5s" },
+  { left: "25%", top: "58%", s: 10, t: "3.5s", d: "2.1s" },
+  { left: "50%", top: "6%", s: 8, t: "4.1s", d: "1.1s" }
+];
+
 function scrollToId(id, reducedMotion) {
   const el = document.getElementById(id);
   if (el) el.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
@@ -173,6 +181,17 @@ export default function App() {
                       <span className="gold-rivet" style={{ top: 8, right: 8 }} aria-hidden="true" />
                       <span className="gold-rivet" style={{ bottom: 8, left: 8 }} aria-hidden="true" />
                       <span className="gold-rivet" style={{ bottom: 8, right: 8 }} aria-hidden="true" />
+                      <span className="gold-scanline" style={{ animationDelay: `${label.length * 0.3}s` }} aria-hidden="true" />
+                      {GOLD_SPARKS.map((sp, i) => (
+                        <span
+                          key={i}
+                          className="gold-spark"
+                          aria-hidden="true"
+                          style={{ left: sp.left, top: sp.top, "--s": `${sp.s}px`, "--t": sp.t, "--d": sp.d }}
+                        >
+                          ✦
+                        </span>
+                      ))}
                       <span className="gold-numeral">{n}</span>
                       <span className="font-fell text-[10px] sm:text-[11px] tracking-[0.15em] uppercase stat-label">{label}</span>
                     </div>
