@@ -20,7 +20,7 @@ export default function BrassCompassLoader({ reducedMotion, onDone }) {
       aria-label="Loading the museum"
     >
       <CompassRose className="w-28 h-28" />
-      <p className="kicker text-center">Department of Zoology · Est. MDCCCLIX</p>
+      <p className="kicker text-center">R.L.S. Institute, Belagavi · Department of Zoology</p>
       <p className="display text-2xl tracking-[0.22em] engraved-text text-center">The Zoological Museum</p>
       <p className="font-serif italic text-brass-light/70 text-sm">Unlocking the cabinets…</p>
     </div>

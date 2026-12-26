@@ -3,8 +3,10 @@
 An immersive Victorian England (1850–1900) zoology museum web application built with
 React, Vite, Tailwind CSS, GSAP, Framer Motion and Three.js. Mahogany and dark oak
 cabinets, engraved brass, aged parchment, candlelight, floating dust and original
-hand-drawn engravings frame a faithful transcription of the college department's two
-PDF specimen inventories.
+hand-drawn engravings frame a faithful transcription of the departmental specimen
+inventories of the **Department of Zoology, K.L.E. Society's Raja Lakhamagouda
+Science Institute (Autonomous), Belagavi, Karnataka, India** ( institute est. 1935;
+Zoology department est. 1958 — https://rlsinstitute.edu.in/zoology/ ).
 
 ## Run the website
 

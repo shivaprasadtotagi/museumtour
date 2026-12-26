@@ -53,6 +53,9 @@ export default function SignboardNav({
             <span className="font-serif italic text-[12px] text-[#efe0bc]/94 block leading-tight">
               A Journey Through the Wonders of Life
             </span>
+            <span className="font-fell text-[9px] tracking-[0.16em] text-[#d8b96a] uppercase block leading-tight mt-0.5">
+              K.L.E.'s R.L.S. Institute · Belagavi
+            </span>
           </span>
         </button>
 

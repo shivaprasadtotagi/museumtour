@@ -130,7 +130,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
           <div className="flex justify-center mb-3">
             <span className="holo-chip"><span className="holo-dot" /> Archive Online · Est. 1850</span>
           </div>
-          <p className="kicker mb-4">Department of Zoology · Cabinet of Natural History</p>
+          <p className="kicker mb-4">Department of Zoology · K.L.E. Society's R.L.S. Institute, Belagavi</p>
           <div className="entrance-nameplate nameplate px-5 py-4 md:px-10 md:py-6">
             <div className="flex items-center justify-center gap-3 text-[#5a3618] text-xs md:text-sm">❖ <span>ESTABLISHED FOR THE STUDY OF ANIMAL LIFE</span> ❖</div>
             <h1 className="display text-2xl sm:text-4xl md:text-5xl font-bold mt-2 mb-1">THE ZOOLOGICAL MUSEUM</h1>

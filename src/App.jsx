@@ -6,6 +6,7 @@ import { ArrowDown, Landmark, Search, Compass, Printer, ExternalLink } from "luc
 import { MUSEUM_DATA } from "./data/catalogue.js";
 import { PROFILES } from "./data/profiles.js";
 import { NAV_ITEMS } from "./data/exhibits.js";
+import { COLLEGE } from "./data/college.js";
 import { useReducedMotion } from "./lib/useReducedMotion.js";
 import { museumAudio } from "./lib/audio.js";
 import BrassCompassLoader from "./components/BrassCompassLoader.jsx";
@@ -145,11 +146,12 @@ export default function App() {
                 <div className="flex justify-center mb-3">
                   <span className="holo-chip"><span className="holo-dot" /> Digital Cabinet · Live Archive</span>
                 </div>
-                <p className="kicker mb-4">Department of Zoology · Cabinet of Natural History</p>
+                <p className="kicker mb-4">Department of Zoology · {COLLEGE.shortName}, Belagavi</p>
                 <div className="nameplate inline-block px-6 py-3 sm:px-10 sm:py-4">
                   <p className="font-fell text-[10px] sm:text-xs tracking-[0.24em] text-[#4a2c14]">❖ ESTABLISHED FOR THE STUDY OF ANIMAL LIFE ❖</p>
                   <h1 className="display text-2xl sm:text-5xl md:text-6xl font-semibold mt-1">THE ZOOLOGICAL MUSEUM</h1>
                   <p className="font-serif italic text-base sm:text-xl text-[#4a2c14]">A Journey Through the Wonders of Life</p>
+                  <p className="font-fell text-[10px] sm:text-[11px] tracking-[0.22em] text-[#5a3618] mt-2">ZOOLOGY DEPARTMENT · EST. {COLLEGE.departmentEstablished}</p>
                 </div>
 
                 <div className="hero-whale mt-6 -mb-4 opacity-85">
@@ -259,6 +261,9 @@ export default function App() {
               <div className="absolute inset-0 amber-glow pointer-events-none" />
               <div className="relative max-w-5xl mx-auto px-4 sm:px-8">
                 <div className="text-center mb-9">
+                  <div className="flex justify-center mb-3">
+                    <span className="holo-chip"><span className="holo-dot" /> {COLLEGE.shortName} · Belagavi</span>
+                  </div>
                   <p className="kicker">Curatorial Notice &amp; Sources</p>
                   <h2 className="section-title engraved-text mt-2">About the Museum</h2>
                   <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
@@ -269,7 +274,7 @@ export default function App() {
                   <div className="space-y-4 font-serif text-[16px] text-[#2c1e13] leading-relaxed">
                     <h3 className="display text-2xl text-[#8c2f22]">The Departmental Cabinet</h3>
                     <p>
-                      This digital museum preserves and interprets the zoological teaching collection of a college Department of Zoology. The backbone of the collection is two departmental inventories: a consolidated 22-division species list of {MUSEUM_DATA.specimens.length} names, together with combined cabinet and anatomical preparation lists.
+                      This digital museum is a Victorian-styled interpretation of the zoological teaching collection of the <strong>{COLLEGE.department}</strong>, {COLLEGE.fullName}, {COLLEGE.location}. The backbone of the collection is two departmental inventories: a consolidated 22-division species list of {MUSEUM_DATA.specimens.length} names, together with combined cabinet and anatomical preparation lists.
                     </p>
                     <p>
                       Original spellings, genus-only labels, duplicate jars and uncertain readings are retained faithfully in the jar register and catalogue. Scientific profiles have been written for representative specimens to support undergraduate and postgraduate study; where a jar bears only a departmental label without a species determination, the information panel explicitly offers division-level context rather than asserting an identification.
@@ -294,14 +299,70 @@ export default function App() {
                     <p className="font-fell text-[10px] tracking-[0.2em] text-[#8a672f] text-center">NATURAL HISTORY<br />DEPARTMENTAL CABINET</p>
                   </div>
                 </div>
+
+                {/* Institutional record from the official college website */}
+                <div className="parchment brass-frame p-6 sm:p-10 mt-7">
+                  <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#b79b74] pb-4">
+                    <div>
+                      <p className="kicker !text-[#8a672f]">Institutional Record</p>
+                      <h3 className="display text-2xl text-[#7a2418] mt-1">{COLLEGE.fullName}</h3>
+                      <p className="font-serif italic text-[15px] text-[#4a2c14] mt-1">{COLLEGE.department} · {COLLEGE.location}</p>
+                    </div>
+                    <div className="flex gap-2">
+                      {[[COLLEGE.established, "Institute Est."], [COLLEGE.departmentEstablished, "Zoology Est."]].map(([n, label]) => (
+                        <div key={label} className="gold-plaque !py-2 !px-4 min-w-[100px]">
+                          <span className="gold-numeral !text-2xl">{n}</span>
+                          <span className="font-fell text-[9px] tracking-[0.14em] uppercase text-[#f6e4ba]">{label}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-6 mt-5 font-serif text-[15px] text-[#2c1e13] leading-relaxed">
+                    <div className="space-y-3">
+                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">The Institute</h4>
+                      <p>
+                        An autonomous institution run by the {COLLEGE.society} in Belagavi, established in {COLLEGE.established} and named after {COLLEGE.namedAfter}. It was inaugurated by {COLLEGE.inauguratedBy}, is {COLLEGE.accreditation}, and holds the vision “{COLLEGE.vision}”.
+                      </p>
+                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase pt-2">Department of Zoology</h4>
+                      <p>
+                        Founded in {COLLEGE.departmentEstablished}, the department imparts education in zoology as a basic and applied science, with skill-based undergraduate programmes and an emphasis on resource conservation and love for nature. Teaching uses enquiry-based and project-based learning.
+                      </p>
+                      <p><strong>Programmes:</strong> {COLLEGE.programmes.join(" · ")}.</p>
+                      <p><strong>Research:</strong> {COLLEGE.researchAreas}</p>
+                      <p><strong>Faculty:</strong> {COLLEGE.faculty.map((f) => `${f.name} (${f.role})`).join("; ")}.</p>
+                    </div>
+                    <div className="space-y-3">
+                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Fieldwork &amp; Outreach</h4>
+                      <ul className="list-disc pl-5 space-y-1.5">
+                        {COLLEGE.activities.map((a) => <li key={a}>{a}</li>)}
+                      </ul>
+                      <p><strong>Collaboration:</strong> {COLLEGE.collaboration}</p>
+                      <div className="border-t border-[#b79b74] pt-3">
+                        <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Official Sources &amp; Contact</h4>
+                        <div className="flex flex-wrap gap-2 mt-2">
+                          <a href={COLLEGE.links.home} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> College Website</a>
+                          <a href={COLLEGE.links.zoology} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> Zoology Department</a>
+                          <a href={COLLEGE.links.museums} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> Campus Museums</a>
+                        </div>
+                        <p className="text-[14px] mt-2">{COLLEGE.location} · {COLLEGE.contact.phones.join(" / ")}</p>
+                        <p className="text-[14px]">{COLLEGE.contact.emails.join(" · ")}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </section>
           </main>
 
           <footer className="wood-dark border-t-2 border-[#8a672f] py-8 text-center no-print">
             <p className="display text-lg engraved-text tracking-[0.16em]">THE ZOOLOGICAL MUSEUM</p>
-            <p className="font-serif italic text-sm text-[#e8cf99]/65 mt-1">A Journey Through the Wonders of Life</p>
-            <p className="font-fell text-[10px] tracking-[0.16em] text-[#c9a35b]/60 mt-3">
+            <p className="font-serif italic text-sm text-[#f0e1bd]/90 mt-1">A Journey Through the Wonders of Life</p>
+            <p className="font-fell text-[11px] tracking-[0.12em] text-[#ecdba8] mt-3">
+              {COLLEGE.department} · <a href={COLLEGE.links.home} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#f3d88a]">{COLLEGE.fullName}</a>
+            </p>
+            <p className="font-serif text-[13px] text-[#e8cf99]/75 mt-1">{COLLEGE.location}</p>
+            <p className="font-fell text-[10px] tracking-[0.16em] text-[#c9a35b]/75 mt-3">
               ❖ {MUSEUM_DATA.specimens.length} SPECIMEN NAMES · {MUSEUM_DATA.groups.length} DIVISIONS · {MUSEUM_DATA.preparations.length} ANATOMICAL PREPARATIONS ❖
             </p>
           </footer>
