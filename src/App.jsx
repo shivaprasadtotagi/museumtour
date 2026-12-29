@@ -323,16 +323,11 @@ export default function App() {
                       </p>
                       <p><strong>Programmes:</strong> {COLLEGE.programmes.join(" · ")}.</p>
                       <p><strong>Research:</strong> {COLLEGE.researchAreas}</p>
-                      <p><strong>Faculty:</strong> {COLLEGE.faculty.map((f) => `${f.name} (${f.role})`).join("; ")}.</p>
+                      <p><strong>Collaboration:</strong> {COLLEGE.collaboration}</p>
                     </div>
                     <div className="space-y-3">
-                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Fieldwork &amp; Outreach</h4>
-                      <ul className="list-disc pl-5 space-y-1.5">
-                        {COLLEGE.activities.map((a) => <li key={a}>{a}</li>)}
-                      </ul>
-                      <p><strong>Collaboration:</strong> {COLLEGE.collaboration}</p>
+                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Official Sources &amp; Contact</h4>
                       <div className="border-t border-[#b79b74] pt-3">
-                        <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Official Sources &amp; Contact</h4>
                         <div className="flex flex-wrap gap-2 mt-2">
                           <a href={COLLEGE.links.home} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> College Website</a>
                           <a href={COLLEGE.links.zoology} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> Zoology Department</a>

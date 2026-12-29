@@ -28,22 +28,6 @@ export const COLLEGE = {
     "B.Sc. Zoology & Botany",
     "B.Sc. Zoology & Biotechnology"
   ],
-  faculty: [
-    { name: "Miss. G. R. Deshpande", role: "Head of Department & Assistant Professor (M.Sc., KSET)" },
-    { name: "Miss. Stella Sunil Dsouza", role: "Assistant Professor (M.Sc.)" }
-  ],
-  departmentAims: [
-    "Impart quality education in Zoology as a basic science and its applied branches",
-    "Offer skill-based programmes and encourage self-employment in applied zoology",
-    "Inculcate the spirit of resource conservation and love for nature",
-    "Use enquiry-based and project-based learning to develop critical thinking and teamwork"
-  ],
   researchAreas: "Diversity of animal life, from cellular and molecular biology to whole-organism studies, combining analytical research and experimental laboratory components.",
-  activities: [
-    "World Wildlife Week celebrations each October by the Zoological Association",
-    "Annual blood group detection camp for freshers",
-    "Study tours to Bondla Wildlife Sanctuary (Goa), Mahadai Wildlife Sanctuary (Goa), Nehru Zoological Park and CCMB (Hyderabad), and Sindhudurg (Maharashtra)",
-    "National and international seminars, webinars and in-house student seminars"
-  ],
   collaboration: "MoU with Jeevan Diagnostics Centre, Belagavi, for laboratory diagnostic techniques."
 };

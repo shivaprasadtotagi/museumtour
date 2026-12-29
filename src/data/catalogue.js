@@ -226,7 +226,7 @@ export const MUSEUM_DATA = (function () {
       id: "gastropoda",
       numeral: "XI",
       title: "Mollusca — Gastropoda",
-      heading: "UNIVALVE SHELLS & SEA SLUGS",
+      heading: "UNIVALVE GASTROPODS & SEA SLUGS",
       plate: "mollusc",
       description:
         "Cowries, cones, olives, whelks and nudibranchs; a favourite cabinet of the curious.",
