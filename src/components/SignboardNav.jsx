@@ -45,7 +45,7 @@ export default function SignboardNav({
           className="flex items-center gap-2.5 shrink-0 text-left"
           aria-label="Return to Museum Entrance"
         >
-          <span className="nameplate w-9 h-9 flex items-center justify-center text-base font-bold">Z</span>
+          <img src="/museum-logo.png" alt="The Zoological Museum crest" className="w-11 h-11 object-contain shrink-0 drop-shadow-[0_2px_6px_rgba(0,0,0,.55)]" />
           <span className="hidden sm:block">
             <span className="display text-sm md:text-base tracking-[0.16em] engraved-text block leading-tight">
               THE ZOOLOGICAL MUSEUM

@@ -18,3 +18,5 @@ scripts/_inspect_halls.py
 
 # User-supplied source images in workspace root
 /zoology-museum.*
+
+/museum-logo.png
