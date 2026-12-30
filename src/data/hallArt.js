@@ -4,12 +4,12 @@
    photographs of this college department's physical cabinets. */
 export const HALL_ART = {
   "grand-hall": {
-    "src": "hall-art/grand-hall-indian.svg",
-    "title": "Indian Court of Natural History (original illustration)",
-    "caption": "Indian miniature–style museum court with arched alcoves and native fauna — elephant, Bengal tiger, peafowl, chital deer, hornbill and cobra",
-    "artist": "Original illustration created for this project",
-    "license": "Project original (educational illustration)",
-    "sourceUrl": ""
+    "src": "hall-art/grand-hall-zoology.jpg",
+    "title": "Interior view - Grant Museum of Zoology - DSC00237.jpg",
+    "caption": "Interior of the Grant Museum of Zoology, London — zoological display cabinets and preserved specimen collections",
+    "artist": "Daderot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_view_-_Grant_Museum_of_Zoology_-_DSC00237.jpg"
   },
   "whale-hall": {
     "src": "hall-art/whale-hall.jpg",

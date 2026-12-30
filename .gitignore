@@ -9,3 +9,6 @@ scripts/_check_photos.mjs
 scripts/_probe_*.py
 scripts/_inspect_halls.py
 .vite/
+
+# Unrelated local project folders
+/sahana b dy/
