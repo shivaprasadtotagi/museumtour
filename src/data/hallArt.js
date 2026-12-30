@@ -30,7 +30,7 @@ export const HALL_ART = {
   "darwins-study": {
     "src": "hall-art/darwins-study.jpg",
     "title": "Interior of Charles Darwin study Wellcome M0003078.jpg",
-    "caption": "Charles Darwin's study at Down House, Kent — bookshelves and windows",
+    "caption": "Charles Darwin's study at Down House, Kent — bookcases and windows",
     "artist": "Wellcome Collection / Wikimedia Commons",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Charles_Darwin_study_Wellcome_M0003078.jpg"

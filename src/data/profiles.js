@@ -335,7 +335,7 @@ export const PROFILES = {
     scientificName: "Scoliodon laticaudus Müller & Henle, 1838",
     taxonomy: "Domain Eukarya · Kingdom Animalia · Phylum Chordata · Class Chondrichthyes · Order Carcharhiniformes · Family Carcharhinidae",
     labelNote: "Genus-level jar label; original notes include 'Dogfish shark' and 'Tiger shark'.",
-    habitat: "Coastal waters, estuaries and shallow continental shelves.",
+    habitat: "Coastal waters, estuaries and shallow continental margins.",
     distribution: "Indo-West Pacific from East Africa through India and Southeast Asia to Australia.",
     morphology: "Slender, laterally compressed body, heterocercal caudal fin, five pairs of gill slits, cartilaginous skeleton and placoid scales.",
     adaptations: "Electroreception via ampullae of Lorenzini detects prey bioelectric fields; replaceable rows of serrated teeth; spiral valve increases intestinal absorptive area; buoyancy aided by a large oily liver.",

@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { motion } from "framer-motion";
-import { Search, X, LayoutGrid, List, FlaskConical, Archive, ScrollText } from "lucide-react";
+import { Search, X, LayoutGrid, List, FlaskConical, Archive, ScrollText, Volume2 } from "lucide-react";
 import { MUSEUM_DATA } from "../data/catalogue.js";
 import { INVERTEBRATE_GROUPS, VERTEBRATE_GROUPS } from "../data/exhibits.js";
 import { getProfile, PROFILES } from "../data/profiles.js";
@@ -8,6 +8,7 @@ import Illustration from "./Illustration.jsx";
 import CollectionIndexGallery from "./CollectionIndexGallery.jsx";
 import { SPECIMEN_PHOTOS } from "../data/specimenPhotos.js";
 import { STUDY_PLATES } from "../data/studyPlates.js";
+import { BIRD_SOUNDS } from "../data/birdSounds.js";
 
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
@@ -18,6 +19,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
   const [letter, setLetter] = useState("");
   const [view, setView] = useState("plaques");
   const [onlyProfiles, setOnlyProfiles] = useState(false);
+  const [onlyBirdCalls, setOnlyBirdCalls] = useState(false);
   const [visibleCount, setVisibleCount] = useState(72);
 
   const toggleGroup = (id) => {
@@ -33,7 +35,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
   };
 
   const reset = () => {
-    setQuery(""); setHallFilter("all"); setActiveGroups([]); setLetter(""); setOnlyProfiles(false); setVisibleCount(72);
+    setQuery(""); setHallFilter("all"); setActiveGroups([]); setLetter(""); setOnlyProfiles(false); setOnlyBirdCalls(false); setVisibleCount(72);
   };
 
   const results = useMemo(() => {
@@ -42,13 +44,14 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
       if (activeGroups.length && !activeGroups.includes(s.groupId)) return false;
       if (letter && s.name.toUpperCase().replace(/^[^A-Z]/, "")[0] !== letter) return false;
       if (onlyProfiles && !getProfile(s.name)) return false;
+      if (onlyBirdCalls && !BIRD_SOUNDS[s.accession]) return false;
       if (q) {
         const hay = `${s.name} ${s.groupTitle} ${s.accession} ${s.note}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [query, activeGroups, letter, onlyProfiles]);
+  }, [query, activeGroups, letter, onlyProfiles, onlyBirdCalls]);
 
 
   return (
@@ -99,6 +102,14 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
               title="Show only specimens with a full written scientific profile"
             >
               <ScrollText size={14} /> Full Profiles ({Object.keys(PROFILES).length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setOnlyBirdCalls(!onlyBirdCalls)}
+              className={`brass-btn !text-[11px] !px-3 ${onlyBirdCalls ? "!bg-[#8a5a31]" : ""}`}
+              title="Show only Aves labels with a freely licensed bird call recording"
+            >
+              <Volume2 size={14} /> Bird Calls ({Object.keys(BIRD_SOUNDS).length})
             </button>
             <div className="flex border border-[var(--brass-deep)]">
               <button type="button" onClick={() => setView("plaques")} className={`brass-btn !border-0 !py-2 !px-3 ${view === "plaques" ? "!bg-[#8a5a31]" : ""}`} aria-label="Plaque view"><LayoutGrid size={15} /></button>
@@ -179,7 +190,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between font-fell text-[9px] tracking-[0.16em] text-[#5a3a12] mb-1">
                       <span>{s.accession}</span>
-                      <span>{SPECIMEN_PHOTOS[s.accession] ? "✦ PHOTO" : STUDY_PLATES[s.accession] ? "✦ STUDY PLATE" : getProfile(s.name) ? "✦ PROFILE" : "LABEL"}</span>
+                      <span>{SPECIMEN_PHOTOS[s.accession] ? "✦ PHOTO" : STUDY_PLATES[s.accession] ? "✦ STUDY PLATE" : getProfile(s.name) ? "✦ PROFILE" : "LABEL"}{BIRD_SOUNDS[s.accession] ? " · ♪ CALL" : ""}</span>
                     </div>
                     <p className="font-serif italic font-semibold text-[18px] text-[#24160d] group-hover:text-[#7a2418] leading-snug">{s.name}</p>
                     <p className="font-fell text-[9px] tracking-[0.12em] text-[#3d2a18] mt-1 truncate uppercase">{s.groupTitle}</p>

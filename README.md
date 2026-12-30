@@ -123,16 +123,20 @@ src/components/               Rooms, navigation, panels, 3D schematic, ambience
 src/data/specimenPhotos.js    Photo records with artist, licence and source credits
 src/data/hallArt.js           Hall artwork records with credits
 src/data/studyPlates.js       Original study plates for unconfirmed labels
+src/data/birdSounds.js        Freely licensed bird calls mapped to Aves labels
+src/data/college.js           Verified institutional and department information
 public/specimen-photos/       Locally stored, freely licensed specimen photographs
 public/hall-art/              Verified, credited museum-hall context photographs
 public/study-plates/          Generated curatorial study plates (SVG)
+public/bird-sounds/           Locally stored, credited bird call recordings (WAV)
+public/collection-index/      Project-supplied R.L.S. Institute museum visualization
 scripts/                      Photo sourcing, hall art & plate generation scripts
 classic-edition/              Preserved standalone HTML/CSS/JS edition
 ```
 
 ## Editing the collection
 
-- Add or correct labels in `src/data/catalogue.js` (`groups`, `shelves`, `preparations`).
+- Add or correct labels in `src/data/catalogue.js` (`groups` and accessioned `specimens`, plus `preparations`).
   `items` are plain strings, or `{ name, note }` objects for label annotations.
 - Add scientific profiles in `src/data/profiles.js` and map aliases there.
 - Update rooms, journals, quizzes, glossary or study notes in `src/data/exhibits.js`.

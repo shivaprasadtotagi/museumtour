@@ -1,10 +1,11 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Search, ChevronLeft, ChevronRight, ScrollText, Microscope, BookOpen, Shield, Sparkles, Globe2, Dna, Leaf, Printer, Camera, Image, Feather } from "lucide-react";
+import { X, Search, ChevronLeft, ChevronRight, ScrollText, Microscope, BookOpen, Shield, Sparkles, Globe2, Dna, Leaf, Printer, Camera, Image, Feather, Volume2, Square } from "lucide-react";
 import Illustration from "./Illustration.jsx";
 import PhotoPlate from "./PhotoPlate.jsx";
 import { SPECIMEN_PHOTOS } from "../data/specimenPhotos.js";
 import { STUDY_PLATES } from "../data/studyPlates.js";
+import { BIRD_SOUNDS } from "../data/birdSounds.js";
 import { resolveSpecimenInfo } from "../lib/specimenInfo.js";
 import { museumAudio } from "../lib/audio.js";
 
@@ -23,6 +24,56 @@ function photoCaption(photo, labelName) {
     default:
       return `Representative photograph of ${photo.wikiTitle} for cabinet label “${labelName}”.`;
   }
+}
+
+function BirdSoundCard({ sound }) {
+  const audioRef = useRef(null);
+  const [playing, setPlaying] = useState(false);
+
+  useEffect(() => {
+    return () => audioRef.current?.pause();
+  }, []);
+  useEffect(() => {
+    setPlaying(false);
+    audioRef.current?.pause();
+  }, [sound.src]);
+
+  const toggle = () => {
+    const a = audioRef.current;
+    if (!a) return;
+    if (playing) { a.pause(); setPlaying(false); }
+    else { a.play().then(() => setPlaying(true)).catch(() => setPlaying(false)); }
+  };
+
+  return (
+    <div className="mt-4 border border-[#b79b74] p-4" style={{ background: "rgba(255,250,236,.5)" }}>
+      <p className="kicker !text-[#5a3a12] flex items-center gap-2"><Volume2 size={14} /> Bird Call · {sound.label}</p>
+      <p className="font-serif italic text-[14px] text-[#7a2418] mt-1">{sound.scientific}</p>
+      {sound.note && <p className="font-serif text-[12px] text-[#5a3a12] mt-1">✦ {sound.note}</p>}
+      <div className="flex flex-wrap items-center gap-2 mt-2">
+        <button type="button" onClick={toggle} className="parchment-btn !py-1.5 !px-3 !text-[11px]">
+          {playing ? <Square size={12} /> : <Volume2 size={13} />} {playing ? "Stop Call" : "Play Call"}
+        </button>
+        <audio
+          ref={audioRef}
+          src={sound.src}
+          preload="none"
+          controls
+          onPlay={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+          onEnded={() => setPlaying(false)}
+          className="h-9 flex-1 min-w-[150px]"
+        />
+      </div>
+      <p className="font-serif text-[11px] text-[#5a3a12] mt-2 leading-snug">
+        Recording: {sound.artist} ·{" "}
+        <a href={sound.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#7a2418]">
+          {sound.license}, via Wikimedia Commons
+        </a>{" "}
+        · Reference field recording, not a sound from a departmental specimen.
+      </p>
+    </div>
+  );
 }
 
 function Field({ icon: Icon, label, children }) {
@@ -196,6 +247,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                   </dl>
                   {info.curatorNote && <p className="font-serif italic text-[13px] text-[#7a2418] mt-3">✎ {info.curatorNote}</p>}
                 </div>
+                {BIRD_SOUNDS[specimen.accession] && <BirdSoundCard sound={BIRD_SOUNDS[specimen.accession]} />}
               </div>
 
               {/* Right: full scientific profile */}

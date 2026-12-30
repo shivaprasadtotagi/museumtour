@@ -327,7 +327,7 @@ export const MUSEUM_DATA = (function () {
       heading: "AMPHIOXUS & SEA SQUIRTS",
       plate: "chordate",
       description:
-        "The lancelet and the tunicates, including the transparent pelagic Salpa shelved with the Reptilia.",
+        "The lancelet and the tunicates, including the transparent pelagic Salpa catalogued with the Reptilia.",
       items: ["Amphioxus", "Herdmania", "Salpa"]
     },
     {
