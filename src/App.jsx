@@ -49,13 +49,13 @@ export default function App() {
   /* Scroll-spy for engraved signboard */
   useEffect(() => {
     if (!entered) return;
-    const ids = [...NAV_ITEMS.map((n) => n.id), "fossils"];
+    const ids = NAV_ITEMS.map((n) => n.id);
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio);
         if (visible[0]) {
           const id = visible[0].target.id;
-          setActiveSection(id === "fossils" ? "galleries" : id);
+          setActiveSection(id);
         }
       },
       { rootMargin: "-18% 0px -60% 0px", threshold: [0, 0.15, 0.4] }

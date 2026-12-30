@@ -26,7 +26,6 @@ export const ROOMS = [
   { id: "invertebrates", numeral: "I", title: "Hall of Invertebrates", subtitle: "The Unchromate Multitude", plate: "medusa", accent: "#9fc5bc", description: "From cellular sponges to the jointed legions of arthropods, the invertebrate halls preserve the longest chapter of animal history." },
   { id: "vertebrates", numeral: "II", title: "Hall of Vertebrates", subtitle: "Backboned Lineages · Craniata", plate: "fish", accent: "#d9b476", description: "Fishes, amphibians, reptiles, birds and mammals displayed alongside skeletal and anatomical preparations." },
   { id: "evolution", numeral: "III", title: "Gallery of Evolution", subtitle: "Descent with Modification", plate: "chordate", accent: "#c5a46a", description: "Lamarck, Darwin, Wallace, de Vries and the Modern Synthesis — with interactive trees and selection simulations." },
-  { id: "fossils", numeral: "IV", title: "Fossil Chamber", subtitle: "Records in Stone", plate: "ammonite", accent: "#b9a07b", description: "Ammonites, trilobites and the deep chronology of geological time, excavated layer by layer." },
   { id: "laboratory", numeral: "V", title: "Comparative Anatomy Laboratory", subtitle: "Structure & Homology", plate: "frog", accent: "#b79b74", description: "Toggle skeletal, circulatory, digestive and nervous layers across representative vertebrate plans." },
   { id: "darwin", numeral: "VI", title: "Darwin's Study", subtitle: "H.M.S. Beagle, 1831–1836", plate: "bird", accent: "#c99d65", description: "An antique desk, leather journals, handwritten notes and the voyage chart that reshaped natural history." }
 ];
@@ -127,28 +126,6 @@ export const BRANCHING_TREE = {
     }
   ]
 };
-
-export const GEOLOGICAL_SCALE = [
-  { name: "Precambrian", range: "4.54 – 541 Ma", label: "Origin of life; earliest multicellular eukaryotes and Ediacaran fauna", fossils: ["Stromatolites", "Ediacaran fronds"], color: "#6d5c49" },
-  { name: "Cambrian", range: "541 – 485 Ma", label: "Cambrian explosion of animal phyla; trilobites dominate", fossils: ["Trilobites", "Anomalocaris"], color: "#7c6b53" },
-  { name: "Ordovician", range: "485 – 443 Ma", label: "First vertebrates (jawless fish); great marine diversification", fossils: ["Orthocone nautiloids", "Graptolites"], color: "#8a7759" },
-  { name: "Silurian", range: "443 – 419 Ma", label: "Jawed fishes; first vascular plants and terrestrial arthropods", fossils: ["Placoderms", "Eurypterids"], color: "#8a7d5c" },
-  { name: "Devonian", range: "419 – 359 Ma", label: "Age of Fishes; first tetrapods and early ammonoids", fossils: ["Ammonoids", "Tiktaalik", "Trilobites"], color: "#94835d" },
-  { name: "Carboniferous", range: "359 – 299 Ma", label: "Coal forests; giant insects; amniote egg evolves", fossils: ["Meganeura", "Crinoids"], color: "#59705a" },
-  { name: "Permian", range: "299 – 252 Ma", label: "Synapsids and reptiles; ends in the greatest mass extinction", fossils: ["Dimetrodon", "Productid brachiopods"], color: "#9a6b53" },
-  { name: "Triassic", range: "252 – 201 Ma", label: "Recovery; first dinosaurs, mammals and modern corals", fossils: ["Ammonites", "Early dinosaurs"], color: "#a8754d" },
-  { name: "Jurassic", range: "201 – 145 Ma", label: "Dinosaur dominance; first birds and abundant ammonites", fossils: ["Ammonites", "Archaeopteryx", "Belemnites"], color: "#5c7770" },
-  { name: "Cretaceous", range: "145 – 66 Ma", label: "Flowering plants; large reptiles; K–Pg extinction", fossils: ["Ammonites", "Trilobite last lineages", "Dinosaur becomes"], color: "#6a7c63" },
-  { name: "Cenozoic", range: "66 Ma – Present", label: "Mammalian and avian radiation; herbaceous angiosperms; hominins", fossils: ["Foraminifera", "Mammalian faunas"], color: "#87745c" }
-];
-
-export const FOSSIL_SPECIMENS = [
-  { name: "Ammonite", scientific: "Ammonoidea", age: "Devonian – Cretaceous", era: "Mesozoic (abundant)", plate: "ammonite", note: "Extinct cephalopods with chambered, coiled forms; index fossils for Mesozoic marine correlation. ridged sutures distinguish ammonites from nautiloids." },
-  { name: "Trilobite", scientific: "Trilobita", age: "Cambrian – Permian", era: "Palaeozoic", plate: "crustacean", note: "Arthropods with a three-lobed calcitic exoskeleton; among the most informative early Palaeozoic index fossils, preserving detailed compound eyes." },
-  { name: "Dinosaur (Becomes / Femur)", scientific: "Dinosauria", age: "Triassic – Cretaceous (non-avian)", era: "Mesozoic", plate: "reptile", note: "Archosaurian reptiles with erect limb posture; avian dinosaurs survive today as birds. Hollow, pneumatic bones are frequently preserved." },
-  { name: "Nautiloid", scientific: "Nautiloidea", age: "Ordovician – Present", era: "Palaeozoic to Recent", plate: "ammonite", note: "Chambered cephalopods with simple sutures; Nautilus is a living relic lineage, providing a model for ammonoid buoyancy." },
-  { name: "Crinoid", scientific: "Crinoidea", age: "Ordovician – Present", era: "Palaeozoic (abundant)", plate: "echinoderm", note: "Sea lilies with articulated stalk and calyx; stem ossicles form extensive Palaeozoic 'crinoid limestones'." }
-];
 
 export const COMPARATIVE_ANATOMY = {
   species: [
@@ -361,10 +338,9 @@ export const GUIDED_TOUR = [
   { stop: 3, target: "room-invertebrates", title: "Hall of Invertebrates", text: "Open a wooden drawer to reveal sponges, jellyfish, insects and molluscs. Compare the radial symmetry of Cnidaria with the bilateral plan of Arthropoda." },
   { stop: 4, target: "room-vertebrates", title: "Hall of Vertebrates", text: "Follow the backboned lineage from cartilaginous fishes through amphibians and reptiles to birds and mammals." },
   { stop: 5, target: "evolution", title: "Gallery of Evolution", text: "Walk the timeline from Lamarck through Darwin and Wallace to the Modern Synthesis, then test natural selection in the simulation." },
-  { stop: 6, target: "fossils", title: "Fossil Chamber", text: "Excavate a fossil and explore the geological time scale — deep time made tangible through ammonites and trilobites." },
-  { stop: 7, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
-  { stop: 8, target: "darwin", title: "Darwin's Study", text: "Turn the pages of the leather journals and trace the Beagle's voyage across the chart." },
-  { stop: 9, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
+  { stop: 6, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
+  { stop: 7, target: "darwin", title: "Darwin's Study", text: "Turn the pages of the leather journals and trace the Beagle's voyage across the chart." },
+  { stop: 8, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
 ];
 
 export const STUDY_NOTE_SECTIONS = [

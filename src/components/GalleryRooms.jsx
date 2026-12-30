@@ -1,12 +1,11 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Search, Sparkles, Pickaxe, Layers, ArrowRight } from "lucide-react";
+import { ChevronDown, Search, ArrowRight } from "lucide-react";
 import { MUSEUM_DATA } from "../data/catalogue.js";
-import { INVERTEBRATE_GROUPS, VERTEBRATE_GROUPS, GEOLOGICAL_SCALE, FOSSIL_SPECIMENS } from "../data/exhibits.js";
+import { INVERTEBRATE_GROUPS, VERTEBRATE_GROUPS } from "../data/exhibits.js";
 import Illustration from "./Illustration.jsx";
 import HallArtwork from "./HallArtwork.jsx";
 import { HALL_ART } from "../data/hallArt.js";
-import { Ammonite, Trilobite } from "./ScientificIllustrations.jsx";
 import { museumAudio } from "../lib/audio.js";
 
 export function CabinetDrawer({ group, index, onSelect }) {
@@ -132,9 +131,6 @@ function VertebrateSkeletonStrip() {
 
 export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion }) {
   const [activeRoom, setActiveRoom] = useState("invertebrates");
-  const [selectedEra, setSelectedEra] = useState(5);
-  const [digDepth, setDigDepth] = useState(0);
-  const [fossilFound, setFossilFound] = useState(false);
 
   const groups = activeRoom === "invertebrates"
     ? INVERTEBRATE_GROUPS.map((id) => MUSEUM_DATA.groups.find((g) => g.id === id)).filter(Boolean)
@@ -150,13 +146,13 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
           <div className="flex justify-center mb-3">
             <span className="holo-chip"><span className="holo-dot" /> Six Halls · Digital Exhibition</span>
           </div>
-          <p className="kicker">Exhibition Rooms I – VI</p>
+          <p className="kicker">Exhibition Galleries</p>
           <h2 className="section-title engraved-text mt-2">Explore the Galleries</h2>
           <div className="flex items-center justify-center gap-3 mt-3 text-[#c9a35b]">
             <span className="h-px w-20 bg-[#8a672f]" /><span>❦</span><span className="h-px w-20 bg-[#8a672f]" />
           </div>
           <p className="font-serif italic text-[#f5ebce] max-w-2xl mx-auto mt-4 text-lg">
-            Six chambers arranged as a nineteenth-century cabinet of natural history: open a drawer, lift a glass lid, and follow the evidence of descent with modification.
+            Exhibition chambers arranged as a nineteenth-century cabinet of natural history: open a drawer, lift a glass lid, and follow the evidence of descent with modification.
           </p>
           <HallArtwork art={HALL_ART["grand-hall"]} height="h-48 sm:h-72" className="mt-7" />
         </div>
@@ -251,105 +247,6 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
           </div>
         </div>
 
-        {/* Fossil Chamber */}
-        <div id="fossils" className="brass-frame wood-dark p-5 sm:p-8 relative overflow-hidden">
-          <div className="absolute inset-0 amber-glow pointer-events-none" />
-          <div className="relative">
-            <div className="text-center mb-8">
-              <p className="kicker">Room IV · Records in Stone</p>
-              <h3 className="section-title engraved-text mt-1">The Fossil Chamber</h3>
-              <p className="font-serif italic text-[#f5ebce] max-w-2xl mx-auto mt-2">
-                Deep time read through index fossils. Select a geological period to see its characteristic life, or carefully excavate the strata below.
-              </p>
-              <HallArtwork art={HALL_ART["fossil-chamber"]} height="h-36 sm:h-48" className="mt-5" />
-            </div>
-
-            <div className="grid lg:grid-cols-[1.25fr_0.75fr] gap-8">
-              <div>
-                <p className="kicker mb-3"><Layers size={14} className="inline mr-1" /> Geological Time Scale · Ma (millions of years ago)</p>
-                <div className="flex gap-1 overflow-x-auto pb-2" role="tablist" aria-label="Geological periods">
-                  {GEOLOGICAL_SCALE.map((era, i) => (
-                    <button
-                      key={era.name}
-                      type="button"
-                      role="tab"
-                      aria-selected={selectedEra === i}
-                      onClick={() => setSelectedEra(i)}
-                      title={`${era.name}: ${era.range}`}
-                      className="relative shrink-0 w-14 md:w-16 h-24 transition-all focus-visible:outline-2"
-                      style={{
-                        background: era.color,
-                        opacity: selectedEra === i ? 1 : 0.55,
-                        border: selectedEra === i ? "2px solid var(--brass-light)" : "1px solid rgba(201,163,91,.45)",
-                        transform: selectedEra === i ? "translateY(-5px)" : "none"
-                      }}
-                    >
-                      <span className="absolute bottom-1 inset-x-0 font-fell text-[7px] tracking-wider text-[#faf2df] text-center leading-tight">
-                        {era.name}
-                      </span>
-                    </button>
-                  ))}
-                </div>
-                <div className="parchment mt-4 p-5 brass-frame">
-                  <p className="kicker !text-[#5a3a12]">{GEOLOGICAL_SCALE[selectedEra].range}</p>
-                  <h4 className="display text-2xl text-[#24160d] mt-1">{GEOLOGICAL_SCALE[selectedEra].name}</h4>
-                  <p className="font-serif text-[17px] text-[#2a1a10] mt-2">{GEOLOGICAL_SCALE[selectedEra].label}</p>
-                  <p className="font-fell text-[11px] tracking-[0.16em] text-[#5a3a12] mt-3">
-                    INDEX FOSSILS: {GEOLOGICAL_SCALE[selectedEra].fossils.join(" · ")}
-                  </p>
-                </div>
-
-                <div className="grid sm:grid-cols-3 gap-3 mt-5">
-                  {FOSSIL_SPECIMENS.slice(0, 3).map((f) => (
-                    <div key={f.name} className="glass-case p-3 parchment !border-[#8a672f]">
-                      <div className="h-24 flex items-center justify-center">
-                        {f.name === "Trilobite" ? <Trilobite className="h-24" /> : f.name === "Ammonite" ? <Ammonite className="h-24" /> : <Illustration plate="reptile" className="h-24" />}
-                      </div>
-                      <h5 className="display text-sm text-[#24160d] text-center mt-1">{f.name}</h5>
-                      <p className="font-serif italic text-xs text-[#3d2a18] text-center">{f.scientific}</p>
-                      <p className="font-serif text-[13px] text-[#2a1a10] mt-2 leading-snug">{f.note}</p>
-                      <p className="font-fell text-[9px] tracking-[0.14em] text-[#5a3a12] mt-2">{f.age}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Excavation animation */}
-              <div className="glass-case p-4 sm:p-5 flex flex-col items-center justify-between">
-                <div className="text-center">
-                  <p className="kicker"> excavation tray · demonstration</p>
-                  <h4 className="display text-lg engraved-text mt-1">Uncover the Stratum</h4>
-                </div>
-                <div className="relative w-full h-64 my-4 overflow-hidden" style={{ background: "#1a100a", border: "1px solid var(--brass-deep)" }}>
-                  <div className="absolute inset-x-0 bottom-0 transition-all duration-700" style={{ height: `${Math.max(0, 100 - digDepth * 25)}%`, background: "repeating-linear-gradient(0deg,#6e4b2c 0 22px,#5a3b22 22px 26px,#7d5633 26px 48px,#4a2f1b 48px 52px)", borderTop: "2px solid #c9a35b" }} />
-                  <div className={`absolute inset-0 flex items-center justify-center transition-all duration-700 ${fossilFound ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}>
-                    <Ammonite className="h-40 drop-shadow-[0_0_18px_rgba(243,184,92,.5)]" />
-                  </div>
-                  {!fossilFound && digDepth > 0 && (
-                    <div className="absolute inset-x-0 top-1/2 text-center font-serif italic text-sm text-[#f5ebce]">
-                      {digDepth === 1 ? "Loosen the upper soil…" : digDepth === 2 ? "Brushing away shale…" : "A chambered whorl appears…"}
-                    </div>
-                  )}
-                </div>
-                <button
-                  type="button"
-                  onClick={() => {
-                    museumAudio.playPageTurn();
-                    if (digDepth >= 3) { setDigDepth(0); setFossilFound(false); }
-                    else if (digDepth === 2) { setDigDepth(3); setFossilFound(true); }
-                    else setDigDepth(digDepth + 1);
-                  }}
-                  className="brass-btn w-full"
-                >
-                  <Pickaxe size={16} /> {fossilFound ? "Reset Excavation" : `Brush Stratum ${Math.min(digDepth + 1, 4)} of 4`}
-                </button>
-                <p className="font-serif italic text-xs text-[#f7efd8] text-center mt-3">
-                  Ammonoids were marine cephalopods whose chambered forms provide fine-scale Mesozoic index fossils.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
       <div className="room-divider mt-12" />
     </section>

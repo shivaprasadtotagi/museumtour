@@ -35,12 +35,4 @@ export const HALL_ART = {
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Charles_Darwin_study_Wellcome_M0003078.jpg"
   },
-  "fossil-chamber": {
-    "src": "hall-art/fossil-chamber.jpg",
-    "title": "Collection of fossils.JPG",
-    "caption": "Cabinet display of fossil specimens",
-    "artist": "Vitavia",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collection_of_fossils.JPG"
-  }
 };
