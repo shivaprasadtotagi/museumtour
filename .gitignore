@@ -15,3 +15,6 @@ scripts/_inspect_halls.py
 
 # User-supplied source image in workspace root
 /pasted-image-*
+
+# User-supplied source images in workspace root
+/zoology-museum.*

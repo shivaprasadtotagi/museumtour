@@ -5,8 +5,7 @@ import { MUSEUM_DATA } from "../data/catalogue.js";
 import { INVERTEBRATE_GROUPS, VERTEBRATE_GROUPS } from "../data/exhibits.js";
 import { getProfile, PROFILES } from "../data/profiles.js";
 import Illustration from "./Illustration.jsx";
-import HallArtwork from "./HallArtwork.jsx";
-import { HALL_ART } from "../data/hallArt.js";
+import CollectionIndexGallery from "./CollectionIndexGallery.jsx";
 import { SPECIMEN_PHOTOS } from "../data/specimenPhotos.js";
 import { STUDY_PLATES } from "../data/studyPlates.js";
 
@@ -68,7 +67,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
           <p className="font-serif italic text-[#f5ebce] max-w-2xl mx-auto mt-4 text-lg">
             Every name transcribed from the departmental inventories, with accession numbers and illustrated scientific profiles. Select any label to open its parchment record.
           </p>
-          <HallArtwork art={HALL_ART["specimen-jars"]} height="h-40 sm:h-52" className="mt-7" />
+          <CollectionIndexGallery />
         </div>
 
         {/* Search & filter console */}
