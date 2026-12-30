@@ -12,3 +12,6 @@ scripts/_inspect_halls.py
 
 # Unrelated local project folders
 /sahana b dy/
+
+# User-supplied source image in workspace root
+/pasted-image-*

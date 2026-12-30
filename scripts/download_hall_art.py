@@ -15,9 +15,9 @@ ROOT = base.ROOT
 IMG_DIR = ROOT / "public" / "hall-art"
 OUT_FILE = ROOT / "src" / "data" / "hallArt.js"
 
+# Note: "grand-hall" uses a project-supplied illustration at
+# public/hall-art/grand-hall-user.jpg and is maintained by hand in hallArt.js.
 FILES = {
-    "grand-hall": ("File:Interior view - Grant Museum of Zoology - DSC00237.jpg",
-                   "Interior of the Grant Museum of Zoology, London — zoological display cabinets and preserved specimen collections"),
     "whale-hall": ("File:Central Hall.JPG",
                    "Hintze Hall at the Natural History Museum, London, with the suspended blue whale skeleton"),
     "specimen-jars": ("File:2013 Naturkunde-Museum Biodiversitaet 00 anagoria.JPG",

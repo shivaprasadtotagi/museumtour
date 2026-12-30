@@ -4,12 +4,12 @@
    photographs of this college department's physical cabinets. */
 export const HALL_ART = {
   "grand-hall": {
-    "src": "hall-art/grand-hall-zoology.jpg",
-    "title": "Interior view - Grant Museum of Zoology - DSC00237.jpg",
-    "caption": "Interior of the Grant Museum of Zoology, London — zoological display cabinets and preserved specimen collections",
-    "artist": "Daderot",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_view_-_Grant_Museum_of_Zoology_-_DSC00237.jpg"
+    "src": "hall-art/grand-hall-user.jpg",
+    "title": "Zoological Museum Interior (project-supplied illustration)",
+    "caption": "Illustrative zoology museum interior with preserved specimen jars, taxonomic cabinets and skeletal displays",
+    "artist": "Project-supplied artwork",
+    "license": "Educational illustration — not a photograph of R.L.S. Institute cabinets",
+    "sourceUrl": ""
   },
   "whale-hall": {
     "src": "hall-art/whale-hall.jpg",
