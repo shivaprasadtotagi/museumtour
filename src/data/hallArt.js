@@ -5,10 +5,10 @@
 export const HALL_ART = {
   "grand-hall": {
     "src": "hall-art/grand-hall-user.jpg",
-    "title": "Zoological Museum Interior (project-supplied illustration)",
-    "caption": "Illustrative zoology museum interior with preserved specimen jars, taxonomic cabinets and skeletal displays",
-    "artist": "Project-supplied artwork",
-    "license": "Educational illustration — not a photograph of R.L.S. Institute cabinets",
+    "title": "R.L.S. Institute Zoology Museum — AI-generated interior visualization",
+    "caption": "AI-generated visualization of the R.L.S. Institute Zoology Museum — preserved specimen jars, taxonomic cabinets and skeletal displays",
+    "artist": "Project-supplied AI-generated image",
+    "license": "AI-generated depiction of the R.L.S. Institute museum (not a documentary photograph)",
     "sourceUrl": ""
   },
   "whale-hall": {
