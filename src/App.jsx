@@ -245,8 +245,8 @@ export default function App() {
               onJumpToCollection={() => jump("collection")}
               reducedMotion={reducedMotion}
             />
-            <EndoskeletonCabinets reducedMotion={reducedMotion} />
             <CollectionRoom onOpenSpecimen={setSelectedSpecimen} selectedSpecimen={selectedSpecimen} />
+            <EndoskeletonCabinets reducedMotion={reducedMotion} />
             <EvolutionGallery reducedMotion={reducedMotion} />
             <ComparativeLab reducedMotion={reducedMotion} />
             <AquariumSection />
