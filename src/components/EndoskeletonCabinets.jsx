@@ -136,11 +136,11 @@ export default function EndoskeletonCabinets({ reducedMotion }) {
 
           <figure className="brass-frame overflow-hidden bg-[#180b06] mt-6 max-w-4xl mx-auto">
             <div className="scan-overlay" aria-hidden="true" />
-            <img src="collection-index/zoology-museum.jpg" alt="AI-generated visualization of the R.L.S. Institute Zoology Museum with skeletons and bison skull"
+            <img src="endoskeleton/endoskeleton-banner.jpg" alt="Endoskeleton — Department of Zoology: cabinets of skulls, skeletons and the bison skull display"
                  loading="lazy" decoding="async" className="w-full h-auto block" />
             <figcaption className="px-3 py-2 bg-[#2a140d] border-t border-[#8a672f]/60 font-serif text-[12px] text-[#f5ebce]">
-              <span className="italic">AI-generated visualization of the R.L.S. Institute Zoology Museum — endoskeleton and skull displays</span>
-              <span className="text-[#c9a35b]/90"> · Project-supplied AI-generated image (not a documentary photograph)</span>
+              <span className="italic">Endoskeleton · Department of Zoology — cabinets of skeletons, skulls and the bison skull display</span>
+              <span className="text-[#c9a35b]/90"> · AI-generated museum visualization (not a documentary photograph)</span>
             </figcaption>
           </figure>
 
