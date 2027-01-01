@@ -108,7 +108,6 @@ a { color: inherit; text-decoration: none; }
     inset 0 0 22px rgba(120, 220, 255, 0.05),
     0 10px 32px rgba(0, 0, 0, 0.48),
     0 0 14px rgba(243, 184, 92, 0.08);
-  backdrop-filter: saturate(1.02);
 }
 .wood-frame {
   border: 8px solid var(--oak);
@@ -244,7 +243,7 @@ a { color: inherit; text-decoration: none; }
     radial-gradient(ellipse 60% 35% at 50% 100%, rgba(243,184,92,0.07), transparent 70%);
 }
 .grain {
-  pointer-events:none; position:fixed; inset:0; z-index:11; opacity:.16; mix-blend-mode:overlay;
+  pointer-events:none; position:fixed; inset:0; z-index:11; opacity:.10;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
 }
 
@@ -262,9 +261,7 @@ a { color: inherit; text-decoration: none; }
   background-size: 64px 64px;
   -webkit-mask-image: radial-gradient(ellipse 92% 82% at 50% 40%, #000 25%, transparent 100%);
   mask-image: radial-gradient(ellipse 92% 82% at 50% 40%, #000 25%, transparent 100%);
-  animation: gridDrift 28s linear infinite;
 }
-@keyframes railFlow { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
 .holo-rail {
   position: absolute;
   left: 0;
@@ -272,9 +269,7 @@ a { color: inherit; text-decoration: none; }
   bottom: -2px;
   height: 2px;
   background: linear-gradient(90deg, transparent, #f3b85c 20%, #7cf5d4 38%, #fff0bd 50%, #7cf5d4 62%, #f3b85c 80%, transparent);
-  background-size: 200% auto;
   box-shadow: 0 0 12px rgba(243, 184, 92, 0.7), 0 0 20px rgba(124, 245, 212, 0.3);
-  animation: railFlow 7s linear infinite;
   pointer-events: none;
 }
 .holo-chip {
@@ -301,7 +296,6 @@ a { color: inherit; text-decoration: none; }
   border-radius: 50%;
   background: #7cf5d4;
   box-shadow: 0 0 8px #7cf5d4, 0 0 14px rgba(124, 245, 212, 0.7);
-  animation: dotPulse 2.4s ease-in-out infinite;
 }
 @keyframes scanDown {
   0% { transform: translateY(-110%); opacity: 0; }
@@ -345,7 +339,7 @@ a { color: inherit; text-decoration: none; }
 @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
 .float-y { animation: floatY 7s ease-in-out infinite; }
 @keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
-.marquee-track { display:flex; width:max-content; animation: marquee 42s linear infinite; }
+.marquee-track { display:flex; width:max-content; animation: marquee 42s linear infinite; will-change: transform; }
 .marquee-track:hover { animation-play-state: paused; }
 .exhibit-card { transition: transform .35s ease, box-shadow .35s ease, filter .35s ease; }
 .exhibit-card:hover { transform: translateY(-6px) rotate(-.15deg); box-shadow: 0 18px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(243,184,92,.28); filter: saturate(1.03); }

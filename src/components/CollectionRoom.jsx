@@ -1,5 +1,4 @@
 import React, { useMemo, useState } from "react";
-import { motion } from "framer-motion";
 import { Search, X, LayoutGrid, List, FlaskConical, Archive, ScrollText, Volume2 } from "lucide-react";
 import { MUSEUM_DATA } from "../data/catalogue.js";
 import { INVERTEBRATE_GROUPS, VERTEBRATE_GROUPS } from "../data/exhibits.js";
@@ -163,13 +162,10 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
           </div>
         ) : view === "plaques" ? (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
-            {results.slice(0, visibleCount).map((s, idx) => (
-              <motion.button
+            {results.slice(0, visibleCount).map((s) => (
+              <button
                 key={s.accession}
                 type="button"
-                initial={idx < 12 ? { opacity: 0, y: 10 } : false}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.32, delay: Math.min(idx, 12) * 0.018, ease: [0.22, 1, 0.36, 1] }}
                 onClick={() => onOpenSpecimen(s)}
                 className={`parchment text-left px-4 py-3 brass-frame exhibit-card glow-frame hover:!shadow-[0_0_30px_rgba(243,184,92,.38)] hover:-translate-y-[3px] transition-all duration-300 ease-out group ${
                   selectedSpecimen?.accession === s.accession ? "ring-2 ring-[#8c2f22]" : ""
@@ -196,7 +192,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                     <p className="font-fell text-[9px] tracking-[0.12em] text-[#3d2a18] mt-1 truncate uppercase">{s.groupTitle}</p>
                   </div>
                 </div>
-              </motion.button>
+              </button>
             ))}
           </div>
         ) : (

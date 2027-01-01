@@ -135,7 +135,7 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
           exit={{ opacity: 0 }}
           transition={{ duration: reducedMotion ? 0 : 0.25 }}
         >
-          <div className="absolute inset-0 bg-black/75 backdrop-blur-[2px]" onClick={onClose} />
+          <div className="absolute inset-0 bg-black/80" onClick={onClose} />
           <motion.div
             role="dialog"
             aria-modal="true"

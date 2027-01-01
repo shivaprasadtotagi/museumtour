@@ -135,7 +135,6 @@ export default function EndoskeletonCabinets({ reducedMotion }) {
           </p>
 
           <figure className="brass-frame overflow-hidden bg-[#180b06] mt-6 max-w-4xl mx-auto">
-            <div className="scan-overlay" aria-hidden="true" />
             <img src="endoskeleton/endoskeleton-banner.jpg" alt="Endoskeleton — Department of Zoology: cabinets of skulls, skeletons and the bison skull display"
                  loading="lazy" decoding="async" className="w-full h-auto block" />
             <figcaption className="px-3 py-2 bg-[#2a140d] border-t border-[#8a672f]/60 font-serif text-[12px] text-[#f5ebce]">

@@ -4,7 +4,7 @@ import { CompassRose } from "./ScientificIllustrations.jsx";
 export default function BrassCompassLoader({ reducedMotion, onDone }) {
   const [gone, setGone] = useState(false);
   useEffect(() => {
-    const t = setTimeout(() => setGone(true), reducedMotion ? 150 : 1650);
+    const t = setTimeout(() => setGone(true), reducedMotion ? 100 : 900);
     return () => clearTimeout(t);
   }, [reducedMotion]);
   useEffect(() => {

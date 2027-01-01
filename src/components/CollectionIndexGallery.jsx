@@ -5,7 +5,6 @@ export default function CollectionIndexGallery() {
   const item = COLLECTION_INDEX_FRONT;
   return (
     <figure className="brass-frame overflow-hidden bg-[#180b06] mt-7" aria-label="Specimen index front display">
-      <div className="scan-overlay" aria-hidden="true" />
       <img
         src={item.src}
         alt={`${item.title} — ${item.caption}`}

@@ -8,7 +8,7 @@ function seeded(i, salt) {
 
 export default function AmbientLayer({ reducedMotion, professorMode }) {
   const motes = useMemo(() =>
-    Array.from({ length: professorMode ? 14 : 34 }, (_, i) => ({
+    Array.from({ length: professorMode ? 8 : 16 }, (_, i) => ({
       id: i,
       left: `${seeded(i, 1) * 100}%`,
       top: `${90 + seeded(i, 2) * 20}%`,

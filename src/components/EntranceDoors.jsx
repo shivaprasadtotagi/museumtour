@@ -50,8 +50,8 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
     setEntering(true);
     if (soundOn) {
       museumAudio.setMuted(false);
-      museumAudio.playDoorCreak(2.8);
-      museumAudio.playFootsteps(7, 0.36);
+      museumAudio.playDoorCreak(1.6);
+      museumAudio.playFootsteps(4, 0.25);
     }
     if (reducedMotion) {
       finish();
@@ -61,11 +61,11 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
       onComplete: finish,
       defaults: { ease: "power2.inOut" }
     });
-    tl.to(uiRef.current, { opacity: 0, y: -20, duration: 0.55 })
-      .to(leftRef.current, { rotateY: -112, xPercent: -6, duration: 2.3 }, 0.2)
-      .to(rightRef.current, { rotateY: 112, xPercent: 6, duration: 2.3 }, 0.2)
-      .to(hallRef.current, { scale: 1.18, duration: 2.6, ease: "power1.inOut" }, 0.15)
-      .to(rootRef.current, { opacity: 0, duration: 0.6 }, 2.35);
+    tl.to(uiRef.current, { opacity: 0, y: -16, duration: 0.35 })
+      .to(leftRef.current, { rotateY: -112, xPercent: -6, duration: 1.45 }, 0.1)
+      .to(rightRef.current, { rotateY: 112, xPercent: 6, duration: 1.45 }, 0.1)
+      .to(hallRef.current, { scale: 1.18, duration: 1.65, ease: "power1.inOut" }, 0.1)
+      .to(rootRef.current, { opacity: 0, duration: 0.4 }, 1.4);
   };
 
   return (
