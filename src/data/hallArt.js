@@ -27,12 +27,4 @@ export const HALL_ART = {
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Naturkunde-Museum_Biodiversitaet_00_anagoria.JPG"
   },
-  "darwins-study": {
-    "src": "hall-art/darwins-study.jpg",
-    "title": "Interior of Charles Darwin study Wellcome M0003078.jpg",
-    "caption": "Charles Darwin's study at Down House, Kent — bookcases and windows",
-    "artist": "Wellcome Collection / Wikimedia Commons",
-    "license": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Charles_Darwin_study_Wellcome_M0003078.jpg"
-  },
 };

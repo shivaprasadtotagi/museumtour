@@ -22,8 +22,6 @@ FILES = {
                    "Hintze Hall at the Natural History Museum, London, with the suspended blue whale skeleton"),
     "specimen-jars": ("File:2013 Naturkunde-Museum Biodiversitaet 00 anagoria.JPG",
                       "Rows of preserved biodiversity specimens in museum glass jars"),
-    "darwins-study": ("File:Interior of Charles Darwin study Wellcome M0003078.jpg",
-                      "Charles Darwin's study at Down House, Kent — bookshelves and windows"),
 }
 
 

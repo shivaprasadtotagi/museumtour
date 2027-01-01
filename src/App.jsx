@@ -20,7 +20,8 @@ import CollectionRoom from "./components/CollectionRoom.jsx";
 import SpecimenPanel from "./components/SpecimenPanel.jsx";
 import EvolutionGallery from "./components/EvolutionGallery.jsx";
 import ComparativeLab from "./components/ComparativeLab.jsx";
-import DarwinStudy from "./components/DarwinStudy.jsx";
+import AquariumSection from "./components/AquariumSection.jsx";
+import GeologicalClock from "./components/GeologicalClock.jsx";
 import StudentResources from "./components/StudentResources.jsx";
 
 const GOLD_SPARKS = [
@@ -202,7 +203,7 @@ export default function App() {
                   {[
                     ["Observe", "Study verified specimen photographs, hand-drawn plates, and cabinet labels."],
                     ["Compare", "Move from invertebrates to vertebrates and trace form, function, and adaptation."],
-                    ["Discover", "Enter Darwin's study, evolution gallery, and interactive laboratory demonstrations."]
+                    ["Discover", "Visit the aquarium, endoskeleton cabinets, evolution gallery and interactive laboratory demonstrations."]
                   ].map(([title, text], i) => (
                     <div key={title} className="glass-label px-4 py-4 glow-frame">
                       <p className="font-fell text-[11px] tracking-[0.2em] text-[#6d4a1a]">0{i+1} / {title.toUpperCase()}</p>
@@ -248,7 +249,8 @@ export default function App() {
             <CollectionRoom onOpenSpecimen={setSelectedSpecimen} selectedSpecimen={selectedSpecimen} />
             <EvolutionGallery reducedMotion={reducedMotion} />
             <ComparativeLab reducedMotion={reducedMotion} />
-            <DarwinStudy reducedMotion={reducedMotion} />
+            <AquariumSection />
+            <GeologicalClock reducedMotion={reducedMotion} />
             <StudentResources onStartTour={jump} professorMode={professorMode} setProfessorMode={setProfessorMode} />
 
             {/* About the Museum */}

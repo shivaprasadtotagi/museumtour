@@ -141,7 +141,7 @@ export default function EntranceDoors({ onEnter, reducedMotion, soundOn, setSoun
               <span>✦</span> Enter the Museum <span>✦</span>
             </button>
             <p className="font-serif italic text-[#f7efd8] text-sm">
-              Step inside to explore six exhibition halls, 392 specimens &amp; Darwin's study
+              Step inside to explore the galleries, aquarium, endoskeleton cabinets &amp; 392 specimen names
             </p>
           </div>
           <div className="mt-7 flex items-center justify-center gap-5 text-xs font-fell tracking-widest">

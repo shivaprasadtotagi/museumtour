@@ -8,7 +8,8 @@ export const NAV_ITEMS = [
   { id: "collection", label: "Specimen Collection" },
   { id: "evolution", label: "Evolution" },
   { id: "laboratory", label: "Virtual Laboratory" },
-  { id: "darwin", label: "Darwin's Study" },
+  { id: "aquarium", label: "Aquarium" },
+  { id: "geo-clock", label: "Geological Clock" },
   { id: "resources", label: "Student Resources" },
   { id: "about", label: "About the Museum" }
 ];
@@ -27,7 +28,8 @@ export const ROOMS = [
   { id: "vertebrates", numeral: "II", title: "Hall of Vertebrates", subtitle: "Backboned Lineages · Craniata", plate: "fish", accent: "#d9b476", description: "Fishes, amphibians, reptiles, birds and mammals displayed alongside skeletal and anatomical preparations." },
   { id: "evolution", numeral: "III", title: "Gallery of Evolution", subtitle: "Descent with Modification", plate: "chordate", accent: "#c5a46a", description: "Lamarck, Darwin, Wallace, de Vries and the Modern Synthesis — with interactive trees and selection simulations." },
   { id: "laboratory", numeral: "V", title: "Comparative Anatomy Laboratory", subtitle: "Structure & Homology", plate: "frog", accent: "#b79b74", description: "Toggle skeletal, circulatory, digestive and nervous layers across representative vertebrate plans." },
-  { id: "darwin", numeral: "VI", title: "Darwin's Study", subtitle: "H.M.S. Beagle, 1831–1836", plate: "bird", accent: "#c99d65", description: "An antique desk, leather journals, handwritten notes and the voyage chart that reshaped natural history." }
+  { id: "aquarium", numeral: "VI", title: "Museum Aquarium", subtitle: "Freshwater & Marine Life", plate: "fish", accent: "#4fb3a1", description: "Small college aquarium selection alongside marine and reef tanks drawn from the departmental catalogue." },
+  { id: "geo-clock", numeral: "VII", title: "Geological Time Clock", subtitle: "Deep Time in Twelve Hours", plate: "ammonite", accent: "#c9a35b", description: "An animated clock face tracing Earth history from the Hadean–Archean to the Cenozoic." }
 ];
 
 export const EVOLUTION_TIMELINE = [
@@ -340,8 +342,9 @@ export const GUIDED_TOUR = [
   { stop: 5, target: "evolution", title: "Gallery of Evolution", text: "Walk the timeline from Lamarck through Darwin and Wallace to the Modern Synthesis, then test natural selection in the simulation." },
   { stop: 6, target: "endoskeleton", title: "Endoskeleton Cabinets", text: "Compare eight complete skeletons and twelve skulls, each paired with a whole-animal reference view." },
   { stop: 7, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
-  { stop: 8, target: "darwin", title: "Darwin's Study", text: "Turn the pages of the leather journals and trace the Beagle's voyage across the chart." },
-  { stop: 9, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
+  { stop: 8, target: "aquarium", title: "Museum Aquarium", text: "Visit the reserved college aquarium gallery, ready for the aquarium's own species list." },
+  { stop: 9, target: "geo-clock", title: "Geological Time Clock", text: "Turn the brass hand through twelve hours of deep time, from early microbial life to the Cenozoic." },
+  { stop: 10, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
 ];
 
 export const STUDY_NOTE_SECTIONS = [
