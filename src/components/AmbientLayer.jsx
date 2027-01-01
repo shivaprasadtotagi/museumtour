@@ -8,7 +8,7 @@ function seeded(i, salt) {
 
 export default function AmbientLayer({ reducedMotion, professorMode }) {
   const motes = useMemo(() =>
-    Array.from({ length: professorMode ? 8 : 16 }, (_, i) => ({
+    Array.from({ length: professorMode ? 6 : 10 }, (_, i) => ({
       id: i,
       left: `${seeded(i, 1) * 100}%`,
       top: `${90 + seeded(i, 2) * 20}%`,
@@ -21,11 +21,9 @@ export default function AmbientLayer({ reducedMotion, professorMode }) {
 
   return (
     <>
-      <div className="cyber-grid" aria-hidden="true" />
+      <div className="ambient-overlay" aria-hidden="true" />
       {reducedMotion || professorMode ? null : (
         <>
-      <div className="vignette" aria-hidden="true" />
-      <div className="grain" aria-hidden="true" />
       <div className="dust-layer" aria-hidden="true">
         {motes.map((m) => (
           <span
