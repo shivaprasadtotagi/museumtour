@@ -309,7 +309,7 @@ export const VIRTUAL_PRACTICALS = [
     title: "Practical II · Molluscan Body-Plan Morphology",
     duration: "35 min · Mollusca Cabinet",
     objective: "Distinguish gastropod, bivalve and cephalopod plans using the museum's reference specimens.",
-    procedure: [
+    steps: [
       "Orient a gastropod specimen (Pila, Cypraea, Murex, Conus): identify apex, spire, body whorl, aperture and operculum.",
       "Compare with a bivalve (Unio, Pinctada, Solen): locate umbo, hinge line, adductor scars, pallial line and the two valves.",
       "Contrast body-form changes in cephalopods (Octopus, Loligo, Sepia), where active locomotion accompanies major external modification.",

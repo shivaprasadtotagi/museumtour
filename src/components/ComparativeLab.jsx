@@ -121,7 +121,7 @@ export default function ComparativeLab({ reducedMotion }) {
               <h4 className="display text-2xl text-[#24160d] mt-1">{practical.title}</h4>
               <p className="font-serif text-[15px] text-[#3d2a18] italic mt-2">Objective: {practical.objective}</p>
               <ol className="mt-4 space-y-3">
-                {practical.steps.map((step, i) => (
+                {(practical.steps || []).map((step, i) => (
                   <li key={i} className="flex gap-3 font-serif text-[16px] text-[#24160d] leading-relaxed">
                     <span className="nameplate w-7 h-7 shrink-0 flex items-center justify-center text-[12px]">{i + 1}</span>
                     <span>{step}</span>
