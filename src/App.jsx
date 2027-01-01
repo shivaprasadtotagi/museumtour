@@ -317,7 +317,7 @@ export default function App() {
                     <div className="space-y-3">
                       <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">The Institute</h4>
                       <p>
-                        An autonomous institution run by the {COLLEGE.society} in Belagavi, established in {COLLEGE.established} and named after {COLLEGE.namedAfter}. It was inaugurated by {COLLEGE.inauguratedBy}, is {COLLEGE.accreditation}, and holds the vision “{COLLEGE.vision}”.
+                        An autonomous institution run by the {COLLEGE.society} in Belagavi, established on {COLLEGE.establishedDate} and named after {COLLEGE.namedAfter}. It was inaugurated by {COLLEGE.inauguratedBy}. Affiliated to {COLLEGE.affiliatingUniversity}, granted autonomy by the UGC from {COLLEGE.autonomySince}, recognised under UGC 2(f) and 12(B) ({COLLEGE.ugcRecognition.split(", ")[1]}), and {COLLEGE.accreditation}. The institute holds the vision “{COLLEGE.vision}”.
                       </p>
                       <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase pt-2">Department of Zoology</h4>
                       <p>
@@ -328,10 +328,21 @@ export default function App() {
                       <p><strong>Collaboration:</strong> {COLLEGE.collaboration}</p>
                     </div>
                     <div className="space-y-3">
-                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Official Sources &amp; Contact</h4>
+                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase">Institute at a Glance</h4>
+                      <dl className="space-y-1 text-[14px]">
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Status</dt><dd className="text-right">{COLLEGE.status}</dd></div>
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Affiliating University</dt><dd className="text-right">{COLLEGE.affiliatingUniversity}</dd></div>
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Autonomy (UGC)</dt><dd className="text-right">Since {COLLEGE.autonomySince.split(" (")[0]}</dd></div>
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Campus</dt><dd className="text-right">{COLLEGE.campusArea}</dd></div>
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Institution type</dt><dd className="text-right">{COLLEGE.type}</dd></div>
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Departments / Programmes</dt><dd className="text-right">{COLLEGE.stats.departments} · {COLLEGE.stats.ugProgrammes} UG, {COLLEGE.stats.pgProgrammes} PG</dd></div>
+                        <div className="flex justify-between gap-2 ledger-entry pb-1"><dt>Faculty / Students</dt><dd className="text-right">{COLLEGE.stats.faculty} · {COLLEGE.stats.students}</dd></div>
+                      </dl>
+                      <h4 className="font-fell text-[12px] tracking-[0.18em] text-[#5a3a12] uppercase pt-2">Official Sources &amp; Contact</h4>
                       <div className="border-t border-[#b79b74] pt-3">
                         <div className="flex flex-wrap gap-2 mt-2">
                           <a href={COLLEGE.links.home} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> College Website</a>
+                          <a href={COLLEGE.links.profile} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> Institute Profile</a>
                           <a href={COLLEGE.links.zoology} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> Zoology Department</a>
                           <a href={COLLEGE.links.museums} target="_blank" rel="noopener noreferrer" className="parchment-btn !text-[11px]"><ExternalLink size={13} /> Campus Museums</a>
                         </div>
