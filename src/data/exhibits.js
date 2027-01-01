@@ -338,9 +338,10 @@ export const GUIDED_TOUR = [
   { stop: 3, target: "room-invertebrates", title: "Hall of Invertebrates", text: "Open a wooden drawer to reveal sponges, jellyfish, insects and molluscs. Compare the radial symmetry of Cnidaria with the bilateral plan of Arthropoda." },
   { stop: 4, target: "room-vertebrates", title: "Hall of Vertebrates", text: "Follow the backboned lineage from cartilaginous fishes through amphibians and reptiles to birds and mammals." },
   { stop: 5, target: "evolution", title: "Gallery of Evolution", text: "Walk the timeline from Lamarck through Darwin and Wallace to the Modern Synthesis, then test natural selection in the simulation." },
-  { stop: 6, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
-  { stop: 7, target: "darwin", title: "Darwin's Study", text: "Turn the pages of the leather journals and trace the Beagle's voyage across the chart." },
-  { stop: 8, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
+  { stop: 6, target: "endoskeleton", title: "Endoskeleton Cabinets", text: "Compare eight complete skeletons and twelve skulls, each paired with a whole-animal reference view." },
+  { stop: 7, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
+  { stop: 8, target: "darwin", title: "Darwin's Study", text: "Turn the pages of the leather journals and trace the Beagle's voyage across the chart." },
+  { stop: 9, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." }
 ];
 
 export const STUDY_NOTE_SECTIONS = [

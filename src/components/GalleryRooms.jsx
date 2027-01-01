@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Search, ArrowRight } from "lucide-react";
+import { ChevronDown, Search, ArrowRight, Bone } from "lucide-react";
 import { MUSEUM_DATA } from "../data/catalogue.js";
 import { INVERTEBRATE_GROUPS, VERTEBRATE_GROUPS } from "../data/exhibits.js";
 import Illustration from "./Illustration.jsx";
@@ -241,9 +241,14 @@ export function GalleryRooms({ onOpenSpecimen, onJumpToCollection, reducedMotion
                 ? "From the cellular sponge Spongia to the armoured arthropod and the many-formed mollusc — the longest chapter of animal history."
                 : "Backboned forms displayed with skeletal preparations, including the frog arterial and digestive series and the rat digestive system."}
             </p>
-            <button type="button" onClick={onJumpToCollection} className="parchment-btn">
-              <Search size={14} /> Browse full collection
-            </button>
+            <div className="flex flex-wrap gap-2">
+              <button type="button" onClick={() => document.getElementById("endoskeleton")?.scrollIntoView({ behavior: "smooth" })} className="parchment-btn">
+                <Bone size={14} /> Endoskeleton Cabinets
+              </button>
+              <button type="button" onClick={onJumpToCollection} className="parchment-btn">
+                <Search size={14} /> Browse full collection
+              </button>
+            </div>
           </div>
         </div>
 

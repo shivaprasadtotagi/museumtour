@@ -15,6 +15,7 @@ import SignboardNav from "./components/SignboardNav.jsx";
 import AmbientLayer from "./components/AmbientLayer.jsx";
 import { WhaleSkeleton, CompassRose } from "./components/ScientificIllustrations.jsx";
 import { GalleryRooms } from "./components/GalleryRooms.jsx";
+import EndoskeletonCabinets from "./components/EndoskeletonCabinets.jsx";
 import CollectionRoom from "./components/CollectionRoom.jsx";
 import SpecimenPanel from "./components/SpecimenPanel.jsx";
 import EvolutionGallery from "./components/EvolutionGallery.jsx";
@@ -243,6 +244,7 @@ export default function App() {
               onJumpToCollection={() => jump("collection")}
               reducedMotion={reducedMotion}
             />
+            <EndoskeletonCabinets />
             <CollectionRoom onOpenSpecimen={setSelectedSpecimen} selectedSpecimen={selectedSpecimen} />
             <EvolutionGallery reducedMotion={reducedMotion} />
             <ComparativeLab reducedMotion={reducedMotion} />
