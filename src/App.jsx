@@ -102,12 +102,6 @@ export default function App() {
     setSelectedSpecimen(list[(i + delta + list.length) % list.length]);
   };
 
-  const openSpecimenByName = useCallback((name) => {
-    const found = MUSEUM_DATA.specimens.find((s) => s.name === name)
-      || MUSEUM_DATA.specimens.find((s) => s.name.toLowerCase().includes(name.toLowerCase()));
-    if (found) setSelectedSpecimen(found);
-  }, []);
-
   const onEnter = () => {
     setEntered(true);
     setTimeout(() => window.scrollTo({ top: 0, behavior: "auto" }), 30);
@@ -240,11 +234,7 @@ export default function App() {
               </div>
             </div>
 
-            <GalleryRooms
-              onOpenSpecimen={openSpecimenByName}
-              onJumpToCollection={() => jump("collection")}
-              reducedMotion={reducedMotion}
-            />
+            <GalleryRooms onJumpToCollection={() => jump("collection")} />
             <CollectionRoom onOpenSpecimen={setSelectedSpecimen} selectedSpecimen={selectedSpecimen} />
             <EndoskeletonCabinets reducedMotion={reducedMotion} />
             <EvolutionGallery reducedMotion={reducedMotion} />

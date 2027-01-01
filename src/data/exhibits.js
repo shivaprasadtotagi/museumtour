@@ -24,12 +24,12 @@ export const INVERTEBRATE_GROUPS = [
 export const VERTEBRATE_GROUPS = ["pisces", "amphibia", "reptilia", "aves", "mammalia"];
 
 export const ROOMS = [
-  { id: "invertebrates", numeral: "I", title: "Hall of Invertebrates", subtitle: "The Unchromate Multitude", plate: "medusa", accent: "#9fc5bc", description: "From cellular sponges to the jointed legions of arthropods, the invertebrate halls preserve the longest chapter of animal history." },
-  { id: "vertebrates", numeral: "II", title: "Hall of Vertebrates", subtitle: "Backboned Lineages · Craniata", plate: "fish", accent: "#d9b476", description: "Fishes, amphibians, reptiles, birds and mammals displayed alongside skeletal and anatomical preparations." },
-  { id: "evolution", numeral: "III", title: "Gallery of Evolution", subtitle: "Descent with Modification", plate: "chordate", accent: "#c5a46a", description: "Lamarck, Darwin, Wallace, de Vries and the Modern Synthesis — with interactive trees and selection simulations." },
-  { id: "laboratory", numeral: "V", title: "Comparative Anatomy Laboratory", subtitle: "Structure & Homology", plate: "frog", accent: "#b79b74", description: "Toggle skeletal, circulatory, digestive and nervous layers across representative vertebrate plans." },
-  { id: "aquarium", numeral: "VI", title: "Museum Aquarium", subtitle: "Freshwater & Marine Life", plate: "fish", accent: "#4fb3a1", description: "Small college aquarium selection alongside marine and reef tanks drawn from the departmental catalogue." },
-  { id: "geo-clock", numeral: "VII", title: "Geological Time Clock", subtitle: "Deep Time in Twelve Hours", plate: "ammonite", accent: "#c9a35b", description: "An animated clock face tracing Earth history from the Hadean–Archean to the Cenozoic." }
+  { id: "evolution", numeral: "I", title: "Gallery of Evolution", subtitle: "Descent with Modification", plate: "chordate", accent: "#c5a46a", description: "Lamarck, Darwin, Wallace, de Vries and the Modern Synthesis — with interactive trees and selection simulations." },
+  { id: "collection", numeral: "II", title: "Specimen Collection", subtitle: "Departmental Catalogue", plate: "sponge", accent: "#b79b74", description: "392 catalogued names with search, taxonomy filters, scientific profiles and bird calls." },
+  { id: "endoskeleton", numeral: "III", title: "Endoskeleton Cabinets", subtitle: "Skeletons & Skulls", plate: "fish", accent: "#d9b476", description: "Eight complete skeletons and twelve skulls in pop-up cabinet drawers." },
+  { id: "laboratory", numeral: "IV", title: "Comparative Anatomy Laboratory", subtitle: "Structure & Homology", plate: "frog", accent: "#b79b74", description: "Toggle skeletal, circulatory, digestive and nervous layers across representative vertebrate plans." },
+  { id: "aquarium", numeral: "V", title: "Museum Aquarium", subtitle: "College Collection Space", plate: "fish", accent: "#4fb3a1", description: "Reserved gallery for the college's small aquarium species list and photographs." },
+  { id: "geo-clock", numeral: "VI", title: "Geological Time Clock", subtitle: "Deep Time in Twelve Hours", plate: "ammonite", accent: "#c9a35b", description: "An animated clock face tracing Earth history from the Hadean–Archean to the Cenozoic." }
 ];
 
 export const EVOLUTION_TIMELINE = [
@@ -322,7 +322,7 @@ export const VIRTUAL_PRACTICALS = [
   {
     id: "comparative-skeleton",
     title: "Practical III · Comparative Vertebrate Skeleton",
-    duration: "40 min · Hall of Vertebrates",
+    duration: "40 min · Endoskeleton Cabinets",
     objective: "Identify homologous elements across fish, amphibian and mammalian skeletons and infer functional modification.",
     steps: [
       "Compare the pectoral girdle of Scoliodon (coracoid bar), Frog (firmisternal/arciferal) and Rat (scapula + clavicle).",
@@ -337,14 +337,12 @@ export const VIRTUAL_PRACTICALS = [
 export const GUIDED_TOUR = [
   { stop: 1, target: "entrance", title: "The Antique Doors", text: "Begin at the carved mahogany doors of the Department of Zoology. Notice the engraved brass nameplate and the warmth of the hall beyond." },
   { stop: 2, target: "galleries", title: "The Great Hall", text: "Look upward to the suspended whale skeleton — a reminder of the scale of vertebrate life — and to the illuminated glass cabinets lining the walls." },
-  { stop: 3, target: "room-invertebrates", title: "Hall of Invertebrates", text: "Open a wooden drawer to reveal sponges, jellyfish, insects and molluscs. Compare the radial symmetry of Cnidaria with the bilateral plan of Arthropoda." },
-  { stop: 4, target: "room-vertebrates", title: "Hall of Vertebrates", text: "Follow the backboned lineage from cartilaginous fishes through amphibians and reptiles to birds and mammals." },
-  { stop: 5, target: "evolution", title: "Gallery of Evolution", text: "Walk the timeline from Lamarck through Darwin and Wallace to the Modern Synthesis, then test natural selection in the simulation." },
-  { stop: 6, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." },
-  { stop: 7, target: "endoskeleton", title: "Endoskeleton Cabinets", text: "Compare eight complete skeletons and twelve skulls, each paired with a whole-animal reference view." },
-  { stop: 8, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
-  { stop: 9, target: "aquarium", title: "Museum Aquarium", text: "Visit the reserved college aquarium gallery, ready for the aquarium's own species list." },
-  { stop: 10, target: "geo-clock", title: "Geological Time Clock", text: "Turn the brass hand through twelve hours of deep time, from early microbial life to the Cenozoic." }
+  { stop: 3, target: "evolution", title: "Gallery of Evolution", text: "Walk the timeline from Lamarck through Darwin and Wallace to the Modern Synthesis, then test natural selection in the simulation." },
+  { stop: 4, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." },
+  { stop: 5, target: "endoskeleton", title: "Endoskeleton Cabinets", text: "Compare eight complete skeletons and twelve skulls, each paired with a whole-animal reference view." },
+  { stop: 6, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
+  { stop: 7, target: "aquarium", title: "Museum Aquarium", text: "Visit the reserved college aquarium gallery, ready for the aquarium's own species list." },
+  { stop: 8, target: "geo-clock", title: "Geological Time Clock", text: "Turn the brass hand through twelve hours of deep time, from early microbial life to the Cenozoic." }
 ];
 
 export const STUDY_NOTE_SECTIONS = [
