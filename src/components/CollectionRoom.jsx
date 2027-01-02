@@ -8,6 +8,7 @@ import CollectionIndexGallery from "./CollectionIndexGallery.jsx";
 import { SPECIMEN_PHOTOS } from "../data/specimenPhotos.js";
 import { STUDY_PLATES } from "../data/studyPlates.js";
 import { BIRD_SOUNDS } from "../data/birdSounds.js";
+import { MAMMAL_SOUNDS } from "../data/mammalSounds.js";
 
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
@@ -19,6 +20,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
   const [view, setView] = useState("plaques");
   const [onlyProfiles, setOnlyProfiles] = useState(false);
   const [onlyBirdCalls, setOnlyBirdCalls] = useState(false);
+  const [onlyMammalCalls, setOnlyMammalCalls] = useState(false);
   const [visibleCount, setVisibleCount] = useState(72);
 
   const toggleGroup = (id) => {
@@ -34,7 +36,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
   };
 
   const reset = () => {
-    setQuery(""); setHallFilter("all"); setActiveGroups([]); setLetter(""); setOnlyProfiles(false); setOnlyBirdCalls(false); setVisibleCount(72);
+    setQuery(""); setHallFilter("all"); setActiveGroups([]); setLetter(""); setOnlyProfiles(false); setOnlyBirdCalls(false); setOnlyMammalCalls(false); setVisibleCount(72);
   };
 
   const results = useMemo(() => {
@@ -44,13 +46,14 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
       if (letter && s.name.toUpperCase().replace(/^[^A-Z]/, "")[0] !== letter) return false;
       if (onlyProfiles && !getProfile(s.name)) return false;
       if (onlyBirdCalls && !BIRD_SOUNDS[s.accession]) return false;
+      if (onlyMammalCalls && !MAMMAL_SOUNDS[s.accession]) return false;
       if (q) {
         const hay = `${s.name} ${s.groupTitle} ${s.accession} ${s.note}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [query, activeGroups, letter, onlyProfiles, onlyBirdCalls]);
+  }, [query, activeGroups, letter, onlyProfiles, onlyBirdCalls, onlyMammalCalls]);
 
 
   return (
@@ -109,6 +112,14 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
               title="Show only Aves labels with a freely licensed bird call recording"
             >
               <Volume2 size={14} /> Bird Calls ({Object.keys(BIRD_SOUNDS).length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setOnlyMammalCalls(!onlyMammalCalls)}
+              className={`brass-btn !text-[11px] !px-3 ${onlyMammalCalls ? "!bg-[#8a5a31]" : ""}`}
+              title="Show only Mammalia labels with a freely licensed mammal call recording"
+            >
+              <Volume2 size={14} /> Mammal Calls ({Object.keys(MAMMAL_SOUNDS).length})
             </button>
             <div className="flex border border-[var(--brass-deep)]">
               <button type="button" onClick={() => setView("plaques")} className={`brass-btn !border-0 !py-2 !px-3 ${view === "plaques" ? "!bg-[#8a5a31]" : ""}`} aria-label="Plaque view"><LayoutGrid size={15} /></button>
@@ -186,7 +197,7 @@ export default function CollectionRoom({ onOpenSpecimen, selectedSpecimen }) {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between font-fell text-[9px] tracking-[0.16em] text-[#5a3a12] mb-1">
                       <span>{s.accession}</span>
-                      <span>{SPECIMEN_PHOTOS[s.accession] ? "✦ PHOTO" : STUDY_PLATES[s.accession] ? "✦ STUDY PLATE" : getProfile(s.name) ? "✦ PROFILE" : "LABEL"}{BIRD_SOUNDS[s.accession] ? " · ♪ CALL" : ""}</span>
+                      <span>{SPECIMEN_PHOTOS[s.accession] ? "✦ PHOTO" : STUDY_PLATES[s.accession] ? "✦ STUDY PLATE" : getProfile(s.name) ? "✦ PROFILE" : "LABEL"}{(BIRD_SOUNDS[s.accession] || MAMMAL_SOUNDS[s.accession]) ? " · ♪ CALL" : ""}</span>
                     </div>
                     <p className="font-serif italic font-semibold text-[18px] text-[#24160d] group-hover:text-[#7a2418] leading-snug">{s.name}</p>
                     <p className="font-fell text-[9px] tracking-[0.12em] text-[#3d2a18] mt-1 truncate uppercase">{s.groupTitle}</p>

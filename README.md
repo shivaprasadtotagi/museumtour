@@ -124,11 +124,13 @@ src/data/specimenPhotos.js    Photo records with artist, licence and source cred
 src/data/hallArt.js           Hall artwork records with credits
 src/data/studyPlates.js       Original study plates for unconfirmed labels
 src/data/birdSounds.js        Freely licensed bird calls mapped to Aves labels
+src/data/mammalSounds.js      Freely licensed mammal calls mapped to Mammalia labels
 src/data/college.js           Verified institutional and department information
 public/specimen-photos/       Locally stored, freely licensed specimen photographs
 public/hall-art/              Verified, credited museum-hall context photographs
 public/study-plates/          Generated curatorial study plates (SVG)
 public/bird-sounds/           Locally stored, credited bird call recordings (WAV)
+public/mammal-sounds/         Locally stored, credited mammal call recordings (OGG/OGA)
 public/collection-index/      Project-supplied R.L.S. Institute museum visualization
 scripts/                      Photo sourcing, hall art & plate generation scripts
 classic-edition/              Preserved standalone HTML/CSS/JS edition

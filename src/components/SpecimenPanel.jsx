@@ -6,6 +6,7 @@ import PhotoPlate from "./PhotoPlate.jsx";
 import { SPECIMEN_PHOTOS } from "../data/specimenPhotos.js";
 import { STUDY_PLATES } from "../data/studyPlates.js";
 import { BIRD_SOUNDS } from "../data/birdSounds.js";
+import { MAMMAL_SOUNDS } from "../data/mammalSounds.js";
 import { resolveSpecimenInfo } from "../lib/specimenInfo.js";
 import { museumAudio } from "../lib/audio.js";
 
@@ -26,7 +27,7 @@ function photoCaption(photo, labelName) {
   }
 }
 
-function BirdSoundCard({ sound }) {
+function AnimalSoundCard({ sound, kind }) {
   const audioRef = useRef(null);
   const [playing, setPlaying] = useState(false);
 
@@ -47,7 +48,7 @@ function BirdSoundCard({ sound }) {
 
   return (
     <div className="mt-4 border border-[#b79b74] p-4" style={{ background: "rgba(255,250,236,.5)" }}>
-      <p className="kicker !text-[#5a3a12] flex items-center gap-2"><Volume2 size={14} /> Bird Call · {sound.label}</p>
+      <p className="kicker !text-[#5a3a12] flex items-center gap-2"><Volume2 size={14} /> {kind} Call · {sound.label}</p>
       <p className="font-serif italic text-[14px] text-[#7a2418] mt-1">{sound.scientific}</p>
       {sound.note && <p className="font-serif text-[12px] text-[#5a3a12] mt-1">✦ {sound.note}</p>}
       <div className="flex flex-wrap items-center gap-2 mt-2">
@@ -247,7 +248,12 @@ export default function SpecimenPanel({ specimen, onClose, onPrev, onNext, reduc
                   </dl>
                   {info.curatorNote && <p className="font-serif italic text-[13px] text-[#7a2418] mt-3">✎ {info.curatorNote}</p>}
                 </div>
-                {BIRD_SOUNDS[specimen.accession] && <BirdSoundCard sound={BIRD_SOUNDS[specimen.accession]} />}
+                {(BIRD_SOUNDS[specimen.accession] || MAMMAL_SOUNDS[specimen.accession]) && (
+                  <AnimalSoundCard
+                    sound={BIRD_SOUNDS[specimen.accession] || MAMMAL_SOUNDS[specimen.accession]}
+                    kind={BIRD_SOUNDS[specimen.accession] ? "Bird" : "Mammal"}
+                  />
+                )}
               </div>
 
               {/* Right: full scientific profile */}
