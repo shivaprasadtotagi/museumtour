@@ -1,5 +1,7 @@
 import React from "react";
-import { Waves, Droplets, Plus } from "lucide-react";
+import { Waves, Droplets, Thermometer, Droplet, Fish, HeartHandshake } from "lucide-react";
+import { AQUARIUM_SPECIES } from "../data/aquariumSpecies.js";
+import { AQUARIUM_PHOTOS } from "../data/aquariumPhotos.js";
 
 const BUBBLES = [
   { left: "6%", size: 6, dur: "9s", delay: "0s" },
@@ -10,8 +12,6 @@ const BUBBLES = [
   { left: "76%", size: 4, dur: "14s", delay: "-9s" },
   { left: "89%", size: 6, dur: "11s", delay: "-5s" }
 ];
-
-const SLOTS = [1, 2, 3, 4, 5, 6];
 
 export default function AquariumSection() {
   return (
@@ -28,7 +28,7 @@ export default function AquariumSection() {
         <div className="text-center mb-8">
           <div className="flex justify-center mb-3">
             <span className="holo-chip" style={{ borderColor: "rgba(124,245,212,.65)" }}>
-              <span className="holo-dot" /> Digital Aquarium · College Collection
+              <span className="holo-dot" /> College Aquarium · 6 Species
             </span>
           </div>
           <p className="kicker !text-[#9de3d4] flex items-center justify-center gap-2"><Waves size={16} /> The Water Galleries</p>
@@ -37,29 +37,48 @@ export default function AquariumSection() {
             <span className="h-px w-20 bg-[#4f8f86]" /><span>❦</span><span className="h-px w-20 bg-[#4f8f86]" />
           </div>
           <p className="font-serif italic text-[#d6efe8] max-w-2xl mx-auto mt-4 text-lg">
-            A reserved gallery for the college's small aquarium. Species names, photographs and notes will be added here.
+            The college's small aquarium collection: six freshwater species with aquarist notes on temperature, water chemistry, tank provision, diet and behaviour.
+          </p>
+          <p className="font-serif text-[13px] text-[#f2dfb2] italic mt-2 max-w-2xl mx-auto">
+            ✦ Species list supplied by the department; husbandry ranges are general reference guidance, not measurements of the college's tanks. Photographs are credited species references.
           </p>
         </div>
 
-        <div className="brass-frame p-5 sm:p-8" style={{ background: "linear-gradient(180deg, rgba(15,58,62,.85), rgba(9,26,31,.95))", borderColor: "#4fb3a1" }}>
-          <div className="text-center border-b border-[#4f8f86]/50 pb-5 mb-6">
-            <h3 className="display text-2xl sm:text-3xl text-[#e6f7f0] flex items-center justify-center gap-2">
-              <Droplets size={22} /> College Aquarium · Small Collection
-            </h3>
-            <p className="font-serif italic text-[15px] text-[#b9e2d8] mt-2 max-w-2xl mx-auto">
-              Space prepared for the aquarium's own species list — no specimen entries have been pre-filled.
-            </p>
+        <div className="brass-frame p-4 sm:p-6" style={{ background: "linear-gradient(180deg, rgba(15,58,62,.85), rgba(9,26,31,.95))", borderColor: "#4fb3a1" }}>
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#4f8f86]/50 pb-4 mb-5">
+            <h3 className="display text-xl sm:text-2xl text-[#e6f7f0] flex items-center gap-2"><Droplets size={19} /> College Aquarium · Small Collection</h3>
+            <span className="font-fell text-[10px] tracking-[0.16em] text-[#9de3d4] uppercase">{AQUARIUM_SPECIES.length} STOCK SPECIES</span>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {SLOTS.map((n) => (
-              <div key={n} className="parchment brass-frame p-5 flex flex-col items-center justify-center text-center min-h-[210px]"
-                   style={{ borderStyle: "dashed", borderColor: "#8a672f" }}>
-                <span className="nameplate w-9 h-9 flex items-center justify-center text-[12px] font-bold mb-3">{String(n).padStart(2, "0")}</span>
-                <Plus size={20} className="text-[#8a672f] mb-2" />
-                <p className="font-fell text-[11px] tracking-[0.16em] text-[#5a3a12] uppercase">Aquarium Species · Slot {String(n).padStart(2, "0")}</p>
-                <p className="font-serif italic text-[13px] text-[#5a3a12] mt-1">Species name, photograph &amp; note to be added</p>
-              </div>
-            ))}
+            {AQUARIUM_SPECIES.map((sp) => {
+              const photo = AQUARIUM_PHOTOS[sp.key];
+              return (
+                <article key={sp.key} className="parchment brass-frame p-3 sm:p-4 exhibit-card">
+                  {photo && (
+                    <img src={photo.src} alt={`${sp.name} — ${photo.title}`} loading="lazy" decoding="async"
+                         className="w-full h-40 object-cover border border-[#9a7540] bg-[#cfe5e2]" />
+                  )}
+                  <h4 className="display text-xl text-[#7a2418] leading-tight mt-3">{sp.name}</h4>
+                  <p className="font-serif italic text-[14px] text-[#3d2a18]">{sp.scientific}</p>
+                  <p className="font-fell text-[9px] tracking-[0.12em] text-[#8a672f] uppercase mt-1">{sp.family} · {sp.origin}</p>
+
+                  <dl className="mt-3 space-y-1.5 text-[13px] font-serif text-[#24160d] border-t border-[#b79b74] pt-2.5">
+                    <div className="flex gap-2"><Thermometer size={13} className="shrink-0 mt-1 text-[#5a3a12]" /><span><strong>Temperature:</strong> {sp.temperature}</span></div>
+                    <div className="flex gap-2"><Droplet size={13} className="shrink-0 mt-1 text-[#5a3a12]" /><span><strong>pH:</strong> {sp.ph}</span></div>
+                    <div className="flex gap-2"><Fish size={13} className="shrink-0 mt-1 text-[#5a3a12]" /><span><strong>Tank:</strong> {sp.tank}</span></div>
+                    <div className="flex gap-2"><HeartHandshake size={13} className="shrink-0 mt-1 text-[#5a3a12]" /><span><strong>Temperament:</strong> {sp.temperament}</span></div>
+                    <div className="ledger-entry pb-1"><strong>Diet:</strong> {sp.diet}</div>
+                    <div className="ledger-entry pb-1"><strong>Adult size:</strong> {sp.size}</div>
+                  </dl>
+                  <p className="font-serif text-[12px] text-[#3d2a18] leading-snug mt-2">✦ {sp.note}</p>
+                  {photo && (
+                    <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="block font-serif text-[10px] text-[#5a3a12] underline mt-2">
+                      Photo: {photo.artist} · {photo.license}, via Wikimedia Commons
+                    </a>
+                  )}
+                </article>
+              );
+            })}
           </div>
         </div>
       </div>

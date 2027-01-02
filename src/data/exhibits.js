@@ -341,7 +341,7 @@ export const GUIDED_TOUR = [
   { stop: 4, target: "collection", title: "The Specimen Collection", text: "Search all 392 departmental names and inspect detailed scientific profiles with the magnifying glass." },
   { stop: 5, target: "endoskeleton", title: "Endoskeleton Cabinets", text: "Compare eight complete skeletons and twelve skulls, each paired with a whole-animal reference view." },
   { stop: 6, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
-  { stop: 7, target: "aquarium", title: "Museum Aquarium", text: "Visit the reserved college aquarium gallery, ready for the aquarium's own species list." },
+  { stop: 7, target: "aquarium", title: "Museum Aquarium", text: "Meet the college aquarium's six freshwater species and compare their temperature, pH, tank and diet requirements." },
   { stop: 8, target: "geo-clock", title: "Geological Time Clock", text: "Turn the brass hand through twelve hours of deep time, from early microbial life to the Cenozoic." }
 ];
 
