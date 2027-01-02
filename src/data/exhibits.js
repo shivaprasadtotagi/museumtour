@@ -10,6 +10,7 @@ export const NAV_ITEMS = [
   { id: "laboratory", label: "Virtual Laboratory" },
   { id: "aquarium", label: "Aquarium" },
   { id: "geo-clock", label: "Geological Clock" },
+  { id: "library", label: "Library" },
   { id: "resources", label: "Student Resources" },
   { id: "about", label: "About the Museum" }
 ];
@@ -29,7 +30,8 @@ export const ROOMS = [
   { id: "endoskeleton", numeral: "III", title: "Endoskeleton Cabinets", subtitle: "Skeletons & Skulls", plate: "fish", accent: "#d9b476", description: "Eight complete skeletons and twelve skulls in pop-up cabinet drawers." },
   { id: "laboratory", numeral: "IV", title: "Comparative Anatomy Laboratory", subtitle: "Structure & Homology", plate: "frog", accent: "#b79b74", description: "Toggle skeletal, circulatory, digestive and nervous layers across representative vertebrate plans." },
   { id: "aquarium", numeral: "V", title: "Museum Aquarium", subtitle: "College Collection Space", plate: "fish", accent: "#4fb3a1", description: "Reserved gallery for the college's small aquarium species list and photographs." },
-  { id: "geo-clock", numeral: "VI", title: "Geological Time Clock", subtitle: "Deep Time in Twelve Hours", plate: "ammonite", accent: "#c9a35b", description: "An animated clock face tracing Earth history from the Hadean–Archean to the Cenozoic." }
+  { id: "geo-clock", numeral: "VI", title: "Geological Time Clock", subtitle: "Deep Time in Twelve Hours", plate: "ammonite", accent: "#c9a35b", description: "An animated clock face tracing Earth history from the Hadean–Archean to the Cenozoic." },
+  { id: "library", numeral: "VII", title: "The Zoological Library", subtitle: "Departmental Bookshelf", plate: "bird", accent: "#b79b74", description: "Reserved shelf for the department's zoology books, field guides and reference volumes." }
 ];
 
 export const EVOLUTION_TIMELINE = [
@@ -342,7 +344,8 @@ export const GUIDED_TOUR = [
   { stop: 5, target: "endoskeleton", title: "Endoskeleton Cabinets", text: "Compare eight complete skeletons and twelve skulls, each paired with a whole-animal reference view." },
   { stop: 6, target: "laboratory", title: "Comparative Anatomy Laboratory", text: "Toggle skeletal, circulatory, digestive and nervous systems across fish, frog and rat to see homology in action." },
   { stop: 7, target: "aquarium", title: "Museum Aquarium", text: "Meet the college aquarium's six freshwater species and compare their temperature, pH, tank and diet requirements." },
-  { stop: 8, target: "geo-clock", title: "Geological Time Clock", text: "Turn the brass hand through twelve hours of deep time, from early microbial life to the Cenozoic." }
+  { stop: 8, target: "geo-clock", title: "Geological Time Clock", text: "Turn the brass hand through twelve hours of deep time, from early microbial life to the Cenozoic." },
+  { stop: 9, target: "library", title: "The Zoological Library", text: "Browse the reserved departmental bookshelf for zoology texts and reference volumes." }
 ];
 
 export const STUDY_NOTE_SECTIONS = [

@@ -22,6 +22,7 @@ import EvolutionGallery from "./components/EvolutionGallery.jsx";
 import ComparativeLab from "./components/ComparativeLab.jsx";
 import AquariumSection from "./components/AquariumSection.jsx";
 import GeologicalClock from "./components/GeologicalClock.jsx";
+import LibrarySection from "./components/LibrarySection.jsx";
 import StudentResources from "./components/StudentResources.jsx";
 
 const GOLD_SPARKS = [
@@ -241,6 +242,7 @@ export default function App() {
             <ComparativeLab reducedMotion={reducedMotion} />
             <AquariumSection />
             <GeologicalClock reducedMotion={reducedMotion} />
+            <LibrarySection />
             <StudentResources onStartTour={jump} professorMode={professorMode} setProfessorMode={setProfessorMode} />
 
             {/* About the Museum */}
