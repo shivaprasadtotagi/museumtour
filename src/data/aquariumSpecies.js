@@ -28,21 +28,23 @@ export const AQUARIUM_SPECIES = [
     diet: "Omnivorous: sinking catfish/pellet diets, vegetables, protein supplements",
     temperament: "Schooling and timid; thrives best in groups, but grows too large for most indoor aquaria",
     size: "Commonly exceeds 100 cm in captivity with adequate space",
-    note: "Despite the common name it is a catfish, not a shark. The college aquarium's specimen is the dark/black-coloured (normal, non-albino) form; albino strains are also sold in the trade. Rapid growth and large adult size mean a long-term rehoming or pond plan is essential."
+    diagnostic: "No barbels (whiskers) in adults — the genus name Pangasianodon means 'naked catfish'; dark grey-black back with a silvery flank stripe and forked tail.",
+    note: "Despite the common name it is a catfish, not a shark. The college aquarium's specimen is black/dark and lacks barbels, matching the adult normal (non-albino) Pangasianodon hypophthalmus; short juvenile barbels disappear with age. Rapid growth and large adult size mean a long-term rehoming or pond plan is essential."
   },
   {
-    key: "threespot-gourami",
-    name: "Blue gourami (threespot gourami)",
-    scientific: "Trichopodus trichopterus (blue colour form)",
+    key: "blue-gourami",
+    name: "Blue gourami",
+    scientific: "Trichopodus sp. (pale white-blue / powder-blue colour form)",
     family: "Osphronemidae",
-    origin: "Southeast Asia (Mekong, Chao Phraya, Malay Peninsula, Sumatra, Borneo)",
+    origin: "Southeast Asia; pale ornamental colour form bred in captivity",
     temperature: "24–28 °C",
     ph: "6.0–7.5",
     tank: "Tropical community aquarium with calm surface water and floating/shelter plants",
     diet: "Omnivorous: flakes, pellets, frozen and live foods",
     temperament: "Generally peaceful; males may show mild territoriality near a nest site",
-    size: "10–15 cm",
-    note: "A labyrinth fish (anabantoid) able to gulp atmospheric air via a supplementary breathing organ; avoids strong water currents. The blue gourami is the blue/three-spot colour form of Trichopodus trichopterus, named for the two eye spots plus the mid-body spot."
+    size: "10–15 cm (depending on exact species)",
+    diagnostic: "Pale whitish to powder-blue body; labyrinth organ lets it breathe atmospheric air at the surface.",
+    note: "The college aquarium's 'blue gourami' is a pale, almost white-blue fish. In the trade this name is used for pale forms of both the three-spot gourami (Trichopodus trichopterus) and the dwarf gourami (T. lalius); the reference photograph shows a pale powder-blue dwarf gourami, and the exact species should be confirmed from the live fish."
   },
   {
     key: "red-widow-tetra",

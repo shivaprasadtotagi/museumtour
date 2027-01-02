@@ -14,13 +14,6 @@ export const AQUARIUM_PHOTOS = {
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Pangasianodon_hypophthalmus_1.jpg"
   },
-  "threespot-gourami": {
-    "src": "aquarium/threespot-gourami.jpg",
-    "title": "Three-spot gourami in an aquarium.jpg",
-    "artist": "Philsacor",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three-spot_gourami_in_an_aquarium.jpg"
-  },
   "freshwater-angelfish": {
     "src": "aquarium/freshwater-angelfish.jpg",
     "title": "Pterophyllum scalare (freshwater angelfish) 1 (15719206915).jpg",
@@ -41,5 +34,12 @@ export const AQUARIUM_PHOTOS = {
     "artist": "Angel Ramos",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnocorymbus_ternetzi_naranja.jpg"
+  },
+  "blue-gourami": {
+    "src": "aquarium/blue-gourami.jpg",
+    "title": "Powder blue dwarf gourami.jpg",
+    "artist": "Rosieandgingerbits",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Powder_blue_dwarf_gourami.jpg"
   }
 };

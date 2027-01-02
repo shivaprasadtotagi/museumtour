@@ -70,6 +70,7 @@ export default function AquariumSection() {
                     <div className="ledger-entry pb-1"><strong>Diet:</strong> {sp.diet}</div>
                     <div className="ledger-entry pb-1"><strong>Adult size:</strong> {sp.size}</div>
                   </dl>
+                  {sp.diagnostic && <p className="font-serif text-[12px] text-[#3d2a18] leading-snug mt-2"><strong>Identification:</strong> {sp.diagnostic}</p>}
                   <p className="font-serif text-[12px] text-[#3d2a18] leading-snug mt-2">✦ {sp.note}</p>
                   {photo && (
                     <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="block font-serif text-[10px] text-[#5a3a12] underline mt-2">
