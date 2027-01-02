@@ -21,13 +21,6 @@ export const AQUARIUM_PHOTOS = {
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three-spot_gourami_in_an_aquarium.jpg"
   },
-  "glofish-tetra": {
-    "src": "aquarium/glofish-tetra.jpg",
-    "title": "NeonTetra.JPG",
-    "artist": "Corpse89",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NeonTetra.JPG"
-  },
   "freshwater-angelfish": {
     "src": "aquarium/freshwater-angelfish.jpg",
     "title": "Pterophyllum scalare (freshwater angelfish) 1 (15719206915).jpg",
@@ -41,5 +34,12 @@ export const AQUARIUM_PHOTOS = {
     "artist": "Fish-Hed",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angelfish_-_Marble_(Pterophyllum_scalare).jpg"
+  },
+  "red-widow-tetra": {
+    "src": "aquarium/red-widow-tetra.jpg",
+    "title": "Gymnocorymbus ternetzi naranja.jpg",
+    "artist": "Angel Ramos",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnocorymbus_ternetzi_naranja.jpg"
   }
 };

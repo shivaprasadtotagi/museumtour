@@ -18,7 +18,7 @@ export const AQUARIUM_SPECIES = [
   },
   {
     key: "iridescent-shark",
-    name: "Iridescent shark",
+    name: "Iridescent shark (black)",
     scientific: "Pangasianodon hypophthalmus",
     family: "Pangasiidae",
     origin: "Mekong and Chao Phraya basins, Southeast Asia",
@@ -32,8 +32,8 @@ export const AQUARIUM_SPECIES = [
   },
   {
     key: "threespot-gourami",
-    name: "Threespot gourami",
-    scientific: "Trichopodus trichopterus",
+    name: "Blue gourami (threespot gourami)",
+    scientific: "Trichopodus trichopterus (blue colour form)",
     family: "Osphronemidae",
     origin: "Southeast Asia (Mekong, Chao Phraya, Malay Peninsula, Sumatra, Borneo)",
     temperature: "24–28 °C",
@@ -42,21 +42,21 @@ export const AQUARIUM_SPECIES = [
     diet: "Omnivorous: flakes, pellets, frozen and live foods",
     temperament: "Generally peaceful; males may show mild territoriality near a nest site",
     size: "10–15 cm",
-    note: "A labyrinth fish (anabantoid) able to gulp atmospheric air via a supplementary breathing organ; avoids strong water currents. Named for the two eye spots plus the mid-body spot."
+    note: "A labyrinth fish (anabantoid) able to gulp atmospheric air via a supplementary breathing organ; avoids strong water currents. The blue gourami is the blue/three-spot colour form of Trichopodus trichopterus, named for the two eye spots plus the mid-body spot."
   },
   {
-    key: "glofish-tetra",
-    name: "GloFish tetra",
-    scientific: "Paracheirodon innesi (fluorescent colour morph)",
+    key: "red-widow-tetra",
+    name: "Red widow tetra",
+    scientific: "Gymnocorymbus ternetzi (fluorescent red colour form)",
     family: "Characidae",
-    origin: "Amazon basin species; ornamental fluorescent strain developed in captivity",
+    origin: "Paraná, Paraguay and Uruguay basins (species); fluorescent ornamental strain bred in captivity",
     temperature: "20–26 °C",
     ph: "6.0–7.5",
-    tank: "Planted tropical community aquarium; keep in schools of 6 or more",
-    diet: "Omnivorous micro-predator: small flakes, crushed pellets, frozen microfoods",
-    temperament: "Peaceful, active shoaling fish; best kept with similarly small, calm species",
-    size: "3–4 cm",
-    note: "Genetically modified neon tetra expressing a fluorescent protein; colour is intensified under blue/UV aquarium lighting. Reference image shows the wild-type neon tetra of the same species."
+    tank: "Tropical community aquarium (≥55 L) with open swimming space; keep a shoal of 8–12",
+    diet: "Omnivorous: small flakes, crushed pellets, frozen and live microfoods",
+    temperament: "Active shoaling fish; peaceful in numbers but may nip long fins if kept in small groups (avoid long-finned angelfish)",
+    size: "5–6 cm",
+    note: "A genetically modified colour form of the black widow / black skirt tetra expressing a red fluorescent protein (from the sea anemone Discosoma); colour glows under blue/UV LED lighting. Reference photo shows the orange transgenic colour form of the same species."
   },
   {
     key: "freshwater-angelfish",
