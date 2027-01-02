@@ -28,7 +28,7 @@ export const AQUARIUM_SPECIES = [
     diet: "Omnivorous: sinking catfish/pellet diets, vegetables, protein supplements",
     temperament: "Schooling and timid; thrives best in groups, but grows too large for most indoor aquaria",
     size: "Commonly exceeds 100 cm in captivity with adequate space",
-    note: "Despite the common name it is a catfish, not a shark. Rapid growth and large adult size mean a long-term rehoming or pond plan is essential."
+    note: "Despite the common name it is a catfish, not a shark. The college aquarium's specimen is the dark/black-coloured (normal, non-albino) form; albino strains are also sold in the trade. Rapid growth and large adult size mean a long-term rehoming or pond plan is essential."
   },
   {
     key: "threespot-gourami",

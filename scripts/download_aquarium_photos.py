@@ -14,7 +14,7 @@ OUT_FILE = ROOT / "src" / "data" / "aquariumPhotos.js"
 
 FILES = {
     "goldfish": "File:Carassius auratus auratus (goldfish) 2.jpg",
-    "iridescent-shark": "File:Hal - Pangasianodon hypophthalmus - 1.jpg",
+    "iridescent-shark": "File:Aquarium tropical de Pierrefitte-Nestalas 03082018 Pangasianodon hypophthalmus 1.jpg",
     "threespot-gourami": "File:Three-spot gourami in an aquarium.jpg",
     "glofish-tetra": "File:NeonTetra.JPG",
     "freshwater-angelfish": "File:Pterophyllum scalare (freshwater angelfish) 1 (15719206915).jpg",

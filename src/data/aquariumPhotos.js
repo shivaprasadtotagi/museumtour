@@ -9,10 +9,10 @@ export const AQUARIUM_PHOTOS = {
   },
   "iridescent-shark": {
     "src": "aquarium/iridescent-shark.jpg",
-    "title": "Hal - Pangasianodon hypophthalmus - 1.jpg",
-    "artist": "Emőke Dénes",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hal_-_Pangasianodon_hypophthalmus_-_1.jpg"
+    "title": "Aquarium tropical de Pierrefitte-Nestalas 03082018 Pangasianodon hypophthalmus 1.jpg",
+    "artist": "Vassil",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Pangasianodon_hypophthalmus_1.jpg"
   },
   "threespot-gourami": {
     "src": "aquarium/threespot-gourami.jpg",
