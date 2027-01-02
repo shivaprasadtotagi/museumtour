@@ -55,7 +55,7 @@ export default function AquariumSection() {
               return (
                 <article key={sp.key} className="parchment brass-frame p-3 sm:p-4 exhibit-card">
                   {photo && (
-                    <img src={photo.src} alt={`${sp.name} — ${photo.title}`} loading="lazy" decoding="async"
+                    <img src={photo.src} alt={`${sp.name} — ${photo.title}`} decoding="async"
                          className="w-full h-40 object-cover border border-[#9a7540] bg-[#cfe5e2]" />
                   )}
                   <h4 className="display text-xl text-[#7a2418] leading-tight mt-3">{sp.name}</h4>
